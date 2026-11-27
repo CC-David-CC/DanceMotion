@@ -52,3 +52,13 @@ with np.load(root / "trajectory.npz") as samples:
     print(f'Peak at sample {frame}, {samples["time_s"][frame]:.2f} s, {names[joint]}. '
           f'Planned shift {100 * np.linalg.norm(plan_shift):.2f} cm. '
           f'Pelvis-relative discrepancy {100 * np.linalg.norm(local_actual - local_generated):.2f} cm.')
+    left, right = (names.index(side + "_toe") for side in ("left", "right"))
+    source_spacing = 100 * np.linalg.norm(generated[:, left] - generated[:, right], axis=1)
+    plan_spacing = 100 * np.linalg.norm(expected[:, left] - expected[:, right], axis=1)
+    # A rigid alignment preserves pairwise distances. By the triangle
+    # inequality at least one toe must miss by half the spacing difference.
+    lower_bound = abs(source_spacing - plan_spacing) / 2
+    print(f"Initial toe spacing: generated {source_spacing[0]:.2f} cm, "
+          f"planned {plan_spacing[0]:.2f} cm. At least one planned toe must "
+          f"miss by {lower_bound[0]:.2f} cm initially and by "
+          f"{lower_bound.max():.2f} cm at the worst sample under any rigid alignment.")
