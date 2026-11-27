@@ -42,3 +42,13 @@ with np.load(root / "trajectory.npz") as samples:
     np.testing.assert_allclose(generated_error_cm[-1].max(), report["generated_final_cm"])
     print(f"{build}: {generated_error_cm.max():.2f} cm peak, "
           f"{generated_error_cm[-1].max():.2f} cm final against the generated motion")
+    frame, joint = np.unravel_index(generated_error_cm.argmax(), generated_error_cm.shape)
+    pelvis = names.index("pelvis")
+    expected = samples["expected"]
+    generated = samples["generated"]
+    plan_shift = expected[frame, joint] - generated[frame, joint]
+    local_actual = actual[frame, joint] - actual[frame, pelvis]
+    local_generated = generated[frame, joint] - generated[frame, pelvis]
+    print(f'Peak at sample {frame}, {samples["time_s"][frame]:.2f} s, {names[joint]}. '
+          f'Planned shift {100 * np.linalg.norm(plan_shift):.2f} cm. '
+          f'Pelvis-relative discrepancy {100 * np.linalg.norm(local_actual - local_generated):.2f} cm.')
