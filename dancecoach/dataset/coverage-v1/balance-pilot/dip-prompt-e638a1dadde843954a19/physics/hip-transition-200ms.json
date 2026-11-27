@@ -1,0 +1,44 @@
+[
+  {
+    "build": "mri-baseline",
+    "time_s": 0.2,
+    "command_minus_generated_hip_xyz_mm": [
+      30.56909585343219,
+      -7.7802407977291494,
+      5.824052350644251
+    ],
+    "hip_command_error_mm": 32.076803985902636,
+    "hip_servo_error_mm": 5.48292606449452,
+    "pelvis_command_error_mm": 30.803620584109076,
+    "pelvis_relative_hip_command_error_mm": 3.592376442438373,
+    "trajectory_sha256": "1da40c2b7049e1f5d5bb18e6c360ec868d72fae87277b69a2fb149a85de34d53"
+  },
+  {
+    "build": "mri-large",
+    "time_s": 0.2,
+    "command_minus_generated_hip_xyz_mm": [
+      33.70182763571768,
+      -8.685321380836399,
+      5.7195440252226035
+    ],
+    "hip_command_error_mm": 35.269833814925995,
+    "hip_servo_error_mm": 6.135900000736661,
+    "pelvis_command_error_mm": 33.8918301028958,
+    "pelvis_relative_hip_command_error_mm": 4.235092414295279,
+    "trajectory_sha256": "671a678dd8f21494a07670e6f223c5e71c57bc1592e54968dc51ba2bfac81443"
+  },
+  {
+    "build": "mri-small",
+    "time_s": 0.2,
+    "command_minus_generated_hip_xyz_mm": [
+      26.851438350655222,
+      -6.753782940680551,
+      5.270290217962952
+    ],
+    "hip_command_error_mm": 28.184912355556857,
+    "hip_servo_error_mm": 4.842063104512783,
+    "pelvis_command_error_mm": 27.099419740431827,
+    "pelvis_relative_hip_command_error_mm": 2.988578205975784,
+    "trajectory_sha256": "d32ae17da176bab7ce5f32d76036eb98de73bd745b51e90c4bf2fe1417eaa59e"
+  }
+]
