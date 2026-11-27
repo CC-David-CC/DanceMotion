@@ -23,6 +23,17 @@ Use a new output filename for each refit. Both model commands check a saved 18-f
 
 The 85 synthetic sample packs under `examples/wrist-raise/samples/` retain every tenth synchronized exposure from the 50 Hz release (5 Hz), both rooms, available camera views, calibrated projections, world positions, and image labels. The example refits on 37 training shards (11,608 RGB images). The original release manifest supplies the split, source, and full-pack SHA-256. Preserve its split groups when evaluating improvements. See [the full-rate dataset specification](dancecoach/dataset/coverage-v1/DATASET.md). The [earlier CNN bundle](models/step72/README.md) includes three checkpoints, model provenance, a sample image, and expected predictions.
 
+### Reproduce a physics trial on CPU
+
+From the repository root, use the environment created above. Install the tested MuJoCo version while online. The replay and wrist-baseline training then run offline with the files in this clone.
+
+```sh
+uv pip install --python .venv/bin/python mujoco==4.0.1
+.venv/bin/python dancecoach/dataset/coverage-v1/balance-pilot/dip-prompt-e638a1dadde843954a19/physics/mri-small/261140051-3/contact-guide-source-fitted-start/replay_opening.py
+```
+
+The replay checks 600 physics steps against the published landmark errors and sole loads. Expected output is `Verified 600 steps. Peak 25.226 mm at right_hip, 0.600 s.` Both feet remained supported. The trial exceeded the 10 mm tracking threshold and serves as a baseline for controller improvements.
+
 ## Run the pages locally
 
 ```sh
