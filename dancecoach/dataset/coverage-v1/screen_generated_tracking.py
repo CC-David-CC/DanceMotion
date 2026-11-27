@@ -10,7 +10,9 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("shards", type=Path)
 args = parser.parse_args()
 writer = csv.writer(sys.stdout)
-writer.writerow(["shard", "frames", "peak_cm", "final_cm", "within_1cm"])
+writer.writerow(["shard", "frames", "peak_cm", "final_cm", "within_1cm",
+                 "source_to_plan_peak_cm", "plan_to_actual_peak_cm",
+                 "first_source_to_plan_miss_s", "first_source_to_plan_miss_joint"])
 for path in sorted(args.shards.glob("*/trajectory.npz")):
     with np.load(path) as trajectory:
         actual = trajectory["actual"]
@@ -20,5 +22,17 @@ for path in sorted(args.shards.glob("*/trajectory.npz")):
         error = np.linalg.norm(actual - source, axis=-1) * 100
         if not np.isfinite(error).all():
             raise ValueError(f"Nonfinite landmark error in {path}")
+        plan = trajectory["expected"]
+        if plan.shape != source.shape or not np.isfinite(plan).all():
+            raise ValueError(f"Invalid planned landmarks in {path}")
+        plan_error = np.linalg.norm(plan - source, axis=-1) * 100
+        tracking_error = np.linalg.norm(actual - plan, axis=-1) * 100
+        misses = np.flatnonzero(plan_error.max(axis=1) > 1)
+        time, joint = "", ""
+        if misses.size:
+            frame = misses[0]
+            time = trajectory["time_s"][frame]
+            joint = trajectory["landmarks"][plan_error[frame].argmax()]
         writer.writerow([path.parent.name, len(actual), error.max(),
-                         error[-1].max(), bool(error.max() <= 1)])
+                         error[-1].max(), bool(error.max() <= 1), plan_error.max(),
+                         tracking_error.max(), time, joint])
