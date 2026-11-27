@@ -43,6 +43,8 @@ The replay checks 600 physics steps against the published landmark errors and so
 
 Open http://127.0.0.1:8000/dancecoach/1/ for the first replay or /dancecoach/0/ for the index. Use a different page number to retrieve its published assets, or `all` for the complete asset manifest. Downloads are verified against recorded SHA-256 hashes. This requires the public demo host. Private take state defaults to your user's local state directory. The hosted LLM chat and room inference services need their own model servers; the local server alone provides the page sources, media routes and API implementation. Individual deployment and training experiments have additional requirements, including Blender, MuJoCo, PyTorch or model downloads.
 
+For replacement-machine setup, the active parent objective, and the current controller milestone, see the [workspace restart guide](docs/resume-dancecoach.md).
+
 ## Where to work
 
 | Area | Starting point |
