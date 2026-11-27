@@ -14,6 +14,7 @@ cd DanceMotion
 uv venv --python 3.14
 uv pip install -r dancecoach/requirements-dev.txt
 .venv/bin/python tests/test_kinematics.py
+.venv/bin/python examples/wrist-raise/coverage.py
 .venv/bin/python examples/wrist-raise/experiment.py
 .venv/bin/python examples/wrist-raise/experiment.py --train /tmp/dancecoach-refit.npz
 ```
