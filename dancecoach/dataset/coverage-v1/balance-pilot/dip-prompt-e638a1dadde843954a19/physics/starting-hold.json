@@ -1,0 +1,78 @@
+{
+  "task": "Hold only the first generated pose for two seconds with constant fitted motor inputs.",
+  "guide": "One loaded shoe shape per side from the rig's qualified double-support stance.",
+  "rows": [
+    {
+      "build": "mri-small",
+      "source": "dip-prompt-e638a1dadde843954a19/left-stance/261140051-3",
+      "source_sha256": "04e5c2bda80a99235440fed9bf509192a6a59a623363897673f79d63a336b69f",
+      "rig_sha256": "2c7429bd7229f1231d6469e318452140dcb1103f228c1fc30c7746c18e71a0eb",
+      "plan_sha256": "4caef8d1060d0cdc62a076f7df5119d1489f8f2a679318f608cbd25cb4ac1bc2",
+      "native": "dip-prompt-e638a1dadde843954a19/physics/mri-small/261140051-3/contact-guide-source-fitted-start/starting-hold/native.npz",
+      "native_sha256": "409c7a9e7b5aa74ee55172c36603d1335dfba6fdecfff8a82c2074e4b39d60ea",
+      "duration_s": 2.0,
+      "timestep_ms": 1.0,
+      "steps": 2000,
+      "both_shoes_loaded_steps": 2000,
+      "min_left_right_N": [
+        277.21852701083463,
+        186.62546142385818
+      ],
+      "peak_motor_capacity_fraction": 0.23441304645211186,
+      "first_pose_violation": null,
+      "initial_error_mm": 4.719367998104524,
+      "max_error_mm": 4.719367999790749,
+      "final_error_mm": 4.719367999790749,
+      "max_motion_mm": 2.0158626293644904e-07,
+      "standing_pass": true
+    },
+    {
+      "build": "mri-baseline",
+      "source": "dip-prompt-e638a1dadde843954a19/left-stance/261140051-3",
+      "source_sha256": "04e5c2bda80a99235440fed9bf509192a6a59a623363897673f79d63a336b69f",
+      "rig_sha256": "5cedeaee9b6e0bddebc19f8418d14b988b1823afef294e42b2395fb565d9ae66",
+      "plan_sha256": "e1d6a550669fff54af208f93d7e63d34ecbeebf39f9ca2ae351d08e2774ce3fc",
+      "native": "dip-prompt-e638a1dadde843954a19/physics/mri-baseline/261140051-3/contact-guide-source-fitted-start/starting-hold/native.npz",
+      "native_sha256": "a6629b906bae0dcd5e7ca1dc671059dfeee1d75ca903d97942573c997f47977d",
+      "duration_s": 2.0,
+      "timestep_ms": 1.0,
+      "steps": 2000,
+      "both_shoes_loaded_steps": 2000,
+      "min_left_right_N": [
+        411.33685326931476,
+        275.36314672158034
+      ],
+      "peak_motor_capacity_fraction": 0.22770254247160182,
+      "first_pose_violation": null,
+      "initial_error_mm": 5.567790986686693,
+      "max_error_mm": 5.567790988007017,
+      "final_error_mm": 5.567790985491765,
+      "max_motion_mm": 1.565654006442745e-07,
+      "standing_pass": true
+    },
+    {
+      "build": "mri-large",
+      "source": "dip-prompt-e638a1dadde843954a19/left-stance/261140051-3",
+      "source_sha256": "04e5c2bda80a99235440fed9bf509192a6a59a623363897673f79d63a336b69f",
+      "rig_sha256": "528575ab2068b47fef5fdb3bb1a7ff6ce9fb65f6725af1f2d56382954b0d0252",
+      "plan_sha256": "e0b82569b86fcb54ee0904b1940802eef0d3e21f172f767789127132f3d6a79a",
+      "native": "dip-prompt-e638a1dadde843954a19/physics/mri-large/261140051-3/contact-guide-source-fitted-start/starting-hold/native.npz",
+      "native_sha256": "c56e7d4c185b109cb7c73e4ed4e9299cfdd6d729f81ce53193838c49d9ac6035",
+      "duration_s": 2.0,
+      "timestep_ms": 1.0,
+      "steps": 2000,
+      "both_shoes_loaded_steps": 2000,
+      "min_left_right_N": [
+        584.7536788798928,
+        387.9149991412253
+      ],
+      "peak_motor_capacity_fraction": 0.18755428924758816,
+      "first_pose_violation": null,
+      "initial_error_mm": 6.767101385236812,
+      "max_error_mm": 6.767101385419558,
+      "final_error_mm": 6.767101385156944,
+      "max_motion_mm": 1.0321134534590178e-07,
+      "standing_pass": true
+    }
+  ]
+}
