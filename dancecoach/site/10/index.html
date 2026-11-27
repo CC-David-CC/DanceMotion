@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up a wrist-raise rehearsal</title><link rel="stylesheet" href="../lab.css"><main>
+<a href="../9/">Previous · Room observation</a><h1>Set up a wrist-raise rehearsal</h1>
+<p><a href="review/">Open rehearsal results or try a recorded example</a></p>
+<p><a href="../9/live/?marked=1">Mark and replay two repetitions with your phones</a>. On the laptop, create the room and scan a separate camera code with each phone. You can ask about the marked intervals with pose estimation turned off.</p>
+<ol>
+<li><strong>Laptop.</strong> Agree on the phrase, cue and wrist measurement with the teacher. Fill in the form below, then create the room. Wrist estimation starts when the phones share frames. Use the laptop to mark the original and retry and ask about the change.</li>
+<li><strong>Camera phones.</strong> Open “Scan to connect camera 1” on the laptop, scan the code and tap Start sharing. For a second view, scan the Camera 2 code with the other phone. Keep the primary phone stationary through both repetitions.</li>
+<li><strong>Independent reviewer.</strong> On the primary phone, open Mark reference intervals. Identify the dancer, tap the cue and mark both repetitions. Download the reference to compare with the laptop’s room timing export.</li>
+</ol>
+<p>Download the rehearsal questions and acceptance criteria for <a href="rehearsal-v2.json" download>two phones (v2)</a> or <a href="rehearsal-v1.json" download>one phone (v1)</a>.</p>
+<form id="setup"><label>Phrase and cue<textarea name="phrase" required maxlength="300" placeholder="What movement will the dancer repeat, and on which cue?"></textarea></label>
+<label>Timing cue for peak comparisons (optional)<input name="timing_cue" maxlength="180" placeholder="For example, second bell"></label>
+<p>Give the phone reviewer the same cue label for both repetitions. Each cue tap records when the reviewer observed it.</p>
+<label>Phones planned for this rehearsal <select name="camera_count"><option value="2">Two phones</option><option value="1">One phone</option></select></label>
+<label>Wrist to raise higher <select name="side"><option value="left">Left</option><option value="right">Right</option></select></label>
+<label>Measure the increase in <select name="unit"><option value="arm_lengths">Projected arm lengths</option><option value="image_points">Percentage points of image height</option></select></label>
+<p>The threshold and error bounds below use the selected unit. For arm lengths, each sample uses that dancer’s visible shoulder-to-elbow plus elbow-to-wrist distance. For a comparable retry, keep the camera fixed and start on the same floor mark facing the same way. Moving closer or turning can change the measured rise even when the arm repeats the same motion.</p>
+<label>Minimum meaningful increase <input type="number" name="minimum" min="0.01" max="2" step="0.01" required></label>
+<label>Uncertainty bound for the difference between the two peaks <input type="number" name="uncertainty" min="0" max="2" step="0.01"></label>
+<label>Per-sample wrist-height error bound for peak timing (optional)<input type="number" name="sample_error" min="0" max="2" step="any"></label>
+<label>Basis for the uncertainty estimates<textarea name="basis" maxlength="300"></textarea></label>
+<p>Leave a bound blank if you cannot establish it. The difference bound determines whether the change meets the threshold. The per-sample bound lets the saved review show which frames could contain the highest sampled wrist.</p>
+<button>Use this criterion in the live room</button><p role="status"></p></form>
+<section id="wrist-bridge"><h2>Follow the right wrist through a camera dropout</h2>
+<p>The ring marks the tracked wrist in this simulated raise. The oblique view loses four samples. The front view follows the hand until both views can identify it again.</p>
+<video controls playsinline loop preload="metadata" aria-label="Synchronized front and oblique wrist tracking at 5 frames per second" src="wrist-bridge.mp4"></video>
+<p><button type="button" data-frame="18">Inspect dropout · frame 18</button> <button type="button" data-frame="22">Inspect recovery · frame 22</button></p>
+<div id="bridge-history" aria-live="polite"></div>
+<form id="bridge-chat"><label>Ask about the wrist replay<textarea required maxlength="500" placeholder="Which camera could still see the hand here?"></textarea></label><button>Ask coach</button><p role="status"></p></form></section>
+<p><a href="camera-gap/">Replay camera 2 while camera 1 was offline during the retry</a></p><p><a href="raise-right-two-views.mp4">Watch the simulated right-arm raise used to test both camera feeds</a> · front above, oblique below. <a href="corrected-retry-landmarks.json">Inspect the frame-by-frame wrist coverage from a two-camera retry</a>.</p><p><a href="guided-raise-replay.mp4">Inspect where the two-view wrist estimate misses on a separate raise</a> · yellow cross for the estimate, cyan ring for the projected wrist.</p><p><a href="wave-420-two-views-50hz.mp4">Watch the two-wave motion used to test repetition counting</a> · 50 fps, front above and oblique below. <a href="wave-tracking-50hz.mp4">Compare the four-source tracker with the simulated wrist in both views.</a> <a href="wave-check/">Inspect which sweeps counted in a wave and a straight arm raise.</a></p></main><script type="module" src="setup.js"></script></html>

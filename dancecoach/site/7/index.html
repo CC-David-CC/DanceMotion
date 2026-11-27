@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Follow a dancer across two views</title><link rel="stylesheet" href="../lab.css"><main>
+<a href="../6/">← Motion laboratory</a><h1>Follow a dancer across two views</h1>
+<p>Reference preview · The rings mark one point on dancer 002’s right lower leg. Green means visible. Orange shows where the hidden point projects behind the other dancer.</p>
+<label>Session time <select id="frame"><option value="745">7.44 s</option><option value="749">7.48 s</option><option value="753">7.52 s</option><option value="757">7.56 s</option></select></label>
+<img width="100%" id="views" src="745.jpg" alt="Moving camera on the left and fixed southeast camera on the right, synchronized to the selected sample.">
+<p>Identities and visibility come from the simulator’s geometry.</p>
+<label>Dancer I mean <select id="subject"><option value="">Ask me if unclear</option><option value="dancer_001">Dancer 001</option><option value="dancer_002">Dancer 002</option></select></label>
+<section aria-live="polite" id="history"></section><form><label for="question">Ask about the obstruction</label><textarea required maxlength="500" id="question" placeholder="Who blocked the point at 7.48 seconds?"></textarea><button>Ask coach</button></form><p role="status" id="status"></p>
+<p><a href="travel/">Select and correct a dancer as two performers exchange sides</a></p>
+<p><a href="crossing/">Follow two dancers through a moving-camera crossing at 50 Hz</a></p>
+<p><a href="stereo-tracks/">Inspect a two-camera tracker switching dancers</a></p>
+<p><a href="held-box/">Step through a person box switching dancers in 80 ms</a></p>
+<p><a href="../8/">Next · Reconstruct a room session</a></p></main><script type="module" src="coach.js"></script></html>

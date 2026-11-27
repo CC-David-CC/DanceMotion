@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask during a room replay</title><link rel="stylesheet" href="../lab.css">
+<main><a href="../8/">Previous · Reconstruct a room session</a>
+<h1>Ask during a room replay</h1>
+<p id="clip-note">Play or pause the synthetic performance, then ask about either wrist now or earlier. The coach receives moving-camera estimates with a simulated three-frame delay.</p>
+<p><a href="live/">Connect phone cameras to a laptop</a></p>
+<label>Performance <select id="clip"><option value="right">Right-arm raise</option><option value="left">Left-arm raise</option><option value="jacks">Recorded jumping jacks</option><option value="plie">Recorded ballet plié</option><option value="pair">Two moving performers</option><option value="edges">Distant performers at opposite edges</option><option value="crossing">Two performers crossing</option></select></label>
+<p id="credit" hidden>Three-second silent excerpt from <a href="https://commons.wikimedia.org/wiki/File:Jumping_jacks_and_burpees.webm">Jumping jacks and burpees by Taco Fleur</a>, resized and shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+<p id="edge-credit" hidden>Two resized, time-shifted copies of <a href="https://commons.wikimedia.org/wiki/File:Jumping_jacks_and_burpees.webm">Jumping jacks and burpees by Taco Fleur</a>, with estimated arm landmarks. Shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+<p id="plie-credit" hidden>Silent, resized excerpt from <a href="https://commons.wikimedia.org/wiki/File:Pli%C3%A9,_ballet_technique_tutorial.webm">Plié, ballet technique tutorial by Taylor Shaw (Tcshaw427)</a>, shared under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</p>
+<p id="pair-credit" hidden>Three-second composite of <a href="https://commons.wikimedia.org/wiki/File:Jumping_jacks_and_burpees.webm">Taco Fleur’s jumping jacks</a> and <a href="https://commons.wikimedia.org/wiki/File:Pli%C3%A9,_ballet_technique_tutorial.webm">Taylor Shaw’s plié</a>. Cropped, resized and annotated at 10 Hz. The crossing replay also masks and translates each performer. Composite shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+<video controls muted playsinline preload="auto" aria-label="Moving camera at left and fixed camera at right"></video>
+<form><label>Question<textarea required maxlength="500" placeholder="Is the right wrist above the shoulder now?"></textarea></label><button>Ask coach</button></form>
+<p role="status"></p><section id="dialog" aria-live="polite"></section><p><a href="../10/">Next · Set up a wrist-raise rehearsal</a></p><a href="../0/">Dance Coach Lab</a></main>
+<script type="module" src="replay.js"></script></html>

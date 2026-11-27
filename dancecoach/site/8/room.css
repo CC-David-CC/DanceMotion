@@ -1,0 +1,3 @@
+.panels{display:grid;grid-template-columns:1fr 1fr;text-align:center;margin-top:1rem}canvas{background:#101923;width:100%;height:auto}input{width:100%;margin:.6rem 0} select{font:inherit}output{font-variant-numeric:tabular-nums}
+
+.floor-pair{display:flex;gap:.5rem}.floor-pair figure{flex:1;min-width:0;margin:0}.floor-pair img{width:100%;height:auto}

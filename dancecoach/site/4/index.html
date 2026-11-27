@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inspect a private take</title>
+<link rel="stylesheet" href="../lab.css">
+<main>
+<a href="../3/">← Record a take</a>
+<h1>Inspect a private take</h1>
+<label>Submitted recording <select id="take" disabled></select></label>
+<video controls playsinline hidden></video>
+<p><button id="analyze" disabled>Analyze my take</button> <button id="delete-take" hidden>Delete submitted copy</button></p>
+<p role="status"></p>
+<section hidden>
+<h2>Joint estimates</h2>
+<p>The model estimates joint positions in image pixels. Its accuracy on phone footage is unverified.</p>
+<label><input type="checkbox" id="diagnostic"> Inspect raw checkpoint predictions</label>
+<label>Frame <input id="frame" type="range" min="0" value="0"></label>
+<label id="pose-label" hidden>Pose in this frame <select id="pose-choice"></select></label>
+<button type="button" id="follow-pose" hidden>Follow to next pose sample</button> <span id="tracking" role="status"></span>
+<button type="button" id="compare-poses" hidden>Inspect both pose images</button> <button type="button" id="resume-pose" hidden></button><div id="pose-stills"></div>
+<output id="measurement"></output>
+<form id="chat"><label>Ask about the selected frame<textarea required maxlength="500"></textarea></label><button>Ask</button></form>
+<div id="dialog" aria-live="polite"></div>
+<details id="raise-request" hidden><summary>Compare a requested change across repetitions or recordings</summary>
+<label>Original wrist raise <select id="baseline-raise"></select></label>
+<label>Requested peak relative to the shoulder <select id="raise-direction"><option>higher</option><option>lower</option></select></label>
+<label>Minimum change in percentage points of image height <input id="raise-minimum" type="number" min="0.01" max="200" step="0.01" placeholder="e.g. 2"></label>
+<button id="pin-raise" type="button">Remember this request in this tab</button>
+<p id="raise-goal"></p><button id="forget-raise" type="button" hidden>Clear request</button>
+<div id="check-raise" hidden><label>Retry in this recording <select id="retry-raise"></select></label>
+<label><input type="checkbox" id="raise-comparable"> I checked both intervals and confirm the same dancer, camera framing, floor position and facing.</label>
+<form id="raise-question"><label>Ask about the requested change<textarea required maxlength="500" placeholder="Did the retry reach the requested increase?"></textarea></label><button>Ask about the retry</button></form></div>
+<p id="raise-message" role="status"></p><div id="raise-answers"></div></details>
+</section>
+<p><a href="../5/">Compare repetitions in a sample phrase →</a></p></main>
+<script type="module" src="take.js"></script>
+</html>
