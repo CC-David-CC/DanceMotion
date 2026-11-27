@@ -1,10 +1,14 @@
 """Recompute baseline tracking and knee excursion. Requires NumPy."""
+import argparse
 import json
 from pathlib import Path
 
 import numpy as np
 
-root = Path(__file__).resolve().parent
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--build", choices=("baseline", "small", "large"), default="baseline")
+build = parser.parse_args().build
+root = Path(__file__).resolve().parent.parent / f"knee-bend-261133034-{build}"
 report = json.loads((root / "motion-check.json").read_text())["physics"]
 with np.load(root / "trajectory.npz") as samples:
     actual = samples["actual"]
@@ -33,3 +37,8 @@ with np.load(root / "trajectory.npz") as samples:
     np.testing.assert_allclose(error_cm.max(), report["peak_cm"])
     print(f'{samples["time_s"][-1]:g} s, {cycles} bend, {excursion.max():.2f} degrees, '
           f'{error_cm.max():.3f} cm peak tracking error against the planted plan')
+    generated_error_cm = 100 * np.linalg.norm(actual - samples["generated"], axis=-1)
+    np.testing.assert_allclose(generated_error_cm.max(), report["generated_peak_cm"])
+    np.testing.assert_allclose(generated_error_cm[-1].max(), report["generated_final_cm"])
+    print(f"{build}: {generated_error_cm.max():.2f} cm peak, "
+          f"{generated_error_cm[-1].max():.2f} cm final against the generated motion")
