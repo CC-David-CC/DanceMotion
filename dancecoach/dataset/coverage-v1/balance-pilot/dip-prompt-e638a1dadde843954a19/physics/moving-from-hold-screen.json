@@ -7,7 +7,9 @@
     "plan_edit_at_joint_cm": 0.0,
     "execution_error_at_joint_cm": 1.414939470101446,
     "peak_cm": 262.843019483069,
-    "trajectory_sha256": "1da40c2b7049e1f5d5bb18e6c360ec868d72fae87277b69a2fb149a85de34d53"
+    "trajectory_sha256": "1da40c2b7049e1f5d5bb18e6c360ec868d72fae87277b69a2fb149a85de34d53",
+    "command_to_source_cm": 1.4102441636898395,
+    "actual_to_command_cm": 0.0047562907404433185
   },
   {
     "build": "mri-large",
@@ -17,7 +19,9 @@
     "plan_edit_at_joint_cm": 0.0,
     "execution_error_at_joint_cm": 1.4985619432425517,
     "peak_cm": 452.80521686329627,
-    "trajectory_sha256": "671a678dd8f21494a07670e6f223c5e71c57bc1592e54968dc51ba2bfac81443"
+    "trajectory_sha256": "671a678dd8f21494a07670e6f223c5e71c57bc1592e54968dc51ba2bfac81443",
+    "command_to_source_cm": 1.4936057860627652,
+    "actual_to_command_cm": 0.004965257947186387
   },
   {
     "build": "mri-small",
@@ -27,6 +31,8 @@
     "plan_edit_at_joint_cm": 0.0,
     "execution_error_at_joint_cm": 1.3913552975987091,
     "peak_cm": 3.462282936724581,
-    "trajectory_sha256": "d32ae17da176bab7ce5f32d76036eb98de73bd745b51e90c4bf2fe1417eaa59e"
+    "trajectory_sha256": "d32ae17da176bab7ce5f32d76036eb98de73bd745b51e90c4bf2fe1417eaa59e",
+    "command_to_source_cm": 1.3869606376563117,
+    "actual_to_command_cm": 0.004470769398507525
   }
 ]
