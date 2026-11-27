@@ -1,0 +1,133 @@
+{
+  "scope": "Supplement to frozen coverage v1; train partition, related shallow knee-bend variation",
+  "source_count": 1,
+  "image_count": 15624,
+  "shards": [
+    {
+      "shard": "knee-bend-261133034-baseline",
+      "source": "4efff29fc9e74aaa988c6023770c01ea0cbbdc0277056a850af979c82db98fce",
+      "build": "baseline",
+      "originals": "llm-60:dancecoach-planted-capture/dancecoach/dataset/coverage-v1/shards/knee-bend-261133034-baseline",
+      "images": 5208,
+      "frames": 651,
+      "capture_checks": {
+        "studio": {
+          "camera_names": [
+            "WallLow",
+            "WallHigh",
+            "MobileA",
+            "MobileB"
+          ],
+          "images": 2604,
+          "physics_ticks": 651,
+          "joints_per_image": 22,
+          "max_mesh_coordinate_error_m": 1.0728836059570312e-06,
+          "max_stereo_error_m_from_exact_projections": 7.829499206900339e-14,
+          "max_joint_reprojection_px": 8.242072778812629e-05
+        },
+        "rehearsal": {
+          "camera_names": [
+            "WallLow",
+            "WallHigh",
+            "MobileA",
+            "MobileB"
+          ],
+          "images": 2604,
+          "physics_ticks": 651,
+          "joints_per_image": 22,
+          "max_mesh_coordinate_error_m": 1.0728836059570312e-06,
+          "max_stereo_error_m_from_exact_projections": 9.706898131649324e-14,
+          "max_joint_reprojection_px": 7.753988196169686e-05
+        }
+      },
+      "packed_sha256": "613c558eb2fc25ad72b11b9e12a662553fbe84889ad2aec325a042a7559f447a",
+      "trajectory_sha256": "3ed0c4325f242f5179397b75ebea2797b48c814d86cec8288292b2debdcfc483",
+      "label_path": "shards/knee-bend-261133034-baseline/support-labels.npz",
+      "label_sha256": "bdde703127d453ee089fdc3f6a6cf5ec47040888505e1c4252a3099cc0c557c3"
+    },
+    {
+      "shard": "knee-bend-261133034-large",
+      "source": "4efff29fc9e74aaa988c6023770c01ea0cbbdc0277056a850af979c82db98fce",
+      "build": "large",
+      "originals": "llm-60:dancecoach-planted-capture/dancecoach/dataset/coverage-v1/shards/knee-bend-261133034-large",
+      "images": 5208,
+      "frames": 651,
+      "capture_checks": {
+        "studio": {
+          "camera_names": [
+            "WallLow",
+            "WallHigh",
+            "MobileA",
+            "MobileB"
+          ],
+          "images": 2604,
+          "physics_ticks": 651,
+          "joints_per_image": 22,
+          "max_mesh_coordinate_error_m": 1.1920928955078125e-06,
+          "max_stereo_error_m_from_exact_projections": 2.2316904884522257e-14,
+          "max_joint_reprojection_px": 9.8358845560373e-05
+        },
+        "rehearsal": {
+          "camera_names": [
+            "WallLow",
+            "WallHigh",
+            "MobileA",
+            "MobileB"
+          ],
+          "images": 2604,
+          "physics_ticks": 651,
+          "joints_per_image": 22,
+          "max_mesh_coordinate_error_m": 1.1920928955078125e-06,
+          "max_stereo_error_m_from_exact_projections": 6.795716070169267e-14,
+          "max_joint_reprojection_px": 9.835668531976607e-05
+        }
+      },
+      "packed_sha256": "a834dfe68402a958b6b5cd0681dd063f5b986da7524c7af81729b65ae9df45ba",
+      "trajectory_sha256": "a8cdd0a32309618077a8f62fb989daa261e793a3f3892d17173df294746a50be",
+      "label_path": "shards/knee-bend-261133034-large/support-labels.npz",
+      "label_sha256": "5a58bcf8d93825ca1c4569965d7d59789e077e9a7cc1429ba2d21a7824a078c0"
+    },
+    {
+      "shard": "knee-bend-261133034-small",
+      "source": "4efff29fc9e74aaa988c6023770c01ea0cbbdc0277056a850af979c82db98fce",
+      "build": "small",
+      "originals": "llm-60:dancecoach-planted-capture/dancecoach/dataset/coverage-v1/shards/knee-bend-261133034-small",
+      "images": 5208,
+      "frames": 651,
+      "capture_checks": {
+        "studio": {
+          "camera_names": [
+            "WallLow",
+            "WallHigh",
+            "MobileA",
+            "MobileB"
+          ],
+          "images": 2604,
+          "physics_ticks": 651,
+          "joints_per_image": 22,
+          "max_mesh_coordinate_error_m": 9.5367431640625e-07,
+          "max_stereo_error_m_from_exact_projections": 1.0027364639724921e-13,
+          "max_joint_reprojection_px": 7.601814276831284e-05
+        },
+        "rehearsal": {
+          "camera_names": [
+            "WallLow",
+            "WallHigh",
+            "MobileA",
+            "MobileB"
+          ],
+          "images": 2604,
+          "physics_ticks": 651,
+          "joints_per_image": 22,
+          "max_mesh_coordinate_error_m": 9.5367431640625e-07,
+          "max_stereo_error_m_from_exact_projections": 4.352519033275696e-14,
+          "max_joint_reprojection_px": 6.99865946341231e-05
+        }
+      },
+      "packed_sha256": "91d8b1dae5911e253a66666b9a1d160032c718237f3e179a47396313148bc2bd",
+      "trajectory_sha256": "006b994712a202bc8c47c6dd63da3a14f332103717280aa7216b50e46f0a2df4",
+      "label_path": "shards/knee-bend-261133034-small/support-labels.npz",
+      "label_sha256": "c13963203cb2791b84ff271338d820d345866559b696835eb846e5021f152bcb"
+    }
+  ]
+}

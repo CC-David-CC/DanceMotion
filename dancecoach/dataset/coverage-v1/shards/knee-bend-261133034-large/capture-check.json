@@ -1,0 +1,30 @@
+{
+  "studio": {
+    "camera_names": [
+      "WallLow",
+      "WallHigh",
+      "MobileA",
+      "MobileB"
+    ],
+    "images": 2604,
+    "physics_ticks": 651,
+    "joints_per_image": 22,
+    "max_mesh_coordinate_error_m": 1.1920928955078125e-06,
+    "max_stereo_error_m_from_exact_projections": 2.2316904884522257e-14,
+    "max_joint_reprojection_px": 9.8358845560373e-05
+  },
+  "rehearsal": {
+    "camera_names": [
+      "WallLow",
+      "WallHigh",
+      "MobileA",
+      "MobileB"
+    ],
+    "images": 2604,
+    "physics_ticks": 651,
+    "joints_per_image": 22,
+    "max_mesh_coordinate_error_m": 1.1920928955078125e-06,
+    "max_stereo_error_m_from_exact_projections": 6.795716070169267e-14,
+    "max_joint_reprojection_px": 9.835668531976607e-05
+  }
+}

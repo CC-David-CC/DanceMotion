@@ -1,0 +1,50 @@
+{
+  "controller_trial": "/home/dflanag3/Projects/DanceMotion/dancecoach/dataset/coverage-v1/knee-dip-trials/261133034/knee-bend/large",
+  "physics": {
+    "trial": "/home/dflanag3/Projects/DanceMotion/dancecoach/dataset/coverage-v1/knee-dip-trials/261133034/knee-bend/large",
+    "pose_violations": {},
+    "skill": "knee-bend",
+    "build": "large",
+    "profile": "261133034",
+    "rig_sha256": "52c25a64ad3d2aa85019f55a675a8f0a8585ca7e0140861db7fca5a161b49546",
+    "peak_cm": 0.28120938640106624,
+    "final_cm": 0.07082043951456692,
+    "generated_peak_cm": 25.04634299409728,
+    "generated_final_cm": 16.88791878929327,
+    "source_action": {
+      "displacement_m": 0.04920574650168419,
+      "range_m": [
+        0.016402946785092354,
+        0.09291279315948486
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 17.356151580810547,
+      "action_pass": true,
+      "in_place": true
+    },
+    "motion": {
+      "displacement_m": 0.004954053256512425,
+      "range_m": [
+        0.002690484318913048,
+        0.00506027156135737
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 18.855669290532518,
+      "action_pass": true,
+      "in_place": true
+    },
+    "sole_support": true,
+    "peak_sampled_torque_Nm": 50.322561419338484,
+    "peak_torque_fraction": 0.15449371981404436,
+    "most_loaded_actuator": "torque_left_knee_0",
+    "generated_motion_passed": false,
+    "frames": 651,
+    "steps": 13000,
+    "passed": true
+  },
+  "admission": {
+    "accepted": true,
+    "target": "planted_plan",
+    "geometry_sha256": "fd00d9c7157b231df6ab07a4240bcdc689d2d4507159515506ad8dfbbc2bf9bf"
+  }
+}
