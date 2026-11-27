@@ -1,0 +1,68 @@
+{
+  "checkpoint": "DanceMotion Step 31 box stage",
+  "status": "PURE_AND_INSTALLER_CHECKS_PASSED_NATIVE_NOT_RUN",
+  "updater_sha256": "f7689b0ae5012ab1dc6b4f0ecd209c80c8d087aa65f4c07c46b1a40e127132dc",
+  "preflight_scripts_passed": 11,
+  "new_test_methods_passed": 31,
+  "count_choreography_combinations_checked": 20,
+  "installer_checks": {
+    "status": "pass",
+    "checks": [
+      "installed_payload_byte_equality",
+      "exact_old_source_backups",
+      "unmodified_baseline_hashes",
+      "existing_data_preserved",
+      "source_change_rejected",
+      "occupied_new_destination_rejected",
+      "symlink_rejected",
+      "injected_failure_restores_sources",
+      "rollback_preserves_concurrent_edit"
+    ]
+  },
+  "projection_crosscheck": {
+    "comparisons": 4000,
+    "max_error_px": 4.582862941503293e-13
+  },
+  "generated_source_math": {
+    "status": "BOX_STAGE_SOURCE_VERIFIED",
+    "person_count": 10,
+    "source_samples": 96,
+    "person_states_checked": 960,
+    "choreography": "staggered",
+    "stage_sha256": "94c9a4b1acc9d2365fcf8ba22ce3562f60f8b8585383589ead8c8adfb6b2857f",
+    "capture_rig_sha256": "26fe11edda4d9ffdf1d4ff0a7579eb55296ffef91ffdbedc56a3e84a62544ca3",
+    "minimum_active_surface_clearance_m": -1.3183898417423734e-16,
+    "maximum_material_anchor_drift_m": 2.482534153247273e-16,
+    "minimum_actor_box_gap_m": 0.39999999999999947,
+    "minimum_wall_ceiling_gap_m": 2.046946529708249,
+    "minimum_normalized_camera_margin": {
+      "room_NE": 0.08541411069573335,
+      "room_NW": 0.08541411069573335,
+      "room_SW": 0.09299867170421183,
+      "room_SE": 0.09299867170421183
+    },
+    "camera_depth_range_m": [
+      4.660474459399689,
+      14.291328310865245
+    ],
+    "projected_box_corner_checks": 30720,
+    "limitations": [
+      "Only the inherited anchored releve motion, no locomotion or new choreography",
+      "Camera containment is not visibility; dancers may obstruct one another",
+      "No dynamics, balance, self-collision or learned-observer assessment",
+      "Native room, cameras, playback and GUI remain separate checks"
+    ],
+    "source_sha256": "cee1b69eeedf34d51227ec725ad69d61674bd76b4b247ec05a64ab9adb069f94"
+  },
+  "unchanged_function_bodies": [
+    "make_actor",
+    "set_actor",
+    "audit_actor",
+    "make_cameras",
+    "build_frame_ray_index",
+    "sample_surface_ray",
+    "bake_samples",
+    "verify_loaded"
+  ],
+  "native_blender": "Not available; no Blender execution, native saved-file check, lighting render, or GUI acceptance performed here"
+}

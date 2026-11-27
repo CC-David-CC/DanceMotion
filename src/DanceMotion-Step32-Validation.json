@@ -1,0 +1,26 @@
+{
+  "status": "PURE_CHECKS_AND_INSTALLATION_PASSED",
+  "native_blender": "not_available_not_run",
+  "regression_scripts_passed": 12,
+  "new_test_methods_passed": 26,
+  "note": "Eleven inherited scripts passed unchanged; corrected new PNG-size test then passed as part of final packaged updater preflight.",
+  "packaged_installer_preflight_scripts": 4,
+  "installer_safety_checks": [
+    "check leaves all project files unchanged",
+    "installation payload exact; all other pre-existing files unchanged",
+    "all three backups byte-identical",
+    "complete installation recognized without new writes",
+    "edited source refused without writes",
+    "occupied addition refused without writes",
+    "injected mid-install failure restores original files and removes owned additions",
+    "symlink source refused"
+  ],
+  "actual_install_payload_matches": true,
+  "actual_backups_exact": true,
+  "all_other_preexisting_files_unchanged": true,
+  "updater_sha256": "7a6c1ca8ccf3aba7f004f7d8c545e33659cab26d7808d35cf0013dd68ba21f95",
+  "limitations": [
+    "No Blender 5.0 native lighting application or image render tested here",
+    "Local operator must inspect the three images; file hashes do not establish shadow quality"
+  ]
+}

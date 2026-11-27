@@ -1,0 +1,28 @@
+{
+  "schema": "dancemotion.kimodo.pilot.v1",
+  "model_id": "Kimodo-SOMA-RP-v1.2",
+  "kimodo_commit": "e1c219c99b4b94ba48be1fb6a1cbc64ecee4c954",
+  "duration_s": 4.0,
+  "source_fps": 30,
+  "num_denoising_steps": 100,
+  "post_processing": true,
+  "dancer_counts": [1, 3, 10],
+  "width": 640,
+  "height": 480,
+  "fov_y_degrees": 50.0,
+  "capture_times_s": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5],
+  "families": [
+    {
+      "id": "ensemble_a",
+      "label": "Arm sweeps and torso sway",
+      "prompt": "A person stays in place and performs a flowing dance phrase with alternating arm sweeps and a gentle side to side torso sway",
+      "seeds": [261124101, 261124102, 261124103, 261124104, 261124105, 261124106, 261124107, 261124108, 261124109, 261124110]
+    },
+    {
+      "id": "ensemble_b",
+      "label": "Small steps and weight shifts",
+      "prompt": "A person performs small side to side dance steps with gentle knee bends and alternating arm movements while staying near their starting position",
+      "seeds": [261124201, 261124202, 261124203, 261124204, 261124205, 261124206, 261124207, 261124208, 261124209, 261124210]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schema": "dancemotion.pilot_preparation_validation.v1",
+  "created_at_utc": "2026-11-25T02:01:20.988581+00:00",
+  "delivery_status": "generation_package_prepared; genuine Kimodo inference pending on CUDA machine",
+  "model_id": "Kimodo-SOMA-RP-v1.2",
+  "kimodo_generation_executed": false,
+  "kimodo_generated_source_clips": 0,
+  "full_requested_capture_executed": false,
+  "planned_batch": {
+    "source_clips": 20,
+    "scene_sequences": 6,
+    "rgb_images": 240,
+    "person_image_observations": 1120,
+    "joint_projection_records": 86240,
+    "source_fps": 30,
+    "frames_per_source": 120
+  },
+  "environment": {
+    "python": "3.12.14",
+    "blender": "4.3.2",
+    "mujoco": "4.0.1",
+    "cuda_gpu_available": false,
+    "pytorch_installed": false
+  },
+  "fixture_description": "Constructed varying root, spine, shoulder and elbow rotations; float32 native-style arrays; official SOMA77 rest skeleton. These are not learned model outputs.",
+  "official_soma77_neutral_asset_sha256": "dc5fd8e39e0ff312f5d0f536a87ac22ac58445e13443fcb8ab54e6817cb97ce7",
+  "full_shape_fixture_validation": {
+    "source_clips": 20,
+    "scene_sequences": 6,
+    "counts": [
+      1,
+      3,
+      10
+    ],
+    "frames_per_scene": 120,
+    "render_resolution": [
+      320,
+      240
+    ],
+    "render_samples": 8,
+    "capture_times_s": [
+      0.0,
+      3.5
+    ],
+    "observed": {
+      "rgb_images": 60,
+      "joint_projection_records": 21560,
+      "nested_count_conditions_match": true,
+      "scenes": [
+        {
+          "id": "ensemble_a_n01",
+          "rgb_images": 10,
+          "joint_projection_records": 770
+        },
+        {
+          "id": "ensemble_a_n03",
+          "rgb_images": 10,
+          "joint_projection_records": 2310
+        },
+        {
+          "id": "ensemble_a_n10",
+          "rgb_images": 10,
+          "joint_projection_records": 7700
+        },
+        {
+          "id": "ensemble_b_n01",
+          "rgb_images": 10,
+          "joint_projection_records": 770
+        },
+        {
+          "id": "ensemble_b_n03",
+          "rgb_images": 10,
+          "joint_projection_records": 2310
+        },
+        {
+          "id": "ensemble_b_n10",
+          "rgb_images": 10,
+          "joint_projection_records": 7700
+        }
+      ]
+    },
+    "native_mujoco_frames_checked": 720,
+    "native_mujoco_joint_samples_checked": 258720,
+    "native_mujoco_max_error_m": 3.561376734039321e-15,
+    "blender_joint_max_error_m": 2.4162666659552775e-07,
+    "blender_projection_max_error_px": 3.075155529030392e-05,
+    "all_scene_inputs_hashed": true,
+    "canonicalization_maxima": {
+      "native_fk_max_error_m": 1.650955002485257e-07,
+      "native_rotation_max_error": 1.1455094839352142e-07,
+      "local_rotation_roundoff_max_abs": 3.3251493669617105e-08,
+      "canonical_fk_vs_native_positions_max_m": 1.4620442041391434e-07,
+      "canonical_global_vs_native_max_abs": 5.42312480478202e-08
+    }
+  },
+  "production_render_settings_check": {
+    "source_motion_kind": "validation_fixture",
+    "counts": [
+      10
+    ],
+    "capture_samples": 1,
+    "views": 5,
+    "image_count": 5,
+    "resolution": [
+      640,
+      480
+    ],
+    "render_samples": 64,
+    "joint_projection_records": 3850,
+    "native_joint_max_error_m": 2.394752760938044e-07,
+    "native_projection_max_error_px": 6.150311058060785e-05,
+    "visual_inspection": "Passed; full-group framing retained across count conditions; capsule/sphere proxy geometry."
+  },
+  "additional_checks": {
+    "python_compile": "passed",
+    "bash_syntax": "passed",
+    "plan_counts": "passed",
+    "no_gpu_failure": "Explicit generation-stage error; no motion NPZ files or images created",
+    "contact_channel_metadata": "Four- and six-channel cases passed; names/width mismatch rejected; absent contacts represented as zero channels",
+    "latest_exporter_full_ten_person_check": "120 frames and 92,400 joint samples passed; six contact names verified in saved reference metadata"
+  },
+  "not_validated": [
+    "GPU bootstrap",
+    "Actual Kimodo inference",
+    "Semantic quality of the intended generated dance prompts",
+    "Full 240-image capture",
+    "Dynamic simulation",
+    "Physical tracking or balance",
+    "Actuator policy learning",
+    "Retargeting to the earlier mechanical rig"
+  ],
+  "code_sha256": {
+    "dm_common.py": "d1f00f2512ec69243ada0cbdf3b75cf67f8d2dde4387b5a1d3aedb35abbeebe6",
+    "export_mujoco.py": "5521ca43beee49688e89d3b30bd1f30fc0b25d434bc0443142ebc0d2bf3239c3",
+    "generate_sources.py": "018d40bb9670e8af7302b076a764c12e8803b5da84b96d6d7977106cfaf68cbe",
+    "render_blender.py": "bf130c41d7d3f52902c8cb3b6a4e5beabd13fd09cc85eb597d66cf6592aedba0",
+    "run.py": "8715c185855cc21b9901fe605fda566073a5be91a1a3f050944685734d7e1d07",
+    "run.sh": "8142ab371f071841271c1db4131ad52193ddc9ba530ced46cf7484772b2f8dcd",
+    "setup.sh": "f3f4aec28abda3d6a71a52f728dc79b83faa44298697d4aafc545265f09c8dcb"
+  },
+  "config_sha256_file": "a70f56b0ab1f490680d40a4bc015e841a799d0c62fc5d8d5f738ae8091f16f7c"
+}
