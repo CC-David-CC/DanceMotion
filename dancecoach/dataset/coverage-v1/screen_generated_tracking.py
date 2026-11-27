@@ -12,7 +12,8 @@ args = parser.parse_args()
 writer = csv.writer(sys.stdout)
 writer.writerow(["shard", "frames", "peak_cm", "final_cm", "within_1cm",
                  "source_to_plan_peak_cm", "plan_to_actual_peak_cm",
-                 "first_source_to_plan_miss_s", "first_source_to_plan_miss_joint"])
+                 "first_source_to_plan_miss_s", "first_source_to_plan_miss_joint",
+                 "initial_stance_vector_bound_cm", "any_fixed_spacing_bound_cm"])
 for path in sorted(args.shards.glob("*/trajectory.npz")):
     with np.load(path) as trajectory:
         actual = trajectory["actual"]
@@ -33,6 +34,14 @@ for path in sorted(args.shards.glob("*/trajectory.npz")):
             frame = misses[0]
             time = trajectory["time_s"][frame]
             joint = trajectory["landmarks"][plan_error[frame].argmax()]
+        names = trajectory["landmarks"].tolist()
+        toe_vector = source[:, names.index("left_toe")] - source[:, names.index("right_toe")]
+        # Endpoint errors add. A fixed initial vector incurs at least half
+        # the vector change at one toe, even if both anchors translate.
+        initial_bound = 50 * np.linalg.norm(toe_vector - toe_vector[0], axis=1).max()
+        # The best constant spacing misses an extreme by half the range.
+        # At least one endpoint must absorb half of that spacing error.
+        any_spacing_bound = 25 * np.ptp(np.linalg.norm(toe_vector, axis=1))
         writer.writerow([path.parent.name, len(actual), error.max(),
                          error[-1].max(), bool(error.max() <= 1), plan_error.max(),
-                         tracking_error.max(), time, joint])
+                         tracking_error.max(), time, joint, initial_bound, any_spacing_bound])
