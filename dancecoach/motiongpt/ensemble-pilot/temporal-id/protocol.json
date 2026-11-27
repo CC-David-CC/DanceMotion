@@ -1,0 +1,9 @@
+{
+  "torso_length_m": [0.20, 0.85],
+  "min_vertical_component": 0.5,
+  "max_gap_samples": 2,
+  "position_slack_m": 0.20,
+  "max_speed_m_s": 1.5,
+  "confirm_observations": 2,
+  "scope": "Upright basic movements. Track each two-camera rig independently using only current and earlier samples. A track is reportable from its second observation. Gap measured in sampled instants. No known positions, identities, performer count or foot placements are supplied."
+}

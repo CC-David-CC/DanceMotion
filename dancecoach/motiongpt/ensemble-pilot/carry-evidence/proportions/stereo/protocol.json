@@ -1,0 +1,8 @@
+{
+  "variants":["both_views","either_view"],
+  "input":"Both sets of existing RGB-derived poses, synchronized per-frame camera intrinsics and extrinsics, first stereo anchor per anonymous track. Pose selection in each view uses the unchanged single-view segment rule. Hold out later stereo confirmations and simulator labels.",
+  "both_views":"Accept a geometric camera pair only when both views independently select its detections for the anchored dancer.",
+  "either_view":"Accept a geometric pair if at least one view identifies its detection and the other view agrees or abstains. Reject competing tracks claiming the same pair.",
+  "geometry":"Existing calibrated torso assignment: minimum three common torso landmarks with positive depth and mean reprojection error at most 3 pixels, one-to-one assignment.",
+  "screen":"For a track anchored before the crossing, correctly recover at least half its post-crossing ticks in both views with zero wrong or unresolved reports on either clip. Report gains and losses relative to strict fixed-only on exactly those ticks. Existing development fixtures."
+}

@@ -1,0 +1,8 @@
+{
+  "max_anchor_age_s": 0.40,
+  "max_anchor_center_distance_torsos": 0.75,
+  "min_separation_margin_torsos": 0.25,
+  "max_reprojection_px": 3.0,
+  "max_other_fixed_distance_torsos": 0.75,
+  "conditions": ["raw", "recent stereo", "recent stereo and separated fixed torso", "recent stereo and unique moving-view support", "all checks"]
+}

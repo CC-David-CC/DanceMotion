@@ -1,0 +1,8 @@
+canvas {width:100%;background:#101923;display:block;margin:.5rem 0}
+#views {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1rem}
+
+.phrase-views {display:flex;flex-wrap:wrap;gap:1rem}
+.phrase-views figure {flex:1 1 240px;min-width:0;margin:0}
+[hidden] { display: none !important; }
+
+#download-timing[hidden] + #transcript-label { display:none }

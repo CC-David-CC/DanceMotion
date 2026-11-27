@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 2611254101,
+    "side": "left",
+    "prompt": "Generate motion: standing in place, the person reaches their left hand straight up toward the ceiling and brings it down."
+  },
+  {
+    "seed": 2611254102,
+    "side": "right",
+    "prompt": "Generate motion: standing in place, the person reaches their right hand straight up toward the ceiling and brings it down."
+  },
+  {
+    "seed": 2611254103,
+    "side": "left",
+    "prompt": "Generate motion: a person raises the left arm high to answer a question, pauses overhead, then lowers the arm."
+  },
+  {
+    "seed": 2611254104,
+    "side": "right",
+    "prompt": "Generate motion: a person raises the right arm high to answer a question, pauses overhead, then lowers the arm."
+  },
+  {
+    "seed": 2611254105,
+    "side": "left",
+    "prompt": "Generate motion: the person stands upright and slowly lifts the left arm above their head while the other arm hangs down."
+  },
+  {
+    "seed": 2611254106,
+    "side": "right",
+    "prompt": "Generate motion: the person stands upright and slowly lifts the right arm above their head while the other arm hangs down."
+  }
+]

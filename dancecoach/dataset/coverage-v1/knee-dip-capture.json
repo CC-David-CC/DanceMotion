@@ -1,0 +1,38 @@
+[
+  {
+    "shard": "knee-bend-261133034-baseline",
+    "split": "train",
+    "group": "4efff29fc9e74aaa988c6023770c01ea0cbbdc0277056a850af979c82db98fce",
+    "skill": "knee-bend",
+    "seed": 261133034,
+    "prompt": "Generate motion: Standing on both feet, bend both knees a little and straighten up once, keeping both heels planted.",
+    "build": "baseline",
+    "trial": "dancecoach/dataset/coverage-v1/knee-dip-trials/261133034/knee-bend/baseline",
+    "frames": 651,
+    "path_seed": 67002
+  },
+  {
+    "shard": "knee-bend-261133034-large",
+    "split": "train",
+    "group": "4efff29fc9e74aaa988c6023770c01ea0cbbdc0277056a850af979c82db98fce",
+    "skill": "knee-bend",
+    "seed": 261133034,
+    "prompt": "Generate motion: Standing on both feet, bend both knees a little and straighten up once, keeping both heels planted.",
+    "build": "large",
+    "trial": "dancecoach/dataset/coverage-v1/knee-dip-trials/261133034/knee-bend/large",
+    "frames": 651,
+    "path_seed": 67002
+  },
+  {
+    "shard": "knee-bend-261133034-small",
+    "split": "train",
+    "group": "4efff29fc9e74aaa988c6023770c01ea0cbbdc0277056a850af979c82db98fce",
+    "skill": "knee-bend",
+    "seed": 261133034,
+    "prompt": "Generate motion: Standing on both feet, bend both knees a little and straighten up once, keeping both heels planted.",
+    "build": "small",
+    "trial": "dancecoach/dataset/coverage-v1/knee-dip-trials/261133034/knee-bend/small",
+    "frames": 651,
+    "path_seed": 67002
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "seed": 261140086,
+  "samples_per_prompt": 8,
+  "support": "right",
+  "prompts": {
+    "forward": "Stand on your right foot, lift your left foot straight forward, hold it there, then lower it and stand on both feet.",
+    "outward": "Stand on your right foot, lift your left foot sideways to the left, hold it there, then lower it and stand on both feet."
+  },
+  "conditioning": "Four prescribed ankle/toe paths. Frozen text-conditioned model. No measured future performance.",
+  "direction_min_leg_lengths": 0.12,
+  "direction_dominance_ratio": 2.0,
+  "min_direction_hold_seconds": 1.0,
+  "measurement": "Horizontal swing-ankle displacement relative to the stance ankle from the first generated frame. Initial hip line sets the outward axis. Initial mean ankle-to-toe heading projected orthogonal to that axis sets forward. Use the generated swing-leg length.",
+  "source_admission": "Require both established source screens and a continuous requested direction interval within their common reported hold. Save all proposals and null outcomes.",
+  "physical_admission": "For any source candidate, use independent bounded-motor trials, verify direction on actual joints and retain the existing action, contact, limits and strict native 1 cm gates.",
+  "latent_updates_per_block": 600,
+  "guided_slots": [
+    7,
+    8,
+    10,
+    11
+  ],
+  "horizontal_leg_lengths": 0.22,
+  "vertical_leg_lengths": 0.16,
+  "lift_s": [
+    2.2,
+    3.4
+  ],
+  "lower_s": [
+    6.2,
+    7.6
+  ],
+  "control_protocol_sha256": "f409786aaeea31ef24becbe2927de78609f4cf671de9209246ab160956c3f376"
+}

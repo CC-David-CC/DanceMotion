@@ -1,0 +1,70 @@
+{
+  "scope": "Single dancer, planted basic actions",
+  "split_unit": "generated performance and all its rig, room, camera and image derivatives",
+  "strata": [
+    {
+      "skill": "open-arms",
+      "training_seed": 261127130,
+      "development_seed": 261127134,
+      "test_rule": "first subsequent qualifying distinct source in ascending seed order",
+      "builds": [
+        "baseline",
+        "small",
+        "large"
+      ]
+    },
+    {
+      "skill": "raise-left",
+      "training_seed": 261127016,
+      "development_seed": 261127017,
+      "test_rule": "first subsequent qualifying distinct source in ascending seed order",
+      "builds": [
+        "baseline",
+        "small",
+        "large"
+      ]
+    },
+    {
+      "skill": "raise-right",
+      "training_seed": 261127032,
+      "development_seed": 261127033,
+      "test_rule": "first subsequent qualifying distinct source in ascending seed order",
+      "builds": [
+        "baseline",
+        "small",
+        "large"
+      ]
+    },
+    {
+      "skill": "right-wave",
+      "training_seed": 261128061,
+      "development_seed": 261128184,
+      "test_rule": "first subsequent qualifying distinct source in ascending seed order",
+      "builds": [
+        "baseline",
+        "small",
+        "large"
+      ]
+    },
+    {
+      "skill": "stand",
+      "training_seed": 261128064,
+      "development_seed": 261128066,
+      "test_rule": "first subsequent qualifying distinct source in ascending seed order",
+      "builds": [
+        "baseline",
+        "small",
+        "large"
+      ]
+    }
+  ],
+  "baseline_camera_experiment": {
+    "training_path_seeds": [
+      811,
+      812,
+      813
+    ],
+    "reserved_path_seed": 991
+  },
+  "clean_hz": 50
+}

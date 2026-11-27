@@ -1,0 +1,55 @@
+{
+  "controller_trial": "/home/dflanag3/Projects/DanceMotion/dancecoach/motiongpt/standing-set/whole-pose/articulated-knee-margin/raise-left/baseline",
+  "physics": {
+    "trial": "/home/dflanag3/Projects/DanceMotion/dancecoach/motiongpt/standing-set/whole-pose/articulated-knee-margin/raise-left/baseline",
+    "pose_violations": {},
+    "skill": "raise-left",
+    "build": "baseline",
+    "profile": "articulated-knee-margin",
+    "rig_sha256": "67eee206920571330b5a65a3c330f69a0b11c8b900e7058e915b5b48bb1e52a5",
+    "peak_cm": 0.28271609179758844,
+    "final_cm": 0.10988067750043093,
+    "generated_peak_cm": 13.932161991774707,
+    "generated_final_cm": 11.24411826008855,
+    "source_action": {
+      "displacement_m": 0.08816242218017578,
+      "range_m": [
+        0.012033059261739254,
+        0.08799631893634796
+      ],
+      "peak_height_m": [
+        0.3046613931655884,
+        -0.46966391801834106
+      ],
+      "raises": 1,
+      "action_pass": true,
+      "in_place": true
+    },
+    "motion": {
+      "displacement_m": 0.0019478495555494764,
+      "range_m": [
+        0.0038407137290139568,
+        0.0006874582993268048
+      ],
+      "peak_height_m": [
+        0.29129102964867326,
+        -0.5370658721529571
+      ],
+      "raises": 1,
+      "action_pass": true,
+      "in_place": true
+    },
+    "sole_support": true,
+    "peak_sampled_torque_Nm": 12.960495511547094,
+    "peak_torque_fraction": 0.10800412926289245,
+    "most_loaded_actuator": "torque_thoracic_0",
+    "frames": 351,
+    "steps": 7000,
+    "passed": true
+  },
+  "admission": {
+    "accepted": true,
+    "target": "planted_plan",
+    "geometry_sha256": "55d4da9e5f79b6d6edae71fa3d263a30ad3fd0fc2d2d80ff717b2d15ab1b1352"
+  }
+}

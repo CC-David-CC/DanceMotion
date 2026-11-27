@@ -1,0 +1,182 @@
+{
+  "hy_motion": {
+    "anonymous_checkpoint_http": 206,
+    "first_bytes_hex": "504b0304000008080000000000000000",
+    "range": "bytes 0-15/4171703514",
+    "checkpoint": "https://huggingface.co/tencent/HY-Motion-1.0/resolve/620dd559f8d964aac2f82f1204fe6a35ad8ad14d/HY-Motion-1.0/latest.ckpt",
+    "disposition": "Excluded as a DanceCoach training-data generator under section 5(b) of the community license.",
+    "license_url": "https://huggingface.co/tencent/HY-Motion-1.0/blob/main/LICENSE.txt"
+  },
+  "omnicontrol": {
+    "host": "llm-60",
+    "code_commit": "76336a6e78f074f3ba7059643414b91a1eced9f2",
+    "path": "/home/dflanag3/dancecoach-motion/omnicontrol/save/omnicontrol_ckpt/model_humanml3d.pt",
+    "bytes": 174792507,
+    "sha256": "886b722e95496f4ceafd704c4e1d0578888733d12ce67429677b80a91a9c36d0",
+    "archive_sha256": "1e5e90939866d37574ba65d64a7596b579ad5302a3d5c4a989cc5af7ac8b739f",
+    "tensor_count": 238,
+    "code_url": "https://github.com/neu-3dvi/OmniControl",
+    "inference": "Ran 42 distinct text-and-spatially conditioned HumanML3D clips at 20 Hz on llm-60 using the full 1,000-step sampler.",
+    "raw_screen": "omni-balance/screen.json",
+    "fixed_preroll_screen": "omni-excerpts/screen.json",
+    "physics": "omni-balance-qualification.json"
+  },
+  "momask": {
+    "host": "llm-60",
+    "checkout": "/home/dflanag3/dancecoach-motion/MoMask",
+    "source": "https://github.com/EricGuo5513/momask-codes",
+    "code_commit": "94a6636c9c463b7a9414c3401a6f1b67e6c51824",
+    "weights_google_drive_id": "1vXS7SHJBgWPt59wupQ5UUzhFObrnGkQ0",
+    "weights_archive_sha256": "3ed737fe352c4cdc671b0c133d6c0090690468d58832bd883686188d5f333ec7",
+    "provenance": "momask-balance/model.json",
+    "generation_command": "NUMPY_EXPERIMENTAL_DTYPE_API=1 .venv/bin/python momask_generate.py momask-balance",
+    "environment": "Python 3.12, numpy 1.26.4, torch 2.9.1+cu128, torchvision 0.24.1+cu128, OpenAI CLIP a1d071733d7111c9c014f024669f959182114e33",
+    "screen": "momask-balance/screen.json",
+    "preroll_screen": "momask-excerpts/screen.json",
+    "admitted": 0
+  },
+  "mdm_50_step": {
+    "host": "llm-60",
+    "source": "https://github.com/GuyTevet/motion-diffusion-model",
+    "weights_url": "https://drive.google.com/file/d/1cfadR1eZ116TIdXK7qDX1RugAerEiJXr/view",
+    "archive_sha256": "4d87cd647b89752d16867f25972e30e561ea7e3e138098abb1d333ddb3d157ac",
+    "checkpoint_path": "/home/dflanag3/dancecoach-motion/motion-diffusion-model/save/humanml_enc_512_50steps/model000750000.pt",
+    "command": "NUMPY_EXPERIMENTAL_DTYPE_API=1 ../MoMask/.venv/bin/python mdm_generate.py mdm-balance",
+    "first_clip": "mdm-balance/left-stance/261140000-0/generation.json",
+    "screen": "mdm-balance/screen.json",
+    "preroll_screen": "mdm-excerpts/screen.json",
+    "admitted": 0
+  },
+  "closd": {
+    "host": "llm-60",
+    "model_revision": "de7106b947b6f70700b5320d1cd61fef4a9ebc9b",
+    "code_commit": "d8950bdb78312fcd2844f336b3fc079e7368c87f",
+    "files": [
+      {
+        "source": "checkpoints/closd/CLoSD_t2m_finetune/Humanoid.pth",
+        "path": "/home/dflanag3/dancecoach-motion/CLoSD/output/CLoSD/CLoSD_t2m_finetune/Humanoid.pth",
+        "bytes": 216577317,
+        "sha256": "62577dd2d127888108224d50b7a566eca0fdb650553d8564e268f72a80a2da84"
+      },
+      {
+        "source": "checkpoints/dip/DiP_no-target_10steps_context20_predict40/model000200000.pt",
+        "path": "/home/dflanag3/dancecoach-motion/CLoSD/closd/diffusion_planner/save/DiP_no-target_10steps_context20_predict40/model000200000.pt",
+        "bytes": 232011477,
+        "sha256": "9d667b9124e57a5906a3fd3ce45934a2df0e475bc57395dd63bb76e3641491b3"
+      },
+      {
+        "source": "checkpoints/dip/DiP_no-target_10steps_context20_predict40/args.json",
+        "path": "/home/dflanag3/dancecoach-motion/CLoSD/closd/diffusion_planner/save/DiP_no-target_10steps_context20_predict40/args.json",
+        "bytes": 1767,
+        "sha256": "daa7f59050525ca5070e7e5426445ad178cf826c026348b4fd92214e3efb56da"
+      }
+    ],
+    "source": "https://github.com/GuyTevet/CLoSD",
+    "state": "Native DiP planner inference verified on llm-60. The published Isaac Gym tracking policy is staged. DanceCoach MuJoCo actuation is scored separately.",
+    "generator": "dip_generate.py",
+    "verification": "dip_verify.py",
+    "comparison": "dip-comparison.json",
+    "source_selection": "dip-physics-180/selection.json",
+    "instructions": "From the pinned CLoSD checkout run HF_HUB_OFFLINE=1 NUMPY_EXPERIMENTAL_DTYPE_API=1 ../MoMask/.venv/bin/python dip_generate.py guides.npz . --refine-steps 180. Use solved-guides/guides.npz, the archived HumanML statistics and the DistilBERT files in distilbert/distilbert-base-uncased. The runner uses joblib.",
+    "text_encoder_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "text_encoder_repo": "distilbert/distilbert-base-uncased",
+    "multi_target_checkpoint_sha256": "3ca68ae54975946b3fe5c6cd64a6eafc439b5fc43c166bc9a98d1c43aeef6618",
+    "multi_target_path": "closd/diffusion_planner/save/DiP_multi-target_10steps_context20_predict40/model000300000.pt",
+    "reference_guide": "solved-guides/lineage.json",
+    "cue_comparison": "dip-cue-check.json",
+    "physical_comparison": "dip-physics-180/absolute-reference.json",
+    "feedback_calibration": "dip-feedback-guides/roundtrip.json",
+    "written_balance": {
+      "command": "From ~/dancecoach-motion/CLoSD on llm-60 run HF_HUB_OFFLINE=1 NUMPY_EXPERIMENTAL_DTYPE_API=1 ../MoMask/.venv/bin/python dip_generate.py guides.npz . --prompt 'Stand on your left leg, hold still, then return to both feet.' --seed 261140054 --samples 4",
+      "verification": "Run dip_verify.py on the resulting dip-prompt directory in the same environment. Copy that directory into the local balance pilot. In the local numpy/scipy/mujoco environment run t2m_screen.py BANK then dip_physics.py BANK.",
+      "benchmarks": [
+        "dip-prompt-290ab78a6c0595a14a7e",
+        "dip-prompt-b76e726a83be12e6b4c2"
+      ],
+      "scope": "Single explicitly sided balance with two known guide performances. Source screening and native physical acceptance are separate."
+    }
+  },
+  "dart": {
+    "host": "llm-60",
+    "model": "DartControl BABEL denoiser and paired motion VAE",
+    "staging": "dart-staging.json",
+    "gpu_check": "dart-weight-check.json",
+    "saved_features": "dart-weight-check.npz",
+    "check_script": "dart_weight_check.py",
+    "command": "From ~/dancecoach-motion/DART on llm-60 run PYTHONPATH=.dancecoach-deps ../MoMask/.venv/bin/python dart_weight_check.py",
+    "upstream": "https://github.com/zkf1997/DART",
+    "state": "Guided written motions run through native DART decoding, bounded free-root MuJoCo motors, two-room Blender capture and calibrated 50 Hz labels. See the action matrix for verified scope by motion and body size.",
+    "runner": "dart_rollout.py",
+    "screen": "dart_screen.py",
+    "decoder_test": "dart_decode_check.py",
+    "results": "dart-results.json",
+    "rig_prefix": "dart-rig-prefix.json",
+    "wave_guide": "dart-wave-61/right-wave/261140061-00/motion.npz",
+    "typed_command": "From ~/dancecoach-motion/DART on llm-60 run PYTHONPATH=.dancecoach-deps ../MoMask/.venv/bin/python dart_rollout.py NEW_BANK --prompt \"Stand in place and wave your right hand twice.\" --action right-wave --seed 261140063 --samples 4 --planted-steps 240 --rig-prefix dart-rig-prefix.npz --upright --arm-guide dart-wave-61/right-wave/261140061-00/motion.npz --ease-arm-guide --leg-rig dart-leg-geometry.npz",
+    "evaluation": "Run dart_decode_check.py BANK in the pinned GPU environment. In the local NumPy/SciPy/MuJoCo environment run dart_screen.py BANK, dart_physics.py BANK, then dart_double_support.py BANK --use-legs --sigma 1 --arm-detail --arm-start-sigma .65 --contact-method native-pressure. Run dart_sibling_trials.py BANK to test the other passing samples with the same initial source pose. Keep all descendants of an arm guide in the same data split.",
+    "dependencies": {
+      "DART": "bb67ae1ed6ce051080468bf15bc6e54a6c3f8417",
+      "loralib": "0.1.2",
+      "clip": "OpenAI ViT-B/32",
+      "standing_pose_drive_id": "1Qy_zj9FIBX1qwqRUqDQlilqQ4cGDIU66",
+      "normalization_drive_id": "1pz8H_0U0daO_-bvvzaG--zNkqDG91dIl",
+      "rest_joint_release": "e1c219c99b4b94ba48be1fb6a1cbc64ecee4c954"
+    },
+    "paired_leg_check": "dart-leg-comparison.json",
+    "typed_replay": "dart-typed-leg-63/wave-verified.mp4",
+    "typed_physics": "dart-typed-leg-63/double-support-whole-body-arm-detail-smooth1.json",
+    "rehearsed_physics": "dart-typed-leg-63/double-support-whole-body-smooth1-rehearsal1.json",
+    "camera_check": "dart-typed-leg-63/capture-baseline/capture-check.json",
+    "view_labels": "dart-typed-leg-63/capture-baseline/view-quality.json",
+    "camera_replay": "dart-typed-leg-63/capture-baseline/camera-replay.mp4",
+    "new_guide_screen": "dart-typed-leg-64/action-check.json",
+    "development_capture_inventory": "dart-typed-leg-63/capture-baseline/inventory.json",
+    "basic_suite": "dart_basic_suite.py",
+    "basic_results": "dart-basic-evidence.json",
+    "camera_coverage": "dart-view-coverage.json",
+    "source_reach_feedback": "dart_reach_guide.py",
+    "native_contact_pressure": "dart_pressure_forces.py",
+    "camera_command": "From the repository root, bash dancecoach/dataset/coverage-v1/balance-pilot/dart_render_take.sh TRIAL RELATIVE_OUTPUT_DIR 261140065. This uses the staged llm-60 Blender checkout and preserves the full-resolution output there.",
+    "current_controller": "double-support-whole-body-arm-detail-smooth1-arm-start0.65-native-pressure"
+  },
+  "sprongmotion": {
+    "host": "llm-60",
+    "directory": "/home/dflanag3/dancecoach-motion/SprongMotion",
+    "upstream": "https://huggingface.co/SegerEnd/SprongMotion-14M",
+    "revision": "f1c84bf0819fc408fd27187c3ecfd323e3e9412c",
+    "license": "Apache-2.0 for the weights",
+    "data_source": "https://huggingface.co/datasets/SegerEnd/SprongMotion-100K",
+    "weights": "SprongMotion-14M-v1.0-Q8_0.gguf",
+    "bytes": 33337824,
+    "sha256": "68fbd311a0d7d75f60508b35254171583c85880e7e124140457b57ac84c5de9d",
+    "runtime": "https://github.com/SegerEnd/sprongmotion-runtime",
+    "runtime_commit": "e11fe9ae04cefdf964345670eea0427e4d0049a3",
+    "build": "make -C runtime build/libsprongmotion.a && cc -std=c11 -O2 -Iruntime/include sprong_export.c runtime/build/libsprongmotion.a -lm -pthread -o sprong_export",
+    "generate": "python3 sprong_generate.py . NEW_DIRECTORY stand raise-left raise-right open-arms right-wave",
+    "generator": "sprong_generate.py",
+    "exporter": "sprong_export.c",
+    "screen": "sprong_screen.py",
+    "screen_records": {
+      "stand": "sprong-basic/stand/screen.json",
+      "raise-left": "sprong-basic/raise-left/screen.json",
+      "raise-right": "sprong-basic/raise-right/screen.json",
+      "open-arms": "sprong-basic/open-arms/screen.json",
+      "right-wave": "sprong-basic/right-wave/screen.json"
+    },
+    "native_hz": 20,
+    "native_joints": 22,
+    "seconds": 10,
+    "device": "CPU",
+    "unique_clips": 40,
+    "reproduced": "The eight 10-second wave trials were generated twice and their native joint buffers matched byte-for-byte.",
+    "wave_native_physics": "sprong-wave/double-support-whole-body-arm-detail-smooth1.json",
+    "source_action_passes": {
+      "stand": 8,
+      "raise-left": 5,
+      "raise-right": 8,
+      "open-arms": 6,
+      "right-wave": 1
+    },
+    "five_action_comparison": "sprong-basic/comparison.json"
+  }
+}

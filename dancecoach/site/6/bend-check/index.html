@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Inspect the hip and knee estimates</title><link rel="stylesheet" href="../../lab.css">
+<style>canvas{width:100%;max-width:640px;height:auto;background:#bcc3c9} input[type=range]{width:min(90%,600px)} #readout{font-variant-numeric:tabular-nums}</style>
+<main><a href="../">← Motion laboratory</a><h1>Inspect the hip and knee estimates</h1>
+<label>Build <select id="build"><option value="torso">Longer torso</option><option value="shin">Longer shin</option><option value="thigh">Longer thigh</option></select></label>
+<p>Front view on the left, oblique on the right. The rings show where the phone estimator placed the hips and knees.</p>
+<video hidden playsinline muted preload="auto" src="../bend-human-plain.mp4"></video><canvas width="640" height="320" aria-label="Front and oblique video frames with estimated hips and knees"></canvas>
+<p><button id="play">Play</button> <label>Sample <input type="range" id="frame" min="0" max="48" value="0"></label></p><p id="readout" role="status"></p>
+<p>The agreement check requires all four reconstructed joints to land within five pixels of both cameras’ detections when projected back into those views. This experimental cutoff applies to these 320-pixel views. No build passed near the deepest point, so the coach cannot rank bend depth from these screened samples.</p>
+<a href="../bend-stereo-agreement.json">Agreement measurements</a></main><script type="module" src="viewer.js"></script></html>

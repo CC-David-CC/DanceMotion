@@ -1,0 +1,5 @@
+.saved-phrase canvas { width: min(100%, 360px); height: auto; }
+.saved-phrase input[type=range] { display: block; width: 100%; margin: .75rem 0; }
+[hidden] { display: none !important; }
+.wrist-review figure { display: inline-block; width: min(100%, 360px); margin: .5rem .5rem .5rem 0; }
+.wrist-review canvas { width: 100%; height: auto; }

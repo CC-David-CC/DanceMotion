@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare the right wrist hold · DanceCoach</title><link rel="stylesheet" href="../../lab.css"><main>
+<a href="../">← Motion laboratory</a><h1>Did the dancer hold the right wrist higher?</h1>
+<p>The two cameras captured the original wrist at 3.82 s. The model could not estimate its height at that sample. Inspect each take to see which measurements support the comparison.</p>
+<label>Take <select id="take"><option value="original">Original</option><option value="retry">Retry</option></select></label>
+<label>Camera sample <input id="sample" type="range" min="0" max="11" value="6" step="1"></label>
+<p id="reading" role="status"></p><img id="views" width="960" height="360" style="width:100%;height:auto" alt="Synchronized front and oblique camera images">
+<p><a href="../?ask=wrist-hold#question">Ask the coach about the missing wrist estimate</a> · <a href="../../10/review/peak-support.png">Compare with the simulation after inspection</a></p>
+<section><h2>What if both holds cover 0.40 seconds?</h2><p>We rendered the same performances again at five samples per second and used the same model. For each take, we found the highest wrist level reached at all three samples in a 0.40-second window. The model placed the right wrist 0.084 physical arm lengths lower on the retry. The simulator gave a drop of 0.174 at the camera times and 0.198 across its 50 Hz trajectory.</p>
+<figure style="margin:0"><a href="hold-windows.jpg"><img src="hold-windows.jpg" style="width:100%;height:auto" alt="Three front-camera images from each model-selected wrist hold, with simulation timestamps"></a><figcaption>The model selected 2.42–2.82 s in the original and 1.22–1.62 s in the retry. The highest original window at the camera times was 3.22–3.62 s.</figcaption></figure><p>The original estimate at 3.82 s was still missing. The denser samples around it preserved the highest reference window for this comparison. <a href="equal-rate.json">Inspect both wrists and all reference windows</a>. <a href="equal/">Inspect each equal-duration window and discuss the comparison</a>.</p></section>
+</main><script type="module" src="inspect.js"></script></html>

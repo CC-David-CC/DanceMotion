@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Follow a dancer with one camera</title><link rel="stylesheet" href="../../../lab.css"><link rel="stylesheet" href="../crossing.css">
+<main><a href="../">Two-camera crossing</a><h1>Follow a dancer with one camera</h1>
+<p>Yellow rings mark where the observer located track 1. The left camera is fixed and the right camera moves. A ring in the fixed view alone supports a 2D observation. Two rings mark a stereo association.</p>
+<video src="observed.mp4" preload="auto" controls loop playsinline></video>
+<button id="cross" disabled type="button">Seek to crossing</button><p id="sample" aria-live="off"></p>
+<h2>Ask about this replay</h2><p>The coach reads the camera observation intervals. Try “Which camera had the track here?” and “When did both cameras pick it up again?”</p>
+<section id="history"></section><form><label>Question <input required maxlength="500" name="question"></label><button disabled>Ask coach</button></form><p id="status" role="status"></p>
+<h2>What the evaluator verified</h2>
+<p>The fixed view carried dancer 004 across the overlap. Of 202 possible dancer observations, 23 were confirmed by both cameras and 65 more were supported by the fixed view alone. The observer never established a track for dancer 001. Ten transitions from fixed-only back to stereo kept the correct identity. At 5 Hz there was one stereo observation and no verified crossing.</p>
+<p><a href="scores.json">Evaluation results</a> · <a href="observations.json">Camera observation intervals</a> · <a href="observer.zip">Frozen decisions, inputs and scripts</a></p></main><script type="module" src="chat.js"></script></html>

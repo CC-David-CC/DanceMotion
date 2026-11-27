@@ -1,0 +1,51 @@
+{
+  "seed": 261140086,
+  "samples_per_prompt": 8,
+  "support": "right",
+  "prompts": {
+    "forward": "Stand on your right foot, lift your left foot straight forward, hold it there, then lower it and stand on both feet.",
+    "outward": "Stand on your right foot, lift your left foot sideways to the left, hold it there, then lower it and stand on both feet."
+  },
+  "conditioning": "Same four shoe paths plus a horizontal pelvis, chest and head translation toward the stance shoe.",
+  "direction_min_leg_lengths": 0.12,
+  "direction_dominance_ratio": 2.0,
+  "min_direction_hold_seconds": 1.0,
+  "measurement": "Horizontal swing-ankle displacement relative to the stance ankle from the first generated frame. Initial hip line sets the outward axis. Initial mean ankle-to-toe heading projected orthogonal to that axis sets forward. Use the generated swing-leg length.",
+  "source_admission": "Require both established source screens and a continuous requested direction interval within their common reported hold. Save all proposals and null outcomes.",
+  "physical_admission": "For any source candidate, use independent bounded-motor trials, verify direction on actual joints and retain the existing action, contact, limits and strict native 1 cm gates.",
+  "latent_updates_per_block": 600,
+  "guided_slots": [
+    7,
+    8,
+    10,
+    11,
+    0,
+    9,
+    15
+  ],
+  "horizontal_leg_lengths": 0.22,
+  "vertical_leg_lengths": 0.16,
+  "lift_s": [
+    2.2,
+    3.4
+  ],
+  "lower_s": [
+    6.2,
+    7.6
+  ],
+  "control_protocol_sha256": "985992882ae02819221f52db619e5c5f2e57e253988e9bf3aba4ec4322a70033",
+  "transfer_s": [
+    0.4,
+    2.1
+  ],
+  "return_s": [
+    7.6,
+    9.3
+  ],
+  "target": "Upper-body displacement equals the horizontal vector from the ankle midpoint to the stance ankle.",
+  "physical_selection": "For each direction take the source candidate with the longest direction hold, breaking ties by batch index. Test on all three matched rigs with the checked starting pose.",
+  "control_path_sha256": {
+    "forward": "718a70478d8dfb9ac49734a7ef867bc1163a99c50d89dd7f435ed7127f0d5e61",
+    "outward": "42dd7655cfba3a8a06f59d38a3a5735e5cc4af5c66f3752cba753175b9ee3ff0"
+  }
+}

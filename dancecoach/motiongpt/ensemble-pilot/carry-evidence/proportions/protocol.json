@@ -1,0 +1,13 @@
+{
+  "question": "Can projected body segment lengths recover a stereo-anchored dancer in a stationary camera after an interruption?",
+  "cases": ["travel", "orbit"],
+  "anchor": "First frozen stereo identification per anonymous track, kept fixed for the entire clip. Later stereo reports are withheld from the candidate selector.",
+  "inputs": "Fixed-camera RGB-derived 2D poses, tick, initial stereo track number and fixed detection index. No calibration, reference identities or projections.",
+  "segments": ["shoulder-hip", "hip-knee", "knee-ankle"],
+  "min_shared_segments": 2,
+  "max_median_log_length_error": 0.14,
+  "min_runner_up_margin": 0.10,
+  "variants": ["one_visible_allowed", "two_distinguishable"],
+  "scoring": "Score every tick after each initial anchor including ticks with no detections. Require an evaluator-matched original stereo anchor in both views for a claim to be correct. Separate ticks before and after the camera-order reversal, report wrong, unresolved and withheld. Development fixtures, no tuning on outcomes.",
+  "screen": "Continue to a fresh test only if the same variant has zero wrong or unresolved reports and correctly reports at least half of eligible post-crossing ticks on both fixtures."
+}

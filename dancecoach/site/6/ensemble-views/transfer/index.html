@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Six dancers on two camera rigs</title><link rel="stylesheet" href="../../../lab.css"><link rel="stylesheet" href="transfer.css">
+<main><a href="../">Group dance camera views</a><h1>Six dancers on two camera rigs</h1>
+<p>Six separately simulated MuJoCo performances share the room. Each camera layout captures the same eight instants. The wrist models trained on different source motions.</p>
+<label>Camera layout <select id="rig"><option value="">Changed angles and wider lens</option><option value="original/">Earlier layout</option></select></label>
+<label>Observation <select id="sample"></select></label>
+<label>Wrist estimates <select id="model"><option value="">Frozen observer</option><option value="swap-">Swap wrists</option><option value="rgb-heatmap-">RGB wrist model</option><option value="shuffled-heatmap-">Shuffled crop control</option><option value="physical-rgb-heatmap-">Actuated training</option><option value="physical-shuffled-heatmap-">Actuated training, shuffled</option><option value="arm-fit-">Arm-sweep weights</option><option value="step-fit-">Small-step weights</option></select></label>
+<canvas id="frame" width="640" height="480" aria-label="Camera image with wrist estimates and reference rings"></canvas>
+<p>Rings show realized wrists and crosses show all reported estimates. Pink marks left, cyan marks right.</p><p id="status" role="status"></p>
+<h2>Held-out wrist measurements</h2><table><thead><tr><th>Rig</th><th>Model</th><th>Accurate 2D wrists / 480</th><th>Reconstructed wrists / 96</th><th>Median error (cm)</th></tr></thead><tbody></tbody></table>
+<p>3D scores use exact cameras and reference dancer associations. Median error covers only wrists with two or more reporting cameras. Each rig uses the group’s bounding box for framing.</p>
+<p>The RGB wrist model learned from 1,600 labeled person crops. It sees only the pixels inside each detected torso crop. The shuffled control assigns another detection’s normalized prediction to that crop. Both preserve the frozen observer’s wrist availability. <a href="rgb-wrist-model.zip">Weights, inference and example</a> · <a href="rgb-wrist-training.zip">Training crops and targets</a></p>
+<p>The actuated training run used the same model architecture, 1,600 crops and 1,200 optimizer updates. Each of three new source motions drove two simulated body builds. <a href="paired-wrist-errors.json">Errors on wrists reconstructed by all three models</a> · <a href="actuated-wrist-model.zip">Weights and example</a> · <a href="actuated-wrist-training.zip">Training captures, calibration, joint labels and crops</a></p>
+<p><a href="confidence/">Inspect which two-camera estimates pass a geometric confidence check</a></p>
+<h2>How large is the error for the same dancer?</h2>
+<p>These medians use only the wrist samples that all three methods reconstructed. Arm length is measured shoulder to elbow to wrist on the simulated dancer at that instant.</p>
+<table><thead><tr><th>Rig</th><th>Method</th><th>Shared wrists / 96</th><th>Median error (cm)</th><th>Median error (arm lengths)</th></tr></thead><tbody id="paired"></tbody></table>
+<p><a href="physical-six.zip">Changed-rig captures and predictions</a> · <a href="original/physical-six.zip">Earlier-layout captures and predictions</a> · <a href="verification.json">Geometry checks</a></p>
+</main><script type="module" src="transfer.js"></script></html>

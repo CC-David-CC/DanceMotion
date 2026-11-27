@@ -1,0 +1,31 @@
+{
+  "prompt": "Stand on your right foot, lift your left foot, hold your balance, and lower it back to the floor.",
+  "seed": 261140081,
+  "samples": 4,
+  "window_updates": 600,
+  "source_check": "both existing full-clip screens; save every proposal",
+  "physics_check": "Every passing source on all three MRI adult rigs with half-millisecond integration. Right-aware pressure-transfer and torque tracking baseline. Separately evaluate shared-shoe fit on a right-stance donor when available.",
+  "full_body_guide": "Existing measured right-stance trajectory from a separate OmniControl performance, shared standing conditioning prefix; development only.",
+  "gates": {
+    "upright_hold_s": 2,
+    "clearance_mm": 30,
+    "pelvis_tilt_deg": 15,
+    "allowed_floor_mm": 1,
+    "allowed_self_overlap_mm": 1,
+    "max_source_error_strict_mm": 10,
+    "final_both_loaded": true
+  },
+  "input_sha256": {
+    "dip_generate.py": "a1d0430bd980fe93c26bdefb727c97f13033d8962acaf64d0959592ca2b0167c",
+    "screen.py": "9123d444d262521f11df6ec0bcbcdc9e30443ca6efd41e0088cd5137ddf871b3",
+    "t2m_screen.py": "032a7ce36777aa69d290d53acd2d18f75d06b6b31e61bdbc1ee4ed07ce5764c2",
+    "dip_physics.py": "8bced34b5ae5d6d091c33d62ef279fced1c6e6a066d5391eacf1325606230974",
+    "support_transfer.py": "1589be0dfe7614799efcf2f659b8791dca7edd38e9556df4162ad3161a19bc35",
+    "contact_inverse.py": "d0de4f93dc343fc04fa31bba741b716299a3e6b1f8bb44387a6998b54cac8a2d",
+    "dip_shared_shoes.py": "13e0f47bca4972812fa7934674de74bab82b1c3098a2c91f65117360ad546b4e",
+    "verify_support_transfer.py": "bd38f67a25b99b12a529a1a8a3dcf794fb7cd1c9a424994a710b52882e4503c7",
+    "../../../motiongpt/whole_pose_trial.py": "a4e56660e633c00d62eae03eb5ec1c161b765f52c53081ac619bdf947f25db7c",
+    "dip-feedback-guides/standing-prefix/base.npz": "a029c0ae52dcc6bfe6354c5db0b82d53433913712fa241a3b325f069294f7f00",
+    "dip-feedback-guides/standing-prefix/calibrated.npz": "8b6f8e44e0abc64bb7562c39ed5fc2c98371288d7f6553e4638e3aeab3e5d417"
+  }
+}

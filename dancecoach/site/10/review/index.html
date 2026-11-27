@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Review rehearsal intervals</title><link rel="stylesheet" href="../../lab.css"><link rel="stylesheet" href="replay.css"><main>
+<a href="../">← Rehearsal setup</a><h1>Review rehearsal intervals</h1>
+<p>Open a marked-repetitions download to replay the camera views saved by the laptop. If you included the conversation, select a question to replay its matching repetition. Open the laptop’s room timing export to inspect the camera snapshots counted and the time taken to answer questions. If you included phrase questions and coach answers in the download, choose a question to revisit that exchange. Add the independent reviewer’s phone reference from the same rehearsal to score the marked intervals. You can replay a saved answer with just the laptop timing export and its teacher review. Select the teacher’s answer reviews together to inspect each answer, its corrections and its cited intervals. If the teacher included camera images, you can open the pair used to judge framing, inspect the wrist peak, or mark a visible cue between snapshots. These replay selections last until you change the review or reload the page. Files are read locally.</p>
+<section aria-labelledby="camera-replays"><h2 id="camera-replays">Simulated camera replays</h2>
+<p><a href="./rehearsal-stereo-replay.mp4">Replay two dancers through two moving cameras</a>. Cyan and yellow outlines show the reconstructed torsos at five samples per second. A missing outline marks a gap in stereo coverage.</p>
+<p><a href="./rehearsal-ankle-event.mp4#t=3.4,6.2">Inspect the right-foot lift from 3.4 seconds</a> in the Side and Handheld views. The observer confirms the lift at 3.8 seconds. Coverage was insufficient to confirm the other dancer’s lift.</p>
+<p>Watch two synchronized views of the repeated left-foot lift on the <a href="./double-lift-small.mp4">small rig</a> or <a href="./double-lift-baseline.mp4">baseline rig</a>.</p>
+<p><a href="./two-dancer-control.mp4">Compare both dancers together and separately</a> at the same 16 timestamps. Across two views, the pose detector matched 2 of 64 torsos with both dancers present and 56 of 64 in the solo renders.</p>
+<p><a href="./single-lift-ankle-height.png">Compare two- and three-camera ankle heights with MuJoCo during a simulated lift</a></p></section>
+<button id="example" type="button">Open simulated wrist-raise review</button>
+<button id="identity-example" type="button">Replay a corrected dancer identification</button>
+<p id="identity-example-note" hidden>Two simulated phones recorded an arm raise. Choose a question to follow the initial comparison, the uncertainty about the dancer’s identity and the comparison after confirmation. The ratings are scripted. <a href="./companion-wrist.html">Inspect the wrist when the front view lost it</a>.</p>
+<p id="example-note" hidden>This example uses two browser cameras playing a simulated dancer. The phrase marks and teacher ratings were scripted. You can replay the original and retry and inspect the frames cited by the coach.</p>
+<section id="example-chat" hidden><form><label>Ask about the simulated rehearsal<textarea maxlength="500" required placeholder="Did the right wrist rise higher on the retry?"></textarea></label><button>Ask the coach</button></form><p role="status"></p><div id="example-answers"></div></section>
+<label>Room timing, marked repetitions or saved wrist review <input id="timing" type="file" accept=".json,application/json"></label>
+<label>Phone reference for interval review <input id="reference" type="file" accept=".json,application/json"></label>
+<label>Teacher answer reviews (optional) <input id="teacher" type="file" multiple accept=".json,application/json"></label><button hidden id="remove-teacher">Remove answer reviews</button>
+<label hidden id="turn-label">Question <select id="turn"></select></label>
+<p id="status" role="status"></p><section id="results" aria-live="polite"></section><section id="marked-replay"></section>
+</main><script type="module" src="review.js"></script></html>

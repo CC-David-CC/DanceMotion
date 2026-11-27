@@ -1,0 +1,1 @@
+#views{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:.65rem}figure{margin:0}canvas{width:100%;height:auto;cursor:crosshair}main{max-width:1050px}form input{max-width:100%;box-sizing:border-box}#answers button{margin:.25rem}

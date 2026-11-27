@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wave or arm raise?</title><link rel="stylesheet" href="../../lab.css"><main>
+<a href="../">Rehearsal setup</a><h1>Wave or arm raise?</h1>
+<p>Watch each simulated performance from the front and side angle. Select a sweep to seek both views to the frame the tracker counted.</p>
+<label>Performance <select id="clip"><option value="wave">Right-hand wave</option><option value="raise">Straight right-arm raise</option></select></label>
+<video id="video" muted playsinline controls preload="auto" width="320" style="max-width:100%"></video>
+<p id="summary" aria-live="polite"></p><div id="sweeps"></div>
+<p>The tracker counts a cycle after two alternating 8 cm sweeps during one interval with the right wrist above its shoulder in both views and in reconstructed 3D. Both recordings use the same stationary, calibrated cameras at 50 fps.</p>
+<details><summary>How precise is the timing at phone sampling rates?</summary><p>We sampled the two-wave recording at five frames per second, shifting each camera’s start independently. The tracker counted two waves in all 100 tested combinations. None placed all four sweeps within 80 ms of their simulated times. The replay above uses the original 50 fps measurements.</p></details>
+<p><button id="mark-cue" type="button" disabled>Mark count two at the playhead</button> <button id="clear-cue" type="button" hidden>Clear mark</button> <span id="cue-status" role="status"></span></p>
+<form id="chat"><label>Ask about this performance<textarea required maxlength="500" placeholder="How many waves did you see?"></textarea></label><button>Ask the coach</button></form>
+<p id="chat-status" role="status"></p><section id="answers" aria-live="polite"></section>
+<details id="wrist-height"><summary>When can the cameras tell whether the left wrist is above the shoulder?</summary>
+<p>Watch two simulated dancers open their arms. The yellow cross follows the estimated left wrist and the cyan ring follows the simulated wrist. Pause to compare the model’s decision with the measured height.</p>
+<video src="left-wrist-height.mp4" controls muted playsinline preload="none" width="640" style="max-width:100%"></video>
+<p>The model answers when both camera views and the 3D estimate agree by more than one tenth of an arm length. Across these two clips it withheld 81 of 460 left-wrist decisions. It still called the wrist below the shoulder on 17 frames where it was above.</p></details>
+</main><script type="module" src="check.js"></script></html>

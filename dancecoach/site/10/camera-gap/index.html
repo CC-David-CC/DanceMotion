@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Camera 2 during a dropout · DanceCoach</title>
+<link rel="stylesheet" href="../../lab.css"><link rel="stylesheet" href="./example.css"></head>
+<body><main><nav><a href="../">Rehearsal</a> / Camera dropout</nav><h1>What did the other camera see?</h1>
+<p>Two browser cameras watched front and oblique recordings of a simulated wrist raise. During the retry, the front camera went offline for 2.5 seconds. These are the oblique camera’s snapshots from inside the gap.</p>
+<label>Inspect the right arm <select id="overlay" disabled><option value="">Camera image</option><option value="original">Full-image observer</option><option value="center_80_percent">Centered crop observer</option></select></label>
+<div id="player"></div><p id="measurement"></p><button id="disagree" hidden>Inspect the disagreement at frame 64</button>
+<p id="answer"></p><h2>Did the wrist rise higher?</h2><p id="comparison"></p><p><a href="../raise-right-two-views.mp4">Watch both source views</a></p>
+<section><h2>Does the wrist estimate survive a framing change?</h2>
+<p>A separate test used two simulated waves, each viewed from the front and at an angle. The wrist model saw 136 images sampled at 5 Hz. With the original framing it correctly placed the wrist above or below the shoulder in 135 images. Moving the image 32 pixels sideways left the arm fully visible, but the model called every wrist below shoulder.</p>
+<figure><img src="./horizontal-framing.png" width="640" height="350" alt="Oblique view of a simulated wave shifted right. The original prediction misses the raised wrist. The aligned prediction follows the arm."><figcaption>The same 32-pixel shift in both panels. Cyan shows the projected arm and red shows the model estimate.</figcaption></figure>
+<p>Searching for the closest horizontal alignment with the training images restored 135 correct decisions in each shift direction on the gray stage. With a black border, the aligned model still missed all 84 above-shoulder observations. These two performances used familiar cameras and clothing.</p></section>
+<section><h2>Training across camera angles</h2>
+<p>Each model trained on the same 234 motion samples from four waves. One saw a single oblique angle. The other split those samples between two oblique angles. This replay shows a separate wave at an intermediate angle neither model saw during training. Red shows the estimate; cyan shows the projected arm.</p>
+<video controls playsinline loop preload="metadata" src="./camera-transfer.mp4" aria-label="One-angle and two-angle wrist estimates at the reserved camera angle"></video>
+<p>Across two evaluation waves, the two-angle model correctly placed the wrist above or below the shoulder in 619 of 680 frames at this intermediate angle, up from 274. Combining it with a fixed front camera still left mean 3D wrist errors of 32 and 31 cm on the two waves.</p></section>
+<section><h2>Can two cameras agree on the wrong wrist position?</h2>
+<p>One camera stays fixed while the other travels through a 90-degree arc. The check accepts estimates that project within 1 pixel of each detector and have at most 5 cm of depth-and-position sensitivity to 2 pixels of image noise. The replay shows the actual error against the simulated wrist on every frame.</p>
+<video id="orbit-replay" controls playsinline loop preload="metadata" src="./orbit-qualification.mp4" aria-label="Fixed and moving views with wrist estimates and measured 3D error"></video>
+<p><button type="button" data-orbit-time="3.58">Inspect 72.1 cm error at 3.58 s</button> <button type="button" data-orbit-time="8.52">Inspect 1.1 cm error at 8.52 s</button></p>
+<p>Both frames passed. In each, projecting the estimated 3D point back into the images missed the detected positions by only 0.53 pixels at worst. Across this green-shirt wave the check accepted 118 of 450 frames. Of those, 95 were within 10 cm of the simulated wrist.</p></section>
+<section><h2>Learning to find the wrist in each image</h2>
+<p>A convolutional model trained on four simulated waves estimates six arm landmarks. On the two test waves, the strict geometry check passed 554 of 1,360 frames. The wrist was within 10 cm of its simulated position on 550 of those frames.</p>
+<video controls playsinline loop preload="metadata" src="./heatmap-raise.mp4" aria-label="Heatmap wrist estimates on a separate right arm raise"></video>
+<p>This separate arm raise uses a moving camera and a green shirt. Red marks the estimated wrist; cyan marks the simulated wrist. The check accepted 41 of 270 frames, with 35 within 10 cm. That falls short of the coverage and accuracy targets for this take.</p>
+<p><a href="./arm-heatmaps.zip">Download the weights, CPU inference script, sample image, training data and scores</a></p></section>
+<section id="movement-diversity"><h2>Does training on different motions help?</h2>
+<p>Two models had the same budget of 702 training images and 600 updates. One trained on four waves. The other trained on one wave, a left raise, a right raise and opening both arms.</p>
+<video controls playsinline loop preload="metadata" src="./mixed-left-raise.mp4" aria-label="Wave-only and mixed-motion observers on a separate left-arm raise"></video>
+<p>Watch the red cross during this separate left raise. In the fixed view, the wave-only model placed its left-wrist estimate closer to the right wrist on 149 of 350 frames. The mixed-motion model did so on 8. Cyan marks the simulated left wrist and yellow the mixed model’s estimate.</p>
+<p>When the two models agreed within four pixels in both cameras, all 32 reported blue-shirt left-wrist estimates were within 10 cm, but 318 frames went unanswered. On a separate blue-shirt right raise, the same rule reported 100 of 290 frames, with 92 within 10 cm.</p>
+<p><a href="./arm-agreement.zip">Download both models and run the calibrated two-view sample</a></p></section>
+<section id="mirrored-builds"><h2>How does wrist tracking change with dancer size?</h2>
+<p>The same generated wave drove three simulated dancers. Each panel follows the moving camera. A red cross shows the model trained with mirrored left/right examples, and a cyan ring shows the simulated wrist. The caption reports whether it agreed with the original mixed-motion model in both views.</p>
+<video controls playsinline loop preload="metadata" src="../../6/mirrored-three-build-wave.mp4" aria-label="Mirrored wrist tracking on three simulated builds"></video>
+<p>During the nine-second green-shirt wave, the agreement rule reported 311, 346 and 302 of 450 frames on the small, reference and large builds. Of those, 284, 320 and 279 were within 10 cm.</p>
+<p><a href="../../6/#history">Ask the motion lab coach about peak wrist height or tracking coverage in the three-build mirrored wave</a>. <a href="./mirrored-arm-models.zip">Download both observers and a calibrated left-raise example</a>.</p></section>
+<section id="open-arms"><h2>Can the coach follow both wrists against a different background?</h2>
+<video controls playsinline loop preload="metadata" src="./open-arms-background.mp4" aria-label="Same open-arms performance on gray and black backgrounds"></video>
+<p>The same simulated dancer opens both arms in both panels. Cyan rings mark each measured wrist. An orange cross appears when the two models agree across both camera views and recover a 3D position.</p>
+<p>On gray, the coach reported both wrists together on 117 of 240 frames. On 109 of those frames both were within 10 cm. Changing only the background to black left zero reportable wrists. This 4.8-second performance uses a 110% stature rig and a motion source held out of training.</p></section>
+<section id="background-training"><h2>What did changing the training backgrounds recover?</h2>
+<p>Both wrist models saw the same 702 training images with varied flat backgrounds. The motion examples, cameras and training budget stayed fixed. Cyan rings mark the simulated wrists. Orange crosses show positions reported from the two cameras.</p>
+<video controls playsinline loop preload="metadata" src="./varied-open713large.mp4" aria-label="Retrained observers on the same arm opening against gray and black"></video>
+<p>On black, both wrists came back into view for the observers on 125 of 240 frames. Both estimates were within 10 cm on 122. On gray, the counts were 119 reported and 115 accurate.</p>
+<video controls playsinline loop preload="metadata" src="./varied-right912small.mp4" aria-label="A separate right-arm raise against gray and a tiled synthetic room"></video>
+<p>The smaller dancer performed the same right-arm raise in both panels. On gray, the retrained observers measured the right wrist on 159 of 180 frames, with 154 estimates within 10 cm. In the tiled room they reported it once, and that estimate missed by more than 10 cm. No frame in the tiled room had estimates for both wrists.</p></section>
+<section id="room-observers"><h2>Can either observer follow the dancer in a textured room?</h2>
+<p>Both observers saw the same two JPEG views five times per second. Each replay shows the moving camera. Cyan rings mark the simulated wrists. Orange crosses mark wrist positions recovered from both views.</p>
+<video controls playsinline loop preload="metadata" src="../../6/room-transfer-right912small.mp4" aria-label="Pretrained and texture-trained observers on a tiled-floor arm raise"></video>
+<p>During the tiled-floor raise, texture training recovered the raised right wrist on 12 of 18 samples. Eight estimates were within 10 cm. The pretrained observer reported it three times and missed by more than 10 cm each time.</p>
+<video controls playsinline loop preload="metadata" src="../../6/room-transfer-wave914small.mp4" aria-label="Both observers on a separate wave above a wood floor"></video>
+<p>On the wood-floor wave, the texture-trained models reported the left wrist on 10 of 25 samples, eight within 10 cm. They never reported the waving right wrist. The pretrained observer reported the right wrist 14 times, all more than 10 cm from its measured position.</p>
+<p><a href="../../6/#history">Ask the lab coach about wrist accuracy in the tiled-floor raise or wood-floor wave</a>.</p></section>
+<section id="right-wrist"><h2>Which hand did the observer follow?</h2>
+<p>The magenta hand belongs to the dancer’s right arm. Yellow R and cyan L are the phone observer’s estimates. Watch the front and moving cameras at the same instant.</p>
+<video controls playsinline loop preload="metadata" src="./hand-audit-wave914small.mp4" aria-label="Anatomical right hand and observer labels during the wood-floor wave"></video>
+<p>In the front view of the marked wave, 20 of 32 reported wrist points lay closer to the opposite joint. In the moving view that happened on 4 of 17. <a href="./hand-audit-right912small.mp4">Watch the hand labels during the tiled-floor raise</a>.</p>
+<h3>Can the two cameras locate the joint itself?</h3>
+<p>A narrow magenta cuff sits at the right wrist. The yellow cross shows the cuff position recovered from two JPEGs. The cyan ring marks the simulated wrist joint.</p>
+<video controls playsinline loop preload="metadata" src="../../6/right-cuff-wave914small.mp4" aria-label="Cuff estimate and simulated wrist joint in both views of the wave"></video>
+<p>On the wave, the cuff yielded 24 positions in 25 samples, averaging 2.5 cm from the joint. On the raise it yielded all 18, averaging 3.0 cm. Every reported cuff position was within 10 cm. This benchmark uses a distinctly colored simulated cuff and known cameras.</p>
+<p><a href="../../6/right-cuff-right912small.mp4">Watch the cuff during the raise</a> · <a href="../../6/#history">Ask the coach about the right wrist cuff</a></p><p><a href="../wrist-track/">Identify the right wrist and follow it through unmarked footage</a>.</p></section></main>
+<script type="module" src="./example.js"></script></body></html>

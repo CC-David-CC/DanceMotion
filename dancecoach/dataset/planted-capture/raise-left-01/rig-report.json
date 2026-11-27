@@ -1,0 +1,154 @@
+{
+  "scope": "Generated bilateral arm directions and elbow bend planes, neutral lower-body targets, initialized at first arm pose; free root.",
+  "capture_hz": 50,
+  "source_hz": 20,
+  "steps": 7000,
+  "timestep_s": 0.001,
+  "mujoco": "4.0.1",
+  "gravity": [
+    0.0,
+    0.0,
+    -9.81
+  ],
+  "root_height_min_m": 0.9696067875341402,
+  "root_height_final_m": 0.969664336862268,
+  "shoulder_rms_deg": 0.13715853611330647,
+  "peak_toe_horizontal_displacement_from_first_sample_m": 0.00014287333544909492,
+  "target_sha256": "aa1f0c60f8a3966cfef34375bb57d5102ba62dfce1a6d8d97e799ed8e7b2399f",
+  "rig_sha256": "67eee206920571330b5a65a3c330f69a0b11c8b900e7058e915b5b48bb1e52a5",
+  "leg_tracking": {
+    "thigh_length_m": [
+      0.41999999999999943,
+      0.41999999999999954
+    ],
+    "shin_length_m": [
+      0.4300000000000013,
+      0.43000000000000166
+    ],
+    "mean_ankle_error_m": [
+      0.053865750972861504,
+      0.08160774981814187
+    ],
+    "mean_ankle_error_leg_lengths": [
+      0.06337147173277818,
+      0.09600911743310794
+    ],
+    "sides": [
+      "left",
+      "right"
+    ]
+  },
+  "body_scale": 1.0,
+  "arm_ratio": 1.0,
+  "arm_radius_ratio": 1.0,
+  "thigh_ratio": 1.0,
+  "shin_ratio": 1.0,
+  "torso_ratio": 1.0,
+  "mass_kg": 70.0,
+  "reach": {
+    "arm_length_m": [
+      0.6152550458741604,
+      0.6152550458741606
+    ],
+    "mean_wrist_error_m": [
+      0.00153190170582566,
+      0.0011101650416456236
+    ],
+    "mean_wrist_error_arm_lengths": [
+      0.0024898645140717527,
+      0.001804398109516176
+    ],
+    "sides": [
+      "left",
+      "right"
+    ]
+  },
+  "segment_masses": {
+    "profile": "adult-mri",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23514700/",
+    "cohort": "Young Chinese men, MRI",
+    "total_kg": 70.0,
+    "published_percent": {
+      "head_neck": 8.21,
+      "trunk": 42.28,
+      "upper_arm": 3.25,
+      "forearm": 1.36,
+      "hand": 0.54,
+      "thigh": 13.5,
+      "shank": 4.63,
+      "foot": 1.47
+    },
+    "group_mass_kg": {
+      "head_neck": 5.747574757475748,
+      "trunk": 29.598959895989594,
+      "left_upper_arm": 2.275227522752275,
+      "left_forearm": 0.9520952095209522,
+      "left_hand": 0.37803780378037805,
+      "left_thigh": 9.45094509450945,
+      "left_shank": 3.241324132413241,
+      "left_foot": 1.029102910291029,
+      "right_upper_arm": 2.275227522752275,
+      "right_forearm": 0.9520952095209522,
+      "right_hand": 0.37803780378037805,
+      "right_thigh": 9.45094509450945,
+      "right_shank": 3.241324132413241,
+      "right_foot": 1.029102910291029
+    },
+    "method": "Group density fit after sizing; inertia and within-group COM follow the rig solids."
+  },
+  "integrated_floor_support": {
+    "steps": 7000,
+    "sole_only_steps": 7000,
+    "max_nonsole_load_N": 0.0,
+    "no_load_steps": 0
+  },
+  "base_rig_sha256": "32405e083d0561837fa694e513b838fa6c2f25f2744bd23935e3bffaad5503ea",
+  "balance_method": "Lateral and fore-aft whole-body feedback and sagittal ankle feedback.",
+  "peak_requested_balance_torque_Nm": {
+    "torque_lumbar_0": 1.7836048042983892,
+    "torque_lumbar_1": 0.4012716009399772,
+    "torque_lumbar_2": 0.03404612606236091,
+    "torque_thoracic_0": 0.8974766514466193,
+    "torque_thoracic_1": 0.2045108796831903,
+    "torque_thoracic_2": 0.032962251621513755,
+    "torque_neck_0": 0.19420138579148977,
+    "torque_neck_1": 0.04411179065515851,
+    "torque_neck_2": 2.8436919609162888e-18,
+    "torque_left_shoulder_0": 0.06709943977243409,
+    "torque_left_shoulder_1": 0.09212121729242354,
+    "torque_left_shoulder_2": 0.05604603901425748,
+    "torque_left_elbow_0": 0.044665643072146266,
+    "torque_left_wrist_0": 0.0035735961748869925,
+    "torque_left_wrist_1": 0.0026030681111337962,
+    "torque_left_wrist_2": 0.0035101106297498507,
+    "torque_right_shoulder_0": 0.15887287325321878,
+    "torque_right_shoulder_1": 0.0724591010088571,
+    "torque_right_shoulder_2": 0.16377392493745835,
+    "torque_right_elbow_0": 0.04519343715180897,
+    "torque_right_wrist_0": 0.0034778873554281576,
+    "torque_right_wrist_1": 0.001974732943971668,
+    "torque_right_wrist_2": 0.003516447719386864,
+    "torque_left_hip_0": 6.006521360795025,
+    "torque_left_hip_1": 1.4316431539712249,
+    "torque_left_hip_2": 0.022575658473421786,
+    "torque_left_knee_0": 3.675788018827534,
+    "torque_left_ankle_0": 0.7273615950999635,
+    "torque_left_mtp_0": 0.006668103670936406,
+    "torque_right_hip_0": 6.30014967463912,
+    "torque_right_hip_1": 1.3213867907714116,
+    "torque_right_hip_2": 0.022801961661593893,
+    "torque_right_knee_0": 3.8510741289089943,
+    "torque_right_ankle_0": 0.7616513322653921,
+    "torque_right_mtp_0": 0.006944572550487502
+  },
+  "pitch_only_compensation": false,
+  "torso_compensation_fraction": 0.0,
+  "arm_position_gain_scale": 2.0,
+  "lateral_damping_Ns_per_m": 450.0,
+  "lateral_stiffness_N_per_m": 1000,
+  "arm_velocity_feedforward": true,
+  "arm_velocity_fraction": 1.0,
+  "arm_preview_ms": 0,
+  "ankle_feedback_scale": 1.0,
+  "ankle_feedback": "Fore-aft whole-body COM relative to the ankle midpoint and the initial neutral offset; position coefficient 1.8, COM velocity coefficient -0.4, limited to ankle range."
+}

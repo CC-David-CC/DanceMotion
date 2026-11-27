@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wrist tracking with and without other dancers</title><link rel="stylesheet" href="../../../lab.css">
+<link rel="stylesheet" href="compare.css">
+<main><a href="../">Group dance camera views</a><h1>Does the crowd change the wrist prediction?</h1>
+<p>Follow dancer 001 in two performances. The left panel shows ten dancers. The right panel keeps dancer 001 in exactly the same position and removes the other nine. Camera, time, lighting and material are shared.</p>
+<label>Camera sample <select id="sample"></select></label>
+<figure><img id="pair" alt="Paired crowded and isolated views of dancer 001"><figcaption>Rings mark the projected wrists. Crosses mark available predictions on the matched torso. Pink is the left wrist and cyan is the right.</figcaption></figure>
+<p id="result" role="status"></p>
+<p><a href="results.json">Paired measurements and model provenance</a> · <a href="isolated-captures.zip">Download isolated PNGs, calibration, labels and frozen predictions</a></p>
+</main><script type="module" src="compare.js"></script></html>

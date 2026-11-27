@@ -1,0 +1,17 @@
+{
+  "scope": "Generated upper-arm elevation projected into the frontal plane; other actuated joints servo to neutral; root unactuated.",
+  "steps": 8800,
+  "timestep_s": 0.001,
+  "mujoco": "4.0.1",
+  "gravity": [
+    0.0,
+    0.0,
+    -9.81
+  ],
+  "root_height_min_m": 0.9697028297169543,
+  "root_height_final_m": 0.9697325745580765,
+  "shoulder_rms_deg": 6.309178480954,
+  "peak_toe_horizontal_displacement_from_first_sample_m": 0.00012437725075706713,
+  "target_sha256": "e07aef30a5babf66a7776f7fd9159a2ce7a583689a2de154853887e32f3265eb",
+  "rig_sha256": "32405e083d0561837fa694e513b838fa6c2f25f2744bd23935e3bffaad5503ea"
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DanceCoach · Two-phone intake</title>
+<link rel="stylesheet" href="frame_review.css">
+<style>
+main{max-width:54rem;margin:auto}form label{display:grid;gap:.2rem;margin:.7rem 0}input,select{font:inherit;min-width:0;width:100%;padding:.3rem;color:inherit;background:#172526;border:1px solid #69807b;border-radius:.25rem}a{color:#9edfd0}fieldset{min-width:0}button[type=submit]{font-weight:600;background:#25584f}#state{min-height:1.5em}
+</style>
+<main><h1>Two-phone recording review</h1>
+<form action="intake" method="post" enctype="multipart/form-data">
+<p>Use <a href="https://arpa.net.ai/dancecoach/3/" target="_blank" rel="noopener noreferrer">the recorder</a> on each phone. Download each original video and transfer both to this laptop. Use three cues visible in both views, including one near the middle of the phrase.</p>
+<div class="views">
+<fieldset><legend>Primary camera</legend>
+<label>Original video <input type="file" name="camera1" accept=".webm,.mp4,.m4v,.mov" required></label>
+<label>View description <input name="view_1" value="Front" required></label></fieldset>
+<fieldset><legend>Second camera</legend><label>Original video <input type="file" name="camera2" accept=".webm,.mp4,.m4v,.mov" required></label>
+<label>View description <input name="view_2" value="Oblique" required></label></fieldset>
+</div>
+<div class="fields">
+<label>Session ID <input name="session_id" value="WORKSPACE_NAME" required></label>
+<label>Dancer aliases <input name="dancer_aliases" value="dancer_001" required></label>
+<label>Recording origin <select name="kind"><option value="real-pilot">Real dancer pilot</option><option value="synthetic-rehearsal">Synthetic rehearsal</option></select></label>
+<label>Timing tolerance (ms) <input name="max_skew_ms" type="number" step="any" value="12" required></label>
+</div>
+<label id="permission">Recording and review permission reference <input name="permission_reference" required></label>
+<p>The laptop keeps the original video bytes and creates frame-by-frame worksheets in the chosen folder.</p>
+<button type="submit">Prepare cue worksheet</button>
+</form>
+<p id="state" role="status"></p></main>
+<script>
+const form=document.querySelector("form");
+if(form){
+  const state=document.querySelector("#state"),kind=form.elements.kind,permission=form.elements.permission_reference;
+  function update(){permission.required=kind.value==="real-pilot";document.querySelector("#permission").hidden=!permission.required;}
+  kind.onchange=update;update();
+  form.onsubmit=async event=>{
+    event.preventDefault();
+    const submitter=form.querySelector("button[type=submit]");
+    submitter.disabled=true;state.textContent="Saving the two originals and decoding their presentation frames…";
+    try{
+      const response=await fetch(form.action,{method:"POST",body:new FormData(form)});
+      const result=await response.json();
+      if(!response.ok)throw Error(result.detail||"Could not prepare the worksheet.");
+      location.assign(result.worksheet);
+    }catch(error){state.textContent=error.message;submitter.disabled=false;}
+  };
+}
+</script></html>

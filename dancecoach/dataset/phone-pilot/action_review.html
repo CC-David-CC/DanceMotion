@@ -1,0 +1,21 @@
+<section id="annotations" aria-labelledby="annotation-heading">
+<h2 id="annotation-heading">Label an observed movement</h2>
+<p>Use the first and last exposures where the movement occurs. For a repetition, mark one cycle. For a stationary hold, mark the observed hold. Record the dancer’s anatomical side. Describe only what you can judge in these views.</p>
+<div class="row"><button id="mark-first">Mark first exposure</button><button id="mark-last">Mark last exposure</button><output id="bounds"></output></div>
+<div class="fields">
+<label>Reviewer alias <input id="annotator" autocomplete="off"></label>
+<label>Reviewer role <select id="role"></select></label>
+<label>Dancer <select id="subject"></select></label>
+<label>Observed action <select id="action"></select></label>
+<label>Extent observed <select id="extent"></select></label>
+<label>Side <select id="side"></select></label>
+<label>Confidence <select id="confidence"></select></label>
+</div>
+<p id="action-guidance" aria-live="polite"></p>
+<div class="fields" id="visibility"></div>
+<label>Observation or reason for uncertainty <textarea id="observation" rows="2" placeholder="Describe the movement, any visible technique detail, or what the cameras hide."></textarea></label>
+<div class="row"><label>Revises <select id="supersedes"><option value="">New interval</option></select></label><button id="add-label">Keep interval</button></div>
+<h2>Review record</h2>
+<ol id="labels"></ol>
+<div class="row"><button id="store-review" hidden disabled>Verify and save to workspace</button><button id="save-labels" disabled>Download review</button><label>Resume a saved review <input id="load-labels" type="file" accept=".json,application/json"></label></div>
+<p id="label-status" role="status" aria-live="polite"></p></section>

@@ -1,0 +1,11 @@
+[Unit]
+Description=Process one requested private DanceCoach analysis
+
+[Service]
+Type=oneshot
+User=site-arpa-net-ai
+WorkingDirectory=/srv/webapps/arpa.net.ai/current/app
+Environment=DANCECOACH_GPU_SSH_CONFIG=/etc/dancecoach-worker/ssh_config
+ExecStart=/srv/webapps/arpa.net.ai/current/.venv/bin/python take_worker.py
+UMask=0077
+NoNewPrivileges=yes

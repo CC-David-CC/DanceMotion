@@ -1,0 +1,36 @@
+{
+  "summary": {
+    "train": {
+      "images": 119400,
+      "unique_pngs": 119400
+    },
+    "development": {
+      "images": 82792,
+      "unique_pngs": 82792
+    },
+    "test": {
+      "images": 61624,
+      "unique_pngs": 61624
+    }
+  },
+  "pairs": {
+    "train/development": {
+      "shared_hashes": 0,
+      "exposures_in_first": 0,
+      "exposures_in_second": 0,
+      "hashes": []
+    },
+    "train/test": {
+      "shared_hashes": 0,
+      "exposures_in_first": 0,
+      "exposures_in_second": 0,
+      "hashes": []
+    },
+    "development/test": {
+      "shared_hashes": 0,
+      "exposures_in_first": 0,
+      "exposures_in_second": 0,
+      "hashes": []
+    }
+  }
+}

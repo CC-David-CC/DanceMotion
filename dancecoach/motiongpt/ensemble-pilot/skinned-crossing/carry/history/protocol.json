@@ -1,0 +1,6 @@
+{
+  "inputs": "Frozen causal crop boxes and seed origins, frozen stereo pair indices and camera tick numbers. No identity or scene annotations.",
+  "view_tracks": "Adjacent boxes in each camera must be mutual best IoU >=0.5 with a 0.15 margin over the runner-up in both directions. Otherwise start a new track. Empty ticks terminate tracks.",
+  "pair_history": "Count consecutive stereo matches of the same two anonymous camera tracks. After any gap or reassignment start again. Compare three successive matched samples against the same rule requiring at least two different native seed observations per view within the current run.",
+  "score": "Report correct, mixed and unresolved pairs after gating, lost correct pairs, longest persistent mixed run and retained same-person switches since first report. For each fixture require at least half the original correct pairs and zero mixed or unresolved outputs before transfer testing. Two previously examined 50 Hz clips."
+}

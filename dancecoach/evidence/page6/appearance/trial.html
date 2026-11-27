@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Actuated Kimodo trial</title>
+<style>body{max-width:640px;margin:2em auto;background:#182634;color:white;font:18px system-ui}main{overflow:hidden}video{display:block;width:200%;max-width:none}button,select,input{font:inherit}input{width:95%}</style>
+<h1>Actuated Kimodo trial</h1><label>Appearance <select id="mode"><option>Surface mesh</option><option>Gaussian ellipsoids</option></select></label>
+<main><video id="clip" src="paired.mp4" playsinline muted loop preload="auto"></video></main>
+<button id="play">Play</button> <label>Frame <input id="frame" type="range" min="0" max="99" value="0"></label>
+<p id="loads"></p><script src="trial-data.js"></script><script>
+const clip=document.querySelector('video'), slider=document.querySelector('#frame');
+function display(i){slider.value=i;const [l,r,o]=trial.loads_N[i];document.querySelector('#loads').textContent=trial.time_s[i].toFixed(2)+' s · Ground load in newtons · Left '+l+' · Right '+r+' · Other '+o}
+document.querySelector('#mode').onchange=e=>clip.style.transform=e.target.selectedIndex?'translateX(-50%)':'none';
+document.querySelector('#play').onclick=()=>clip.paused?clip.play():clip.pause();
+clip.onplay=()=>play.textContent='Pause';clip.onpause=()=>play.textContent='Play';
+slider.oninput=()=>{clip.pause();clip.currentTime=(Number(slider.value)+0.1)/20;display(Number(slider.value))};
+function decoded(_,m){display(Math.min(99,Math.round(m.mediaTime*20)));clip.requestVideoFrameCallback(decoded)}
+clip.requestVideoFrameCallback(decoded);display(0);
+</script></html>

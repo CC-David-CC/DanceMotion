@@ -1,0 +1,10 @@
+{
+  "prompt": "Generate motion: a standing person slowly lifts the left hand overhead and lowers it.",
+  "seed": 261125203,
+  "revision": "a0a37a388137f15df8299c643a885a42b07772fe",
+  "checkpoint_sha256": "0d8a9e1a0c3bd15ed2d2160a22abe3edef299920eb9565a7e9decf1da4c8e79c",
+  "frames": 140,
+  "fps": 20,
+  "generated_text": "<motion_id_512><motion_id_16><motion_id_16><motion_id_16><motion_id_16><motion_id_16><motion_id_16><motion_id_16><motion_id_433><motion_id_433><motion_id_433><motion_id_433><motion_id_438><motion_id_369><motion_id_369><motion_id_23><motion_id_146><motion_id_146><motion_id_146><motion_id_146><motion_id_146><motion_id_23><motion_id_369><motion_id_438><motion_id_433><motion_id_433><motion_id_433><motion_id_433><motion_id_16><motion_id_16><motion_id_16><motion_id_433><motion_id_16><motion_id_433><motion_id_16><motion_id_16><motion_id_513>",
+  "source_commit": "001aaca8d0ee218fc17f8265d11ac124044fe42f"
+}

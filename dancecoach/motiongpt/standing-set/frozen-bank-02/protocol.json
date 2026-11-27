@@ -1,0 +1,116 @@
+{
+  "scope": "One fixed new seed and wording per basic skill. Save and simulate all five outputs, including source misses and repeats. Original motor gains, zero torso compensation. Qualify source action and in-place screen, then realized action, in-place and sole-only support on both builds. Identify novel timed joint arrays against the local MotionGPT archive and earlier entries in this bank.",
+  "tasks": [
+    {
+      "skill": "stand",
+      "seed": 261125910,
+      "prompt": "Generate motion: a person stands on the spot, quietly waiting with relaxed arms."
+    },
+    {
+      "skill": "raise-left",
+      "seed": 261125911,
+      "prompt": "Generate motion: standing with feet planted, a person lifts their left hand above their head once and returns it to their side."
+    },
+    {
+      "skill": "raise-right",
+      "seed": 261125912,
+      "prompt": "Generate motion: a stationary person lifts their right hand high above their head once, then lowers it."
+    },
+    {
+      "skill": "open-arms",
+      "seed": 261125913,
+      "prompt": "Generate motion: standing in place, a person spreads both arms out to the sides and brings them back to rest."
+    },
+    {
+      "skill": "right-wave",
+      "seed": 261125914,
+      "prompt": "Generate motion: a person stands still and waves their right hand side to side twice."
+    }
+  ],
+  "flags": [
+    "--standing-controller",
+    "--capture-hz",
+    "50",
+    "--lateral-damping",
+    "675",
+    "--arm-gravity",
+    "--size-aware-gains",
+    "--reach-aware-ankles",
+    "--reach-aware-lean",
+    "--quadratic-lean-taper"
+  ],
+  "rigs": [
+    [
+      0.9,
+      1.05,
+      1.1,
+      1.0
+    ],
+    [
+      1.1,
+      0.95,
+      1.0,
+      1.1
+    ]
+  ],
+  "checkpoint_sha256": "0d8a9e1a0c3bd15ed2d2160a22abe3edef299920eb9565a7e9decf1da4c8e79c",
+  "prior_trajectory_hashes": [
+    "01fb1d706c7ce49a3a6c815a93628955e48e8f0f5ea5605959c79643ea02b130",
+    "0798fc44fd623dfd39a36088dfd7daf26e26c9699c2dd72129e82f9e36fd026f",
+    "09506037ae02a66fbd1846f1d4b55aeb0244c9c9982e17d2989021625697de5a",
+    "0a15229903ddc91fe0876730f5fa925b455eccf254477d17d4b52d6327c14f2a",
+    "0b20e3e38e6d91526baf818e400c55ce04ab4bd28f15ce4223a2681ecd685432",
+    "0dfe6592b227d47a4e76c5965c6c589a0f6a363ad786b3f401bd30a69aad21a6",
+    "13bec12a4590b6d2caa464204345c864400f2a8d7b075b699d18f180d6a2b677",
+    "1719427b411eada2fe95d7a123bc1d0e97c0ed9530be1dcc1e5d8ee13e915d71",
+    "174b596b1bb9f5b01eabc3c3ccb432218b630b7f5c3468f8893056811e3ab3e1",
+    "1c310c65fdeea5434bc79672e1cc17d4732dac58df4453980bc3dc5943e18790",
+    "22e8823c0edb361c5d35764a21118a1327cb556b167bf704e1bf6e110fb722eb",
+    "23d858085402a2b9ad7d9c819e46f842468f220c65b224f39a568beec9bac8a0",
+    "2755fde0053d17db7b21bcc410fb9cc46c62bf70baa5d06ffdede4ce63d6c9a5",
+    "40c05f7d5ac80c8f6253fe1b6d40912786690aab37cfd08e9f1802d80ae22b62",
+    "474dd5a328a93d8fd99abf3f7ba0490c85b191b0cbf05ac70bc0fffabe3162df",
+    "4b6c7ed58a895541a7a89248a0ed057daec39450e236bc504d17141031d8bd8c",
+    "4e24c2c05e09c90d4a09c080d58e0a747b91a301d950649d12ab5d19e0a9be1f",
+    "5208ff06fbb5df9a435568b276c888ba4a47d8fad9cd70e5a923ce2baeb3752c",
+    "52500c97011251bd7c2180d7e1513a19f22d13b5afcb02a3adb958dd55f93ac7",
+    "60e328d3e90c29407686147da526a4a22c5084e14944d5d65631da3ce7c14345",
+    "62763929534f7c5cd8bae6548c124263fd2def6684f163e708cbad5a06fbf0e9",
+    "62782d8b776f746fa5fc2a3b0cadd25d2ddb29e25a142dcbddd5533529c8d589",
+    "6a5a9d81f2953c72971a47311aa5bbbc230fc3db98a2270b09126fb5b0255c42",
+    "6bde5257d04fe0256e0bbed413424db1f8c84b7a7ab72df46ea4aa7e8812809d",
+    "732f5d3fd72068bf95ed8ed0cee9809f395b689cb2dfc34dda6e2550fd276c7c",
+    "7ece8ee5c88a00af2dfe5df8ebf05f7708a01aa4a7592c70e5c06960afb46ad4",
+    "88c658b2c0bfe57798297805975c98457d4fdabb09563398f6adf1651c6c1fda",
+    "8a475320c3250c1cad80a2f856d44d7433f946c3870608297b4ac935e87b18e8",
+    "a22b3abb1e8691cc6c7d5c9ba1ce958168b12e7d6e7c049fc26b1ab8c2ac3d75",
+    "a2e3b8a9f433da09efb446308aeaeb7304ea7505fce6c345c13e6e554ead0f87",
+    "a346d6be58505ccdca58eaa68b2467ec001745a77411324f1673e22f2e6cb7c9",
+    "afd3446568dc6709b542ac0aa07b64e3881d760c6c43e5e56302a131e53da63d",
+    "b0e529c08c997899a9e03514cfe2f65b33c178be242ce45d24b7a2a5c35b070b",
+    "b347c00a724e934e2b541ad49b572434b02c0b1203e9a5429325d0e41919478e",
+    "b606282fd59bd3772b750ae92ed9d9222ab52749e0ec5cd660b1fb2a8084652f",
+    "bc41de505ee722e41b2e1d0cbe94e4808b09bf20ac2003084eb9d969a158a20e",
+    "bec705112681bf73998fbe169cb798231686d0b76bca5a911eca84047085d117",
+    "cbb3a4b90c92496650120c27e1b3e00440cbc730c3f83791b9cc5f0136f33341",
+    "cca1c82c54e52053ae315afcf7379aec0850fe7b8acd53c5a4e10b089649b75e",
+    "cd862cd9a60d678724b294fc6c5b5505c39928e61cf52a57ffeda7c0c1096d91",
+    "d133edb54a14a20e44dbeb8095510d29a066ce6645b0e09029efd67d249f3586",
+    "dcedf3bb37cd463d28664ccd9b841d9febc46fc0d95ecb3c3dd3153eed958dc8",
+    "e42e69a835ae999e7523a82ce9d2c485649b8083e2788285c72e163a02fb69c9",
+    "e62592f7db9abbcdcd10063d7fbcd09014a3e70fd33b1a6f3f9dd2b175c08e98",
+    "edc99232389afa197f5ab8b9d52868c03fb3cf88a35d0ea74742bba905f6a3e7",
+    "f4a50534cf0062f1d8b0051cfb199d62a316f9041d94a622469d9d7026c5048f",
+    "f6aa71a2f86e88f3d3889a6d79618b4e4f884ab4f54adb9802bac9b80941e4e7",
+    "fa2da5d0b55fd30f2f112c3fbd1390526273beb1190a97fef2ecdddc04c1364f",
+    "fe6bf1a1905bb944e3f5c17c0ee27f449e16de2794071766fb0de49c2187de2f"
+  ],
+  "files": {
+    "dancecoach/motiongpt/track_arms.py": "2a80085820562434ce742d13a2671db3d4790f971d2b7512d912574dab46b5dc",
+    "dancecoach/motiongpt/body_size.py": "130cf70653796f060a2b8e4cb973cb8c3ee2db678f25ccfddf7c3433310a934a",
+    "dancecoach/motiongpt/run_standing_suite.py": "1f11414e3573dfc6d954d30b8258a2d2fcce5d77450e18a245a56088979167a8",
+    "dancecoach/motiongpt/generate.py": "6a15a1252f74565e4d3e84909689c58a797d8074369211a01ac2089fde5ab844",
+    "data/mujoco_step66/actuated_model.xml": "32405e083d0561837fa694e513b838fa6c2f25f2744bd23935e3bffaad5503ea",
+    "dancecoach/motiongpt/standing-set/frozen-bank-02/run.py": "e4b8a01d66212a1799395ccac2413975a3e0b94869fb6ab77b4eef47c48c6d03"
+  }
+}

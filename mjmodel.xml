@@ -1,0 +1,803 @@
+<mujoco model="DanceMotion_self_contact_probe_v1">
+  <compiler angle="radian"/>
+
+  <option timestep="0.001" tolerance="1e-10" integrator="implicitfast" cone="elliptic">
+    <flag autoreset="disable" energy="enable"/>
+  </option>
+
+  <default>
+    <geom contype="2" friction="0.8" solref="0.01" rgba="0.25 0.55 0.75 1"/>
+  </default>
+
+  <asset>
+    <mesh name="sole_left_section_00_mesh" vertex="0.028 -0.073 -0.035 0.0242487 -0.073 -0.0225 0.014 -0.073 -0.0133494 0 -0.073 -0.01 -0.014 -0.073 -0.0133494 -0.0242487 -0.073 -0.0225 -0.028 -0.073 -0.035 -0.0242487 -0.073 -0.0625 -0.014 -0.073 -0.0826314 0 -0.073 -0.09 0.014 -0.073 -0.0826314 0.0242487 -0.073 -0.0625 0.039 -0.045 -0.035 0.033775 -0.045 -0.017 0.0195 -0.045 -0.00382309 0 -0.045 0.001 -0.0195 -0.045 -0.00382309 -0.033775 -0.045 -0.017 -0.039 -0.045 -0.035 -0.033775 -0.045 -0.0675 -0.0195 -0.045 -0.0912917 -1.38778e-17 -0.045 -0.1 0.0195 -0.045 -0.0912917 0.033775 -0.045 -0.0675" inertia="convex"/>
+    <mesh name="sole_left_section_01_mesh" vertex="0.039 -0.045 -0.035 0.033775 -0.045 -0.017 0.0195 -0.045 -0.00382309 0 -0.045 0.001 -0.0195 -0.045 -0.00382309 -0.033775 -0.045 -0.017 -0.039 -0.045 -0.035 -0.033775 -0.045 -0.0675 -0.0195 -0.045 -0.0912917 -1.38778e-17 -0.045 -0.1 0.0195 -0.045 -0.0912917 0.033775 -0.045 -0.0675 0.042 0.04 -0.05 0.0363731 0.04 -0.032 0.021 0.04 -0.0188231 0 0.04 -0.014 -0.021 0.04 -0.0188231 -0.0363731 0.04 -0.032 -0.042 0.04 -0.05 -0.0363731 0.04 -0.07 -0.021 0.04 -0.084641 -1.38778e-17 0.04 -0.09 0.021 0.04 -0.084641 0.0363731 0.04 -0.07" inertia="convex"/>
+    <mesh name="sole_left_section_02_mesh" vertex="0.042 0.04 -0.05 0.0363731 0.04 -0.032 0.021 0.04 -0.0188231 0 0.04 -0.014 -0.021 0.04 -0.0188231 -0.0363731 0.04 -0.032 -0.042 0.04 -0.05 -0.0363731 0.04 -0.07 -0.021 0.04 -0.084641 -1.38778e-17 0.04 -0.09 0.021 0.04 -0.084641 0.0363731 0.04 -0.07 0.049 0.115 -0.06 0.0424352 0.115 -0.04 0.0245 0.115 -0.025359 0 0.115 -0.02 -0.0245 0.115 -0.025359 -0.0424352 0.115 -0.04 -0.049 0.115 -0.06 -0.0424352 0.115 -0.08 -0.0245 0.115 -0.094641 -1.38778e-17 0.115 -0.1 0.0245 0.115 -0.094641 0.0424352 0.115 -0.08" inertia="convex"/>
+    <mesh name="sole_left_section_03_mesh" vertex="0.049 0.115 -0.06 0.0424352 0.115 -0.04 0.0245 0.115 -0.025359 0 0.115 -0.02 -0.0245 0.115 -0.025359 -0.0424352 0.115 -0.04 -0.049 0.115 -0.06 -0.0424352 0.115 -0.08 -0.0245 0.115 -0.094641 -1.38778e-17 0.115 -0.1 0.0245 0.115 -0.094641 0.0424352 0.115 -0.08 0.047 0.155 -0.06 0.0407032 0.155 -0.04 0.0235 0.155 -0.025359 0 0.155 -0.02 -0.0235 0.155 -0.025359 -0.0407032 0.155 -0.04 -0.047 0.155 -0.06 -0.0407032 0.155 -0.08 -0.0235 0.155 -0.094641 -1.38778e-17 0.155 -0.1 0.0235 0.155 -0.094641 0.0407032 0.155 -0.08" inertia="convex"/>
+    <mesh name="sole_left_section_04_mesh" vertex="0.047 0 0 0.0407032 0 0.02 0.0235 0 0.034641 0 0 0.04 -0.0235 0 0.034641 -0.0407032 0 0.02 -0.047 0 0 -0.0407032 0 -0.02 -0.0235 0 -0.034641 -1.38778e-17 0 -0.04 0.0235 0 -0.034641 0.0407032 0 -0.02 0.035 0.05 0 0.0303109 0.05 0.016 0.0175 0.05 0.0277128 0 0.05 0.032 -0.0175 0.05 0.0277128 -0.0303109 0.05 0.016 -0.035 0.05 0 -0.0303109 0.05 -0.02 -0.0175 0.05 -0.034641 0 0.05 -0.04 0.0175 0.05 -0.034641 0.0303109 0.05 -0.02" inertia="convex"/>
+    <mesh name="sole_left_section_05_mesh" vertex="0.035 0.05 0 0.0303109 0.05 0.016 0.0175 0.05 0.0277128 0 0.05 0.032 -0.0175 0.05 0.0277128 -0.0303109 0.05 0.016 -0.035 0.05 0 -0.0303109 0.05 -0.02 -0.0175 0.05 -0.034641 0 0.05 -0.04 0.0175 0.05 -0.034641 0.0303109 0.05 -0.02 0.014 0.078 0 0.0121244 0.078 0.007 0.007 0.078 0.0121244 0 0.078 0.014 -0.007 0.078 0.0121244 -0.0121244 0.078 0.007 -0.014 0.078 0 -0.0121244 0.078 -0.01 -0.007 0.078 -0.0173205 0 0.078 -0.02 0.007 0.078 -0.0173205 0.0121244 0.078 -0.01" inertia="convex"/>
+    <mesh name="sole_right_section_00_mesh" vertex="0.028 -0.073 -0.035 0.0242487 -0.073 -0.0225 0.014 -0.073 -0.0133494 0 -0.073 -0.01 -0.014 -0.073 -0.0133494 -0.0242487 -0.073 -0.0225 -0.028 -0.073 -0.035 -0.0242487 -0.073 -0.0625 -0.014 -0.073 -0.0826314 0 -0.073 -0.09 0.014 -0.073 -0.0826314 0.0242487 -0.073 -0.0625 0.039 -0.045 -0.035 0.033775 -0.045 -0.017 0.0195 -0.045 -0.00382309 0 -0.045 0.001 -0.0195 -0.045 -0.00382309 -0.033775 -0.045 -0.017 -0.039 -0.045 -0.035 -0.033775 -0.045 -0.0675 -0.0195 -0.045 -0.0912917 -1.38778e-17 -0.045 -0.1 0.0195 -0.045 -0.0912917 0.033775 -0.045 -0.0675" inertia="convex"/>
+    <mesh name="sole_right_section_01_mesh" vertex="0.039 -0.045 -0.035 0.033775 -0.045 -0.017 0.0195 -0.045 -0.00382309 0 -0.045 0.001 -0.0195 -0.045 -0.00382309 -0.033775 -0.045 -0.017 -0.039 -0.045 -0.035 -0.033775 -0.045 -0.0675 -0.0195 -0.045 -0.0912917 -1.38778e-17 -0.045 -0.1 0.0195 -0.045 -0.0912917 0.033775 -0.045 -0.0675 0.042 0.04 -0.05 0.0363731 0.04 -0.032 0.021 0.04 -0.0188231 0 0.04 -0.014 -0.021 0.04 -0.0188231 -0.0363731 0.04 -0.032 -0.042 0.04 -0.05 -0.0363731 0.04 -0.07 -0.021 0.04 -0.084641 -1.38778e-17 0.04 -0.09 0.021 0.04 -0.084641 0.0363731 0.04 -0.07" inertia="convex"/>
+    <mesh name="sole_right_section_02_mesh" vertex="0.042 0.04 -0.05 0.0363731 0.04 -0.032 0.021 0.04 -0.0188231 0 0.04 -0.014 -0.021 0.04 -0.0188231 -0.0363731 0.04 -0.032 -0.042 0.04 -0.05 -0.0363731 0.04 -0.07 -0.021 0.04 -0.084641 -1.38778e-17 0.04 -0.09 0.021 0.04 -0.084641 0.0363731 0.04 -0.07 0.049 0.115 -0.06 0.0424352 0.115 -0.04 0.0245 0.115 -0.025359 0 0.115 -0.02 -0.0245 0.115 -0.025359 -0.0424352 0.115 -0.04 -0.049 0.115 -0.06 -0.0424352 0.115 -0.08 -0.0245 0.115 -0.094641 -1.38778e-17 0.115 -0.1 0.0245 0.115 -0.094641 0.0424352 0.115 -0.08" inertia="convex"/>
+    <mesh name="sole_right_section_03_mesh" vertex="0.049 0.115 -0.06 0.0424352 0.115 -0.04 0.0245 0.115 -0.025359 0 0.115 -0.02 -0.0245 0.115 -0.025359 -0.0424352 0.115 -0.04 -0.049 0.115 -0.06 -0.0424352 0.115 -0.08 -0.0245 0.115 -0.094641 -1.38778e-17 0.115 -0.1 0.0245 0.115 -0.094641 0.0424352 0.115 -0.08 0.047 0.155 -0.06 0.0407032 0.155 -0.04 0.0235 0.155 -0.025359 0 0.155 -0.02 -0.0235 0.155 -0.025359 -0.0407032 0.155 -0.04 -0.047 0.155 -0.06 -0.0407032 0.155 -0.08 -0.0235 0.155 -0.094641 -1.38778e-17 0.155 -0.1 0.0235 0.155 -0.094641 0.0407032 0.155 -0.08" inertia="convex"/>
+    <mesh name="sole_right_section_04_mesh" vertex="0.047 0 0 0.0407032 0 0.02 0.0235 0 0.034641 0 0 0.04 -0.0235 0 0.034641 -0.0407032 0 0.02 -0.047 0 0 -0.0407032 0 -0.02 -0.0235 0 -0.034641 -1.38778e-17 0 -0.04 0.0235 0 -0.034641 0.0407032 0 -0.02 0.035 0.05 0 0.0303109 0.05 0.016 0.0175 0.05 0.0277128 0 0.05 0.032 -0.0175 0.05 0.0277128 -0.0303109 0.05 0.016 -0.035 0.05 0 -0.0303109 0.05 -0.02 -0.0175 0.05 -0.034641 0 0.05 -0.04 0.0175 0.05 -0.034641 0.0303109 0.05 -0.02" inertia="convex"/>
+    <mesh name="sole_right_section_05_mesh" vertex="0.035 0.05 0 0.0303109 0.05 0.016 0.0175 0.05 0.0277128 0 0.05 0.032 -0.0175 0.05 0.0277128 -0.0303109 0.05 0.016 -0.035 0.05 0 -0.0303109 0.05 -0.02 -0.0175 0.05 -0.034641 0 0.05 -0.04 0.0175 0.05 -0.034641 0.0303109 0.05 -0.02 0.014 0.078 0 0.0121244 0.078 0.007 0.007 0.078 0.0121244 0 0.078 0.014 -0.007 0.078 0.0121244 -0.0121244 0.078 0.007 -0.014 0.078 0 -0.0121244 0.078 -0.01 -0.007 0.078 -0.0173205 0 0.078 -0.02 0.007 0.078 -0.0173205 0.0121244 0.078 -0.01" inertia="convex"/>
+  </asset>
+
+  <worldbody>
+    <geom name="floor" size="8 6 0.1" type="plane" contype="1" conaffinity="2" rgba="0.55 0.52 0.48 1" density="0"/>
+    <light pos="2 -3 5" dir="-0.259161 0.431934 -0.863868" diffuse="0.8 0.8 0.8"/>
+    <body name="body_pelvis" pos="0 0 0.97">
+      <joint name="joint_pelvis" type="free"/>
+      <geom name="surface_pelvis_to_lumbar" size="0.045 0.075" pos="0 0 0.075" quat="0 1 0 0" type="capsule"/>
+      <geom name="surface_pelvis_to_left_hip" size="0.045 0.0608276" pos="-0.06 0 -0.01" quat="0.76302 0 0.646375 0" type="capsule"/>
+      <geom name="surface_pelvis_to_right_hip" size="0.045 0.0608276" pos="0.06 0 -0.01" quat="0.76302 0 -0.646375 0" type="capsule"/>
+      <geom name="surface_pelvis_volume" size="0.13"/>
+      <body name="body_lumbar" pos="0 0 0.15">
+        <joint name="joint_lumbar" type="ball" range="0 0.523599" damping="0.5" limited="true"/>
+        <geom name="surface_lumbar_to_thoracic" size="0.045 0.09" pos="0 0 0.09" quat="0 1 0 0" type="capsule"/>
+        <body name="body_thoracic" pos="0 0 0.18">
+          <joint name="joint_thoracic" type="ball" range="0 0.523599" damping="0.5" limited="true"/>
+          <geom name="surface_thoracic_to_chest" size="0.045 0.075" pos="0 0 0.075" quat="0 1 0 0" type="capsule"/>
+          <body name="body_chest" pos="0 0 0.15">
+            <geom name="surface_chest_to_neck" size="0.045 0.07" pos="0 0 0.07" quat="0 1 0 0" type="capsule"/>
+            <geom name="surface_chest_to_left_shoulder" size="0.045 0.115109" pos="-0.115 0 0.005" quat="0.691579 0 0.722301 0" type="capsule"/>
+            <geom name="surface_chest_to_right_shoulder" size="0.045 0.115109" pos="0.115 0 0.005" quat="0.691579 0 -0.722301 0" type="capsule"/>
+            <body name="body_neck" pos="0 0 0.14">
+              <joint name="joint_neck" type="ball" range="0 0.785398" damping="0.5" limited="true"/>
+              <geom name="surface_neck_to_head" size="0.045 0.09" pos="0 0 0.09" quat="0 1 0 0" type="capsule"/>
+              <body name="body_head" pos="0 0 0.18">
+                <geom name="surface_head_volume" size="0.105" rgba="0.7 0.25 0.25 1"/>
+              </body>
+            </body>
+            <body name="body_left_shoulder" pos="-0.23 0 0.01">
+              <joint name="joint_left_shoulder" type="ball" range="0 2.61799" damping="0.5" limited="true"/>
+              <geom name="surface_left_shoulder_to_left_elbow" size="0.045 0.173277" pos="-0.125 0 -0.12" quat="0.919927 0 0.392089 0" type="capsule"/>
+              <body name="body_left_elbow" pos="-0.25 0 -0.24">
+                <joint name="joint_left_elbow" range="0 2.61799" damping="0.5" axis="0.707107 0 -0.707107" limited="true"/>
+                <geom name="surface_left_elbow_to_left_wrist" size="0.045 0.13435" pos="-0.095 0 -0.095" quat="0.92388 0 0.382683 0" type="capsule"/>
+                <body name="body_left_wrist" pos="-0.19 0 -0.19">
+                  <joint name="joint_left_wrist" type="ball" range="0 1.0472" damping="0.5" limited="true"/>
+                  <geom name="surface_left_wrist_to_left_palm" size="0.045 0.053033" pos="-0.0375 0 -0.0375" quat="0.92388 0 0.382683 0" type="capsule"/>
+                  <body name="body_left_palm" pos="-0.075 0 -0.075">
+                    <geom name="surface_left_palm_to_left_fingertip" size="0.016 0.0425" pos="0 0.0425 0" quat="0.707107 0.707107 0 0" type="capsule"/>
+                    <geom name="surface_left_palm_pad" size="0.055"/>
+                    <body name="body_left_fingertip" pos="0 0.085 0"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+            <body name="body_right_shoulder" pos="0.23 0 0.01">
+              <joint name="joint_right_shoulder" type="ball" range="0 2.61799" damping="0.5" limited="true"/>
+              <geom name="surface_right_shoulder_to_right_elbow" size="0.045 0.173277" pos="0.125 0 -0.12" quat="0.919927 0 -0.392089 0" type="capsule"/>
+              <body name="body_right_elbow" pos="0.25 0 -0.24">
+                <joint name="joint_right_elbow" range="0 2.61799" damping="0.5" axis="0.707107 0 0.707107" limited="true"/>
+                <geom name="surface_right_elbow_to_right_wrist" size="0.045 0.13435" pos="0.095 0 -0.095" quat="0.92388 0 -0.382683 0" type="capsule"/>
+                <body name="body_right_wrist" pos="0.19 0 -0.19">
+                  <joint name="joint_right_wrist" type="ball" range="0 1.0472" damping="0.5" limited="true"/>
+                  <geom name="surface_right_wrist_to_right_palm" size="0.045 0.053033" pos="0.0375 0 -0.0375" quat="0.92388 0 -0.382683 0" type="capsule"/>
+                  <body name="body_right_palm" pos="0.075 0 -0.075">
+                    <geom name="surface_right_palm_to_right_fingertip" size="0.016 0.0425" pos="0 0.0425 0" quat="0.707107 0.707107 0 0" type="capsule"/>
+                    <geom name="surface_right_palm_pad" size="0.055"/>
+                    <body name="body_right_fingertip" pos="0 0.085 0"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="body_left_hip" pos="-0.12 0 -0.02">
+        <joint name="joint_left_hip" type="ball" range="0 2.0944" damping="0.5" limited="true"/>
+        <geom name="surface_left_hip_to_left_knee" size="0.045 0.21" pos="0 0 -0.21" type="capsule"/>
+        <body name="body_left_knee" pos="0 0 -0.42">
+          <joint name="joint_left_knee" range="0 2.61799" damping="0.5" axis="-1 0 0" limited="true"/>
+          <geom name="surface_left_knee_to_left_ankle" size="0.045 0.215" pos="0 0 -0.215" type="capsule"/>
+          <body name="body_left_ankle" pos="0 0 -0.43">
+            <joint name="joint_left_ankle" range="-1.22173 0.698132" damping="0.5" axis="1 0 0" limited="true"/>
+            <geom name="sole_left_section_00" quat="1 0 0 0" type="mesh" rgba="0.1 0.6 0.55 1" mesh="sole_left_section_00_mesh"/>
+            <geom name="sole_left_section_01" quat="1 0 0 0" type="mesh" rgba="0.1 0.6 0.55 1" mesh="sole_left_section_01_mesh"/>
+            <geom name="sole_left_section_02" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.1 0.6 0.55 1" mesh="sole_left_section_02_mesh"/>
+            <geom name="sole_left_section_03" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.1 0.6 0.55 1" mesh="sole_left_section_03_mesh"/>
+            <body name="body_left_hindfoot" pos="0 -0.045 -0.035">
+              <body name="body_left_midfoot" pos="0 0.085 -0.015">
+                <body name="body_left_forefoot" pos="0 0.075 -0.01">
+                  <body name="body_left_mtp" pos="0 0.04 0">
+                    <joint name="joint_left_mtp" range="-0.349066 1.39626" damping="0.5" axis="1 0 0" limited="true"/>
+                    <geom name="sole_left_section_04" quat="1 0 0 0" type="mesh" rgba="0.1 0.6 0.55 1" mesh="sole_left_section_04_mesh"/>
+                    <geom name="sole_left_section_05" quat="1 0 0 0" type="mesh" rgba="0.1 0.6 0.55 1" mesh="sole_left_section_05_mesh"/>
+                    <body name="body_left_toe" pos="0 0.05 0"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="body_right_hip" pos="0.12 0 -0.02">
+        <joint name="joint_right_hip" type="ball" range="0 2.0944" damping="0.5" limited="true"/>
+        <geom name="surface_right_hip_to_right_knee" size="0.045 0.21" pos="0 0 -0.21" type="capsule"/>
+        <body name="body_right_knee" pos="0 0 -0.42">
+          <joint name="joint_right_knee" range="0 2.61799" damping="0.5" axis="-1 0 0" limited="true"/>
+          <geom name="surface_right_knee_to_right_ankle" size="0.045 0.215" pos="0 0 -0.215" type="capsule"/>
+          <body name="body_right_ankle" pos="0 0 -0.43">
+            <joint name="joint_right_ankle" range="-1.22173 0.698132" damping="0.5" axis="1 0 0" limited="true"/>
+            <geom name="sole_right_section_00" quat="1 0 0 0" type="mesh" rgba="0.1 0.6 0.55 1" mesh="sole_right_section_00_mesh"/>
+            <geom name="sole_right_section_01" quat="1 0 0 0" type="mesh" rgba="0.1 0.6 0.55 1" mesh="sole_right_section_01_mesh"/>
+            <geom name="sole_right_section_02" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.1 0.6 0.55 1" mesh="sole_right_section_02_mesh"/>
+            <geom name="sole_right_section_03" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.1 0.6 0.55 1" mesh="sole_right_section_03_mesh"/>
+            <body name="body_right_hindfoot" pos="0 -0.045 -0.035">
+              <body name="body_right_midfoot" pos="0 0.085 -0.015">
+                <body name="body_right_forefoot" pos="0 0.075 -0.01">
+                  <body name="body_right_mtp" pos="0 0.04 0">
+                    <joint name="joint_right_mtp" range="-0.349066 1.39626" damping="0.5" axis="1 0 0" limited="true"/>
+                    <geom name="sole_right_section_04" quat="1 0 0 0" type="mesh" rgba="0.1 0.6 0.55 1" mesh="sole_right_section_04_mesh"/>
+                    <geom name="sole_right_section_05" quat="1 0 0 0" type="mesh" rgba="0.1 0.6 0.55 1" mesh="sole_right_section_05_mesh"/>
+                    <body name="body_right_toe" pos="0 0.05 0"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <contact>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_lumbar_to_thoracic" name="self_0536" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_lumbar_to_thoracic" name="self_0537" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_thoracic_to_chest" name="self_0564" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_thoracic_to_chest" name="self_0572" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_thoracic_to_chest" name="self_0579" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_thoracic_to_chest" name="self_0586" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_chest_to_left_shoulder" name="self_0353" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_chest_to_left_shoulder" name="self_0354" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_chest_to_left_shoulder" name="self_0355" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_chest_to_left_shoulder" name="self_0356" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_chest_to_neck" name="self_0373" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_chest_to_neck" name="self_0374" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_chest_to_neck" name="self_0375" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_chest_to_neck" name="self_0376" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_chest_to_right_shoulder" name="self_0394" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_chest_to_right_shoulder" name="self_0395" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_chest_to_right_shoulder" name="self_0396" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_chest_to_right_shoulder" name="self_0397" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_neck_to_head" name="self_0545" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_neck_to_head" name="self_0546" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_neck_to_head" name="self_0547" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_neck_to_head" name="self_0548" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_head_volume" name="self_0412" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_head_volume" name="self_0413" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_head_volume" name="self_0414" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_head_volume" name="self_0415" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_left_shoulder_to_left_elbow" name="self_0509" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_left_shoulder_to_left_elbow" name="self_0510" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_left_shoulder_to_left_elbow" name="self_0511" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_left_shoulder_to_left_elbow" name="self_0512" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_left_elbow_to_left_wrist" name="self_0430" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_left_elbow_to_left_wrist" name="self_0431" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_left_elbow_to_left_wrist" name="self_0432" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_left_elbow_to_left_wrist" name="self_0433" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_left_wrist_to_left_palm" name="self_0523" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_left_wrist_to_left_palm" name="self_0524" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_left_wrist_to_left_palm" name="self_0525" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_left_wrist_to_left_palm" name="self_0526" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_left_palm_pad" name="self_0479" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_left_palm_pad" name="self_0480" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_left_palm_pad" name="self_0481" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_left_palm_pad" name="self_0482" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_left_palm_to_left_fingertip" name="self_0494" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_left_palm_to_left_fingertip" name="self_0495" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_left_palm_to_left_fingertip" name="self_0496" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_left_palm_to_left_fingertip" name="self_0497" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_right_shoulder_to_right_elbow" name="self_0562" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_right_shoulder_to_right_elbow" name="self_0570" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_right_shoulder_to_right_elbow" name="self_0577" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_right_shoulder_to_right_elbow" name="self_0584" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_right_elbow_to_right_wrist" name="self_0557" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_right_elbow_to_right_wrist" name="self_0565" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_right_elbow_to_right_wrist" name="self_0573" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_right_elbow_to_right_wrist" name="self_0580" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_right_wrist_to_right_palm" name="self_0563" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_right_wrist_to_right_palm" name="self_0571" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_right_wrist_to_right_palm" name="self_0578" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_right_wrist_to_right_palm" name="self_0585" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_right_palm_pad" name="self_0560" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_right_palm_to_right_fingertip" name="self_0561" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_right_palm_pad" name="self_0568" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_right_palm_to_right_fingertip" name="self_0569" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_right_palm_pad" name="self_0575" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_right_palm_to_right_fingertip" name="self_0576" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_right_palm_pad" name="self_0582" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_right_palm_to_right_fingertip" name="self_0583" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_left_hip_to_left_knee" name="self_0448" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_left_hip_to_left_knee" name="self_0449" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_left_knee_to_left_ankle" name="self_0464" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_left_knee_to_left_ankle" name="self_0465" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_left_knee_to_left_ankle" name="self_0466" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_left_knee_to_left_ankle" name="self_0467" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="sole_left_section_00" name="self_0020" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="sole_left_section_00" name="self_0021" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="sole_left_section_00" name="self_0022" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="sole_left_section_00" name="self_0023" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="sole_left_section_01" name="self_0052" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="sole_left_section_01" name="self_0053" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="sole_left_section_01" name="self_0054" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="sole_left_section_01" name="self_0055" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="sole_left_section_02" name="self_0084" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="sole_left_section_02" name="self_0085" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="sole_left_section_02" name="self_0086" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="sole_left_section_02" name="self_0087" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="sole_left_section_03" name="self_0116" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="sole_left_section_03" name="self_0117" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="sole_left_section_03" name="self_0118" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="sole_left_section_03" name="self_0119" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="sole_left_section_04" name="self_0147" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="sole_left_section_04" name="self_0148" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="sole_left_section_04" name="self_0149" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="sole_left_section_04" name="self_0150" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="sole_left_section_05" name="self_0178" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="sole_left_section_05" name="self_0179" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="sole_left_section_05" name="self_0180" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="sole_left_section_05" name="self_0181" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_right_hip_to_right_knee" name="self_0558" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_right_hip_to_right_knee" name="self_0566" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="surface_right_knee_to_right_ankle" name="self_0559" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="surface_right_knee_to_right_ankle" name="self_0567" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="surface_right_knee_to_right_ankle" name="self_0574" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="surface_right_knee_to_right_ankle" name="self_0581" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="sole_right_section_00" name="self_0205" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="sole_right_section_00" name="self_0206" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="sole_right_section_00" name="self_0207" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="sole_right_section_00" name="self_0208" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="sole_right_section_01" name="self_0231" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="sole_right_section_01" name="self_0232" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="sole_right_section_01" name="self_0233" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="sole_right_section_01" name="self_0234" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="sole_right_section_02" name="self_0257" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="sole_right_section_02" name="self_0258" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="sole_right_section_02" name="self_0259" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="sole_right_section_02" name="self_0260" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="sole_right_section_03" name="self_0282" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="sole_right_section_03" name="self_0283" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="sole_right_section_03" name="self_0284" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="sole_right_section_03" name="self_0285" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="sole_right_section_04" name="self_0307" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="sole_right_section_04" name="self_0308" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="sole_right_section_04" name="self_0309" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="sole_right_section_04" name="self_0310" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_left_hip" geom2="sole_right_section_05" name="self_0332" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_lumbar" geom2="sole_right_section_05" name="self_0333" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_to_right_hip" geom2="sole_right_section_05" name="self_0334" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_pelvis_volume" geom2="sole_right_section_05" name="self_0335" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_chest_to_left_shoulder" name="self_0351" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_chest_to_neck" name="self_0372" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_chest_to_right_shoulder" name="self_0392" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_neck_to_head" name="self_0535" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_head_volume" name="self_0411" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_left_shoulder_to_left_elbow" name="self_0507" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_left_elbow_to_left_wrist" name="self_0428" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_left_wrist_to_left_palm" name="self_0521" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_left_palm_pad" name="self_0477" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_left_palm_to_left_fingertip" name="self_0492" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_right_shoulder_to_right_elbow" name="self_0543" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_right_elbow_to_right_wrist" name="self_0538" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_right_wrist_to_right_palm" name="self_0544" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_right_palm_pad" name="self_0541" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_right_palm_to_right_fingertip" name="self_0542" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_left_hip_to_left_knee" name="self_0446" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_left_knee_to_left_ankle" name="self_0462" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="sole_left_section_00" name="self_0018" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="sole_left_section_01" name="self_0050" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="sole_left_section_02" name="self_0082" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="sole_left_section_03" name="self_0114" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="sole_left_section_04" name="self_0145" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="sole_left_section_05" name="self_0176" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_right_hip_to_right_knee" name="self_0539" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="surface_right_knee_to_right_ankle" name="self_0540" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="sole_right_section_00" name="self_0203" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="sole_right_section_01" name="self_0229" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="sole_right_section_02" name="self_0255" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="sole_right_section_03" name="self_0280" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="sole_right_section_04" name="self_0305" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_lumbar_to_thoracic" geom2="sole_right_section_05" name="self_0330" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_neck_to_head" name="self_0556" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_head_volume" name="self_0423" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_left_shoulder_to_left_elbow" name="self_0520" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_left_elbow_to_left_wrist" name="self_0441" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_left_wrist_to_left_palm" name="self_0534" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_left_palm_pad" name="self_0490" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_left_palm_to_left_fingertip" name="self_0505" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_right_shoulder_to_right_elbow" name="self_0607" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_right_elbow_to_right_wrist" name="self_0591" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_right_wrist_to_right_palm" name="self_0608" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_right_palm_pad" name="self_0603" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_right_palm_to_right_fingertip" name="self_0605" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_left_hip_to_left_knee" name="self_0457" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_left_knee_to_left_ankle" name="self_0475" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="sole_left_section_00" name="self_0031" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="sole_left_section_01" name="self_0063" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="sole_left_section_02" name="self_0095" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="sole_left_section_03" name="self_0127" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="sole_left_section_04" name="self_0158" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="sole_left_section_05" name="self_0189" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_right_hip_to_right_knee" name="self_0596" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="surface_right_knee_to_right_ankle" name="self_0601" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="sole_right_section_00" name="self_0215" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="sole_right_section_01" name="self_0241" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="sole_right_section_02" name="self_0267" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="sole_right_section_03" name="self_0293" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="sole_right_section_04" name="self_0318" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_thoracic_to_chest" geom2="sole_right_section_05" name="self_0343" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_neck_to_head" name="self_0352" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_neck_to_head" name="self_0393" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_head_volume" name="self_0344" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_head_volume" name="self_0364" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_head_volume" name="self_0384" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_left_shoulder_to_left_elbow" name="self_0370" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_left_shoulder_to_left_elbow" name="self_0390" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_left_elbow_to_left_wrist" name="self_0345" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_left_elbow_to_left_wrist" name="self_0365" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_left_elbow_to_left_wrist" name="self_0385" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_left_wrist_to_left_palm" name="self_0350" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_left_wrist_to_left_palm" name="self_0371" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_left_wrist_to_left_palm" name="self_0391" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_left_palm_pad" name="self_0348" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_left_palm_to_left_fingertip" name="self_0349" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_left_palm_pad" name="self_0368" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_left_palm_to_left_fingertip" name="self_0369" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_left_palm_pad" name="self_0388" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_left_palm_to_left_fingertip" name="self_0389" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_right_shoulder_to_right_elbow" name="self_0362" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_right_shoulder_to_right_elbow" name="self_0382" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_right_elbow_to_right_wrist" name="self_0357" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_right_elbow_to_right_wrist" name="self_0377" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_right_elbow_to_right_wrist" name="self_0398" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_right_wrist_to_right_palm" name="self_0363" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_right_wrist_to_right_palm" name="self_0383" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_right_wrist_to_right_palm" name="self_0403" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_right_palm_pad" name="self_0360" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_right_palm_to_right_fingertip" name="self_0361" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_right_palm_pad" name="self_0380" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_right_palm_to_right_fingertip" name="self_0381" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_right_palm_pad" name="self_0401" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_right_palm_to_right_fingertip" name="self_0402" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_left_hip_to_left_knee" name="self_0346" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_left_hip_to_left_knee" name="self_0366" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_left_hip_to_left_knee" name="self_0386" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_left_knee_to_left_ankle" name="self_0347" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_left_knee_to_left_ankle" name="self_0367" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_left_knee_to_left_ankle" name="self_0387" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="sole_left_section_00" name="self_0008" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="sole_left_section_00" name="self_0009" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="sole_left_section_00" name="self_0010" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="sole_left_section_01" name="self_0040" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="sole_left_section_01" name="self_0041" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="sole_left_section_01" name="self_0042" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="sole_left_section_02" name="self_0072" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="sole_left_section_02" name="self_0073" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="sole_left_section_02" name="self_0074" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="sole_left_section_03" name="self_0103" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="sole_left_section_03" name="self_0104" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="sole_left_section_03" name="self_0105" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="sole_left_section_04" name="self_0134" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="sole_left_section_04" name="self_0135" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="sole_left_section_04" name="self_0136" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="sole_left_section_05" name="self_0165" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="sole_left_section_05" name="self_0166" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="sole_left_section_05" name="self_0167" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_right_hip_to_right_knee" name="self_0358" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_right_hip_to_right_knee" name="self_0378" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_right_hip_to_right_knee" name="self_0399" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="surface_right_knee_to_right_ankle" name="self_0359" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="surface_right_knee_to_right_ankle" name="self_0379" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="surface_right_knee_to_right_ankle" name="self_0400" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="sole_right_section_00" name="self_0192" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="sole_right_section_00" name="self_0193" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="sole_right_section_00" name="self_0194" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="sole_right_section_01" name="self_0218" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="sole_right_section_01" name="self_0219" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="sole_right_section_01" name="self_0220" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="sole_right_section_02" name="self_0244" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="sole_right_section_02" name="self_0245" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="sole_right_section_02" name="self_0246" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="sole_right_section_03" name="self_0269" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="sole_right_section_03" name="self_0270" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="sole_right_section_03" name="self_0271" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="sole_right_section_04" name="self_0294" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="sole_right_section_04" name="self_0295" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="sole_right_section_04" name="self_0296" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_left_shoulder" geom2="sole_right_section_05" name="self_0319" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_neck" geom2="sole_right_section_05" name="self_0320" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_chest_to_right_shoulder" geom2="sole_right_section_05" name="self_0321" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="surface_left_shoulder_to_left_elbow" name="self_0508" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="surface_left_elbow_to_left_wrist" name="self_0429" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="surface_left_wrist_to_left_palm" name="self_0522" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="surface_left_palm_pad" name="self_0478" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="surface_left_palm_to_left_fingertip" name="self_0493" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="surface_right_shoulder_to_right_elbow" name="self_0554" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="surface_right_elbow_to_right_wrist" name="self_0549" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="surface_right_wrist_to_right_palm" name="self_0555" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="surface_right_palm_pad" name="self_0552" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="surface_right_palm_to_right_fingertip" name="self_0553" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="surface_left_hip_to_left_knee" name="self_0447" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="surface_left_knee_to_left_ankle" name="self_0463" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="sole_left_section_00" name="self_0019" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="sole_left_section_01" name="self_0051" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="sole_left_section_02" name="self_0083" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="sole_left_section_03" name="self_0115" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="sole_left_section_04" name="self_0146" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="sole_left_section_05" name="self_0177" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="surface_right_hip_to_right_knee" name="self_0550" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="surface_right_knee_to_right_ankle" name="self_0551" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="sole_right_section_00" name="self_0204" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="sole_right_section_01" name="self_0230" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="sole_right_section_02" name="self_0256" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="sole_right_section_03" name="self_0281" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="sole_right_section_04" name="self_0306" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_neck_to_head" geom2="sole_right_section_05" name="self_0331" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="surface_left_shoulder_to_left_elbow" name="self_0409" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="surface_left_elbow_to_left_wrist" name="self_0404" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="surface_left_wrist_to_left_palm" name="self_0410" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="surface_left_palm_pad" name="self_0407" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="surface_left_palm_to_left_fingertip" name="self_0408" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="surface_right_shoulder_to_right_elbow" name="self_0421" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="surface_right_elbow_to_right_wrist" name="self_0416" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="surface_right_wrist_to_right_palm" name="self_0422" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="surface_right_palm_pad" name="self_0419" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="surface_right_palm_to_right_fingertip" name="self_0420" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="surface_left_hip_to_left_knee" name="self_0405" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="surface_left_knee_to_left_ankle" name="self_0406" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="sole_left_section_00" name="self_0011" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="sole_left_section_01" name="self_0043" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="sole_left_section_02" name="self_0075" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="sole_left_section_03" name="self_0106" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="sole_left_section_04" name="self_0137" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="sole_left_section_05" name="self_0168" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="surface_right_hip_to_right_knee" name="self_0417" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="surface_right_knee_to_right_ankle" name="self_0418" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="sole_right_section_00" name="self_0195" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="sole_right_section_01" name="self_0221" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="sole_right_section_02" name="self_0247" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="sole_right_section_03" name="self_0272" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="sole_right_section_04" name="self_0297" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_head_volume" geom2="sole_right_section_05" name="self_0322" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="surface_left_wrist_to_left_palm" name="self_0506" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="surface_left_palm_pad" name="self_0476" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="surface_left_palm_to_left_fingertip" name="self_0491" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="surface_right_shoulder_to_right_elbow" name="self_0518" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="surface_right_elbow_to_right_wrist" name="self_0513" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="surface_right_wrist_to_right_palm" name="self_0519" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="surface_right_palm_pad" name="self_0516" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="surface_right_palm_to_right_fingertip" name="self_0517" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="surface_left_hip_to_left_knee" name="self_0444" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="surface_left_knee_to_left_ankle" name="self_0460" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="sole_left_section_00" name="self_0016" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="sole_left_section_01" name="self_0048" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="sole_left_section_02" name="self_0080" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="sole_left_section_03" name="self_0112" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="sole_left_section_04" name="self_0143" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="sole_left_section_05" name="self_0174" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="surface_right_hip_to_right_knee" name="self_0514" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="surface_right_knee_to_right_ankle" name="self_0515" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="sole_right_section_00" name="self_0201" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="sole_right_section_01" name="self_0227" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="sole_right_section_02" name="self_0253" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="sole_right_section_03" name="self_0278" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="sole_right_section_04" name="self_0303" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_shoulder_to_left_elbow" geom2="sole_right_section_05" name="self_0328" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="surface_left_palm_pad" name="self_0426" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="surface_left_palm_to_left_fingertip" name="self_0427" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="surface_right_shoulder_to_right_elbow" name="self_0439" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="surface_right_elbow_to_right_wrist" name="self_0434" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="surface_right_wrist_to_right_palm" name="self_0440" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="surface_right_palm_pad" name="self_0437" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="surface_right_palm_to_right_fingertip" name="self_0438" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="surface_left_hip_to_left_knee" name="self_0424" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="surface_left_knee_to_left_ankle" name="self_0425" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="sole_left_section_00" name="self_0012" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="sole_left_section_01" name="self_0044" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="sole_left_section_02" name="self_0076" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="sole_left_section_03" name="self_0107" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="sole_left_section_04" name="self_0138" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="sole_left_section_05" name="self_0169" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="surface_right_hip_to_right_knee" name="self_0435" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="surface_right_knee_to_right_ankle" name="self_0436" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="sole_right_section_00" name="self_0196" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="sole_right_section_01" name="self_0222" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="sole_right_section_02" name="self_0248" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="sole_right_section_03" name="self_0273" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="sole_right_section_04" name="self_0298" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_elbow_to_left_wrist" geom2="sole_right_section_05" name="self_0323" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="surface_right_shoulder_to_right_elbow" name="self_0532" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="surface_right_elbow_to_right_wrist" name="self_0527" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="surface_right_wrist_to_right_palm" name="self_0533" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="surface_right_palm_pad" name="self_0530" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="surface_right_palm_to_right_fingertip" name="self_0531" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="surface_left_hip_to_left_knee" name="self_0445" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="surface_left_knee_to_left_ankle" name="self_0461" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="sole_left_section_00" name="self_0017" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="sole_left_section_01" name="self_0049" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="sole_left_section_02" name="self_0081" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="sole_left_section_03" name="self_0113" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="sole_left_section_04" name="self_0144" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="sole_left_section_05" name="self_0175" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="surface_right_hip_to_right_knee" name="self_0528" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="surface_right_knee_to_right_ankle" name="self_0529" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="sole_right_section_00" name="self_0202" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="sole_right_section_01" name="self_0228" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="sole_right_section_02" name="self_0254" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="sole_right_section_03" name="self_0279" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="sole_right_section_04" name="self_0304" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_wrist_to_left_palm" geom2="sole_right_section_05" name="self_0329" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="surface_right_shoulder_to_right_elbow" name="self_0488" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="surface_right_shoulder_to_right_elbow" name="self_0503" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="surface_right_elbow_to_right_wrist" name="self_0483" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="surface_right_elbow_to_right_wrist" name="self_0498" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="surface_right_wrist_to_right_palm" name="self_0489" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="surface_right_wrist_to_right_palm" name="self_0504" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="surface_right_palm_pad" name="self_0486" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="surface_right_palm_to_right_fingertip" name="self_0487" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="surface_right_palm_pad" name="self_0501" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="surface_right_palm_to_right_fingertip" name="self_0502" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="surface_left_hip_to_left_knee" name="self_0442" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="surface_left_hip_to_left_knee" name="self_0443" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="surface_left_knee_to_left_ankle" name="self_0458" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="surface_left_knee_to_left_ankle" name="self_0459" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="sole_left_section_00" name="self_0014" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="sole_left_section_00" name="self_0015" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="sole_left_section_01" name="self_0046" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="sole_left_section_01" name="self_0047" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="sole_left_section_02" name="self_0078" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="sole_left_section_02" name="self_0079" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="sole_left_section_03" name="self_0110" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="sole_left_section_03" name="self_0111" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="sole_left_section_04" name="self_0141" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="sole_left_section_04" name="self_0142" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="sole_left_section_05" name="self_0172" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="sole_left_section_05" name="self_0173" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="surface_right_hip_to_right_knee" name="self_0484" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="surface_right_hip_to_right_knee" name="self_0499" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="surface_right_knee_to_right_ankle" name="self_0485" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="surface_right_knee_to_right_ankle" name="self_0500" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="sole_right_section_00" name="self_0199" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="sole_right_section_00" name="self_0200" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="sole_right_section_01" name="self_0225" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="sole_right_section_01" name="self_0226" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="sole_right_section_02" name="self_0251" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="sole_right_section_02" name="self_0252" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="sole_right_section_03" name="self_0276" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="sole_right_section_03" name="self_0277" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="sole_right_section_04" name="self_0301" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="sole_right_section_04" name="self_0302" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_pad" geom2="sole_right_section_05" name="self_0326" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_palm_to_left_fingertip" geom2="sole_right_section_05" name="self_0327" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="surface_right_wrist_to_right_palm" name="self_0606" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="surface_right_palm_pad" name="self_0602" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="surface_right_palm_to_right_fingertip" name="self_0604" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="surface_left_hip_to_left_knee" name="self_0455" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="surface_left_knee_to_left_ankle" name="self_0473" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="sole_left_section_00" name="self_0029" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="sole_left_section_01" name="self_0061" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="sole_left_section_02" name="self_0093" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="sole_left_section_03" name="self_0125" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="sole_left_section_04" name="self_0156" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="sole_left_section_05" name="self_0187" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="surface_right_hip_to_right_knee" name="self_0594" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="surface_right_knee_to_right_ankle" name="self_0599" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="sole_right_section_00" name="self_0213" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="sole_right_section_01" name="self_0239" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="sole_right_section_02" name="self_0265" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="sole_right_section_03" name="self_0291" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="sole_right_section_04" name="self_0316" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_shoulder_to_right_elbow" geom2="sole_right_section_05" name="self_0341" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="surface_right_palm_pad" name="self_0589" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="surface_right_palm_to_right_fingertip" name="self_0590" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="surface_left_hip_to_left_knee" name="self_0450" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="surface_left_knee_to_left_ankle" name="self_0468" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="sole_left_section_00" name="self_0024" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="sole_left_section_01" name="self_0056" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="sole_left_section_02" name="self_0088" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="sole_left_section_03" name="self_0120" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="sole_left_section_04" name="self_0151" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="sole_left_section_05" name="self_0182" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="surface_right_hip_to_right_knee" name="self_0587" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="surface_right_knee_to_right_ankle" name="self_0588" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="sole_right_section_00" name="self_0209" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="sole_right_section_01" name="self_0235" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="sole_right_section_02" name="self_0261" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="sole_right_section_03" name="self_0286" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="sole_right_section_04" name="self_0311" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_elbow_to_right_wrist" geom2="sole_right_section_05" name="self_0336" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="surface_left_hip_to_left_knee" name="self_0456" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="surface_left_knee_to_left_ankle" name="self_0474" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="sole_left_section_00" name="self_0030" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="sole_left_section_01" name="self_0062" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="sole_left_section_02" name="self_0094" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="sole_left_section_03" name="self_0126" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="sole_left_section_04" name="self_0157" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="sole_left_section_05" name="self_0188" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="surface_right_hip_to_right_knee" name="self_0595" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="surface_right_knee_to_right_ankle" name="self_0600" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="sole_right_section_00" name="self_0214" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="sole_right_section_01" name="self_0240" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="sole_right_section_02" name="self_0266" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="sole_right_section_03" name="self_0292" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="sole_right_section_04" name="self_0317" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_wrist_to_right_palm" geom2="sole_right_section_05" name="self_0342" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="surface_left_hip_to_left_knee" name="self_0453" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="surface_left_hip_to_left_knee" name="self_0454" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="surface_left_knee_to_left_ankle" name="self_0471" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="surface_left_knee_to_left_ankle" name="self_0472" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="sole_left_section_00" name="self_0027" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="sole_left_section_00" name="self_0028" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="sole_left_section_01" name="self_0059" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="sole_left_section_01" name="self_0060" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="sole_left_section_02" name="self_0091" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="sole_left_section_02" name="self_0092" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="sole_left_section_03" name="self_0123" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="sole_left_section_03" name="self_0124" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="sole_left_section_04" name="self_0154" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="sole_left_section_04" name="self_0155" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="sole_left_section_05" name="self_0185" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="sole_left_section_05" name="self_0186" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="surface_right_hip_to_right_knee" name="self_0592" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="surface_right_hip_to_right_knee" name="self_0593" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="surface_right_knee_to_right_ankle" name="self_0597" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="surface_right_knee_to_right_ankle" name="self_0598" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="sole_right_section_00" name="self_0211" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="sole_right_section_00" name="self_0212" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="sole_right_section_01" name="self_0237" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="sole_right_section_01" name="self_0238" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="sole_right_section_02" name="self_0263" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="sole_right_section_02" name="self_0264" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="sole_right_section_03" name="self_0289" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="sole_right_section_03" name="self_0290" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="sole_right_section_04" name="self_0314" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="sole_right_section_04" name="self_0315" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_pad" geom2="sole_right_section_05" name="self_0339" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_palm_to_right_fingertip" geom2="sole_right_section_05" name="self_0340" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_hip_to_left_knee" geom2="sole_left_section_00" name="self_0013" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_hip_to_left_knee" geom2="sole_left_section_01" name="self_0045" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_hip_to_left_knee" geom2="sole_left_section_02" name="self_0077" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_hip_to_left_knee" geom2="sole_left_section_03" name="self_0108" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_hip_to_left_knee" geom2="sole_left_section_04" name="self_0139" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_hip_to_left_knee" geom2="sole_left_section_05" name="self_0170" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_hip_to_left_knee" geom2="surface_right_hip_to_right_knee" name="self_0451" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_hip_to_left_knee" geom2="surface_right_knee_to_right_ankle" name="self_0452" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_hip_to_left_knee" geom2="sole_right_section_00" name="self_0197" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_hip_to_left_knee" geom2="sole_right_section_01" name="self_0223" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_hip_to_left_knee" geom2="sole_right_section_02" name="self_0249" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_hip_to_left_knee" geom2="sole_right_section_03" name="self_0274" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_hip_to_left_knee" geom2="sole_right_section_04" name="self_0299" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_hip_to_left_knee" geom2="sole_right_section_05" name="self_0324" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_knee_to_left_ankle" geom2="sole_left_section_03" name="self_0109" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_knee_to_left_ankle" geom2="sole_left_section_04" name="self_0140" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_knee_to_left_ankle" geom2="sole_left_section_05" name="self_0171" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_knee_to_left_ankle" geom2="surface_right_hip_to_right_knee" name="self_0469" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_knee_to_left_ankle" geom2="surface_right_knee_to_right_ankle" name="self_0470" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_knee_to_left_ankle" geom2="sole_right_section_00" name="self_0198" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_knee_to_left_ankle" geom2="sole_right_section_01" name="self_0224" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_knee_to_left_ankle" geom2="sole_right_section_02" name="self_0250" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_knee_to_left_ankle" geom2="sole_right_section_03" name="self_0275" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_knee_to_left_ankle" geom2="sole_right_section_04" name="self_0300" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_left_knee_to_left_ankle" geom2="sole_right_section_05" name="self_0325" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_00" geom2="sole_left_section_04" name="self_0000" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_00" geom2="sole_left_section_05" name="self_0001" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_01" geom2="sole_left_section_04" name="self_0032" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_01" geom2="sole_left_section_05" name="self_0033" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_02" geom2="sole_left_section_04" name="self_0064" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_02" geom2="sole_left_section_05" name="self_0065" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_03" geom2="sole_left_section_05" name="self_0096" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_00" geom2="surface_right_hip_to_right_knee" name="self_0025" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_01" geom2="surface_right_hip_to_right_knee" name="self_0057" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_02" geom2="surface_right_hip_to_right_knee" name="self_0089" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_03" geom2="surface_right_hip_to_right_knee" name="self_0121" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_00" geom2="surface_right_knee_to_right_ankle" name="self_0026" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_01" geom2="surface_right_knee_to_right_ankle" name="self_0058" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_02" geom2="surface_right_knee_to_right_ankle" name="self_0090" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_03" geom2="surface_right_knee_to_right_ankle" name="self_0122" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_00" geom2="sole_right_section_00" name="self_0002" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_00" geom2="sole_right_section_01" name="self_0003" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_00" geom2="sole_right_section_02" name="self_0004" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_00" geom2="sole_right_section_03" name="self_0005" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_01" geom2="sole_right_section_00" name="self_0034" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_01" geom2="sole_right_section_01" name="self_0035" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_01" geom2="sole_right_section_02" name="self_0036" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_01" geom2="sole_right_section_03" name="self_0037" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_02" geom2="sole_right_section_00" name="self_0066" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_02" geom2="sole_right_section_01" name="self_0067" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_02" geom2="sole_right_section_02" name="self_0068" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_02" geom2="sole_right_section_03" name="self_0069" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_03" geom2="sole_right_section_00" name="self_0097" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_03" geom2="sole_right_section_01" name="self_0098" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_03" geom2="sole_right_section_02" name="self_0099" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_03" geom2="sole_right_section_03" name="self_0100" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_00" geom2="sole_right_section_04" name="self_0006" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_00" geom2="sole_right_section_05" name="self_0007" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_01" geom2="sole_right_section_04" name="self_0038" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_01" geom2="sole_right_section_05" name="self_0039" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_02" geom2="sole_right_section_04" name="self_0070" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_02" geom2="sole_right_section_05" name="self_0071" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_03" geom2="sole_right_section_04" name="self_0101" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_03" geom2="sole_right_section_05" name="self_0102" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_04" geom2="surface_right_hip_to_right_knee" name="self_0152" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_05" geom2="surface_right_hip_to_right_knee" name="self_0183" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_04" geom2="surface_right_knee_to_right_ankle" name="self_0153" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_05" geom2="surface_right_knee_to_right_ankle" name="self_0184" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_04" geom2="sole_right_section_00" name="self_0128" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_04" geom2="sole_right_section_01" name="self_0129" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_04" geom2="sole_right_section_02" name="self_0130" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_04" geom2="sole_right_section_03" name="self_0131" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_05" geom2="sole_right_section_00" name="self_0159" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_05" geom2="sole_right_section_01" name="self_0160" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_05" geom2="sole_right_section_02" name="self_0161" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_05" geom2="sole_right_section_03" name="self_0162" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_04" geom2="sole_right_section_04" name="self_0132" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_04" geom2="sole_right_section_05" name="self_0133" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_05" geom2="sole_right_section_04" name="self_0163" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_left_section_05" geom2="sole_right_section_05" name="self_0164" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_hip_to_right_knee" geom2="sole_right_section_00" name="self_0210" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_hip_to_right_knee" geom2="sole_right_section_01" name="self_0236" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_hip_to_right_knee" geom2="sole_right_section_02" name="self_0262" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_hip_to_right_knee" geom2="sole_right_section_03" name="self_0287" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_hip_to_right_knee" geom2="sole_right_section_04" name="self_0312" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_hip_to_right_knee" geom2="sole_right_section_05" name="self_0337" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_knee_to_right_ankle" geom2="sole_right_section_03" name="self_0288" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_knee_to_right_ankle" geom2="sole_right_section_04" name="self_0313" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="surface_right_knee_to_right_ankle" geom2="sole_right_section_05" name="self_0338" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_right_section_00" geom2="sole_right_section_04" name="self_0190" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_right_section_00" geom2="sole_right_section_05" name="self_0191" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_right_section_01" geom2="sole_right_section_04" name="self_0216" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_right_section_01" geom2="sole_right_section_05" name="self_0217" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_right_section_02" geom2="sole_right_section_04" name="self_0242" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_right_section_02" geom2="sole_right_section_05" name="self_0243" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+    <pair geom1="sole_right_section_03" geom2="sole_right_section_05" name="self_0268" friction="0.8 0.8" solref="0.005" solreffriction="0.01 1"/>
+  </contact>
+
+  <actuator>
+    <general name="torque_lumbar_0" joint="joint_lumbar" ctrllimited="false" forcelimited="true" forcerange="-120 120" biastype="affine" biasprm="0 0 -40"/>
+    <general name="torque_lumbar_1" joint="joint_lumbar" ctrllimited="false" forcelimited="true" forcerange="-120 120" gear="0 1" biastype="affine" biasprm="0 0 -40"/>
+    <general name="torque_lumbar_2" joint="joint_lumbar" ctrllimited="false" forcelimited="true" forcerange="-120 120" gear="0 0 1" biastype="affine" biasprm="0 0 -40"/>
+    <general name="torque_thoracic_0" joint="joint_thoracic" ctrllimited="false" forcelimited="true" forcerange="-120 120" biastype="affine" biasprm="0 0 -40"/>
+    <general name="torque_thoracic_1" joint="joint_thoracic" ctrllimited="false" forcelimited="true" forcerange="-120 120" gear="0 1" biastype="affine" biasprm="0 0 -40"/>
+    <general name="torque_thoracic_2" joint="joint_thoracic" ctrllimited="false" forcelimited="true" forcerange="-120 120" gear="0 0 1" biastype="affine" biasprm="0 0 -40"/>
+    <general name="torque_neck_0" joint="joint_neck" ctrllimited="false" forcelimited="true" forcerange="-25 25" biastype="affine" biasprm="0 0 -6"/>
+    <general name="torque_neck_1" joint="joint_neck" ctrllimited="false" forcelimited="true" forcerange="-25 25" gear="0 1" biastype="affine" biasprm="0 0 -6"/>
+    <general name="torque_neck_2" joint="joint_neck" ctrllimited="false" forcelimited="true" forcerange="-25 25" gear="0 0 1" biastype="affine" biasprm="0 0 -6"/>
+    <general name="torque_left_shoulder_0" joint="joint_left_shoulder" ctrllimited="false" forcelimited="true" forcerange="-80 80" biastype="affine" biasprm="0 0 -12"/>
+    <general name="torque_left_shoulder_1" joint="joint_left_shoulder" ctrllimited="false" forcelimited="true" forcerange="-80 80" gear="0 1" biastype="affine" biasprm="0 0 -12"/>
+    <general name="torque_left_shoulder_2" joint="joint_left_shoulder" ctrllimited="false" forcelimited="true" forcerange="-80 80" gear="0 0 1" biastype="affine" biasprm="0 0 -12"/>
+    <general name="torque_left_elbow_0" joint="joint_left_elbow" ctrllimited="false" forcelimited="true" forcerange="-50 50" biastype="affine" biasprm="0 0 -8"/>
+    <general name="torque_left_wrist_0" joint="joint_left_wrist" ctrllimited="false" forcelimited="true" forcerange="-15 15" biastype="affine" biasprm="0 0 -2"/>
+    <general name="torque_left_wrist_1" joint="joint_left_wrist" ctrllimited="false" forcelimited="true" forcerange="-15 15" gear="0 1" biastype="affine" biasprm="0 0 -2"/>
+    <general name="torque_left_wrist_2" joint="joint_left_wrist" ctrllimited="false" forcelimited="true" forcerange="-15 15" gear="0 0 1" biastype="affine" biasprm="0 0 -2"/>
+    <general name="torque_right_shoulder_0" joint="joint_right_shoulder" ctrllimited="false" forcelimited="true" forcerange="-80 80" biastype="affine" biasprm="0 0 -12"/>
+    <general name="torque_right_shoulder_1" joint="joint_right_shoulder" ctrllimited="false" forcelimited="true" forcerange="-80 80" gear="0 1" biastype="affine" biasprm="0 0 -12"/>
+    <general name="torque_right_shoulder_2" joint="joint_right_shoulder" ctrllimited="false" forcelimited="true" forcerange="-80 80" gear="0 0 1" biastype="affine" biasprm="0 0 -12"/>
+    <general name="torque_right_elbow_0" joint="joint_right_elbow" ctrllimited="false" forcelimited="true" forcerange="-50 50" biastype="affine" biasprm="0 0 -8"/>
+    <general name="torque_right_wrist_0" joint="joint_right_wrist" ctrllimited="false" forcelimited="true" forcerange="-15 15" biastype="affine" biasprm="0 0 -2"/>
+    <general name="torque_right_wrist_1" joint="joint_right_wrist" ctrllimited="false" forcelimited="true" forcerange="-15 15" gear="0 1" biastype="affine" biasprm="0 0 -2"/>
+    <general name="torque_right_wrist_2" joint="joint_right_wrist" ctrllimited="false" forcelimited="true" forcerange="-15 15" gear="0 0 1" biastype="affine" biasprm="0 0 -2"/>
+    <general name="torque_left_hip_0" joint="joint_left_hip" ctrllimited="false" forcelimited="true" forcerange="-250 250" biastype="affine" biasprm="0 0 -60"/>
+    <general name="torque_left_hip_1" joint="joint_left_hip" ctrllimited="false" forcelimited="true" forcerange="-250 250" gear="0 1" biastype="affine" biasprm="0 0 -60"/>
+    <general name="torque_left_hip_2" joint="joint_left_hip" ctrllimited="false" forcelimited="true" forcerange="-250 250" gear="0 0 1" biastype="affine" biasprm="0 0 -60"/>
+    <general name="torque_left_knee_0" joint="joint_left_knee" ctrllimited="false" forcelimited="true" forcerange="-200 200" biastype="affine" biasprm="0 0 -45"/>
+    <general name="torque_left_ankle_0" joint="joint_left_ankle" ctrllimited="false" forcelimited="true" forcerange="-120 120" biastype="affine" biasprm="0 0 -35"/>
+    <general name="torque_left_mtp_0" joint="joint_left_mtp" ctrllimited="false" forcelimited="true" forcerange="-25 25" biastype="affine" biasprm="0 0 -4"/>
+    <general name="torque_right_hip_0" joint="joint_right_hip" ctrllimited="false" forcelimited="true" forcerange="-250 250" biastype="affine" biasprm="0 0 -60"/>
+    <general name="torque_right_hip_1" joint="joint_right_hip" ctrllimited="false" forcelimited="true" forcerange="-250 250" gear="0 1" biastype="affine" biasprm="0 0 -60"/>
+    <general name="torque_right_hip_2" joint="joint_right_hip" ctrllimited="false" forcelimited="true" forcerange="-250 250" gear="0 0 1" biastype="affine" biasprm="0 0 -60"/>
+    <general name="torque_right_knee_0" joint="joint_right_knee" ctrllimited="false" forcelimited="true" forcerange="-200 200" biastype="affine" biasprm="0 0 -45"/>
+    <general name="torque_right_ankle_0" joint="joint_right_ankle" ctrllimited="false" forcelimited="true" forcerange="-120 120" biastype="affine" biasprm="0 0 -35"/>
+    <general name="torque_right_mtp_0" joint="joint_right_mtp" ctrllimited="false" forcelimited="true" forcerange="-25 25" biastype="affine" biasprm="0 0 -4"/>
+  </actuator>
+
+  <custom>
+    <text name="profile" data="dancemotion.mechanical_mannequin_ground_probe.v1"/>
+    <text name="scope" data="ENGINEERING MANNEQUIN. Same Step 35 mechanics; bounded internal torque servos. Free pelvis; no external support. Not human biomechanics or guaranteed balance."/>
+    <text name="actuation_profile" data="dancemotion.bounded_internal_posture_servo.v1"/>
+    <text name="self_contact_profile" data="dancemotion.rigid_links_and_joint_attachments.v1"/>
+  </custom>
+</mujoco>

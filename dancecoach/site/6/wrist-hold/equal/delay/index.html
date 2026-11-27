@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delayed second view · DanceCoach</title><link rel="stylesheet" href="../../../../lab.css">
+<link rel="stylesheet" href="delay.css">
+<main><a href="../#camera-delay">← Camera delay results</a>
+<h1>When the second view arrives</h1>
+<p>Inspect a simulated left-arm raise. Camera 1 supplies the first estimate. Camera 2 captures the same instant and delivers its image four samples later (0.40 s).</p>
+<label>Capture sample <input type="range" id="tick" min="0" value="27" step="1" disabled></label>
+<output id="capture"></output>
+<button id="change" disabled>Inspect a revised estimate</button><button id="drop" disabled>Inspect a dropped frame</button>
+<label>Camera images <select id="skin"><option value="fitted">Feet fitted to the simulated soles</option><option value="original">Original foot rendering</option></select></label>
+<div class="views"><figure><div class="view"><img id="front" alt="Dancer seen by camera 1"></div><figcaption>Camera 1</figcaption></figure>
+<figure><div class="view" id="second"></div><figcaption>Camera 2 · matching capture</figcaption></figure></div>
+<p><a href="compare-feet.webp">Compare the feet at 2.74 s</a></p><p id="first"></p><button id="advance" disabled>Advance 0.40 s</button>
+<p id="decision" aria-live="polite"></p>
+<form id="chat"><label>Ask about this wrist estimate<textarea required maxlength="500" placeholder="What changed when the second camera arrived?"></textarea></label><button disabled>Ask coach</button></form><p id="chat-status" role="status"></p><div id="answers"></div>
+<details id="reference"><summary>Check the projected simulation joints</summary><p></p></details>
+<p>Heights use the left wrist relative to its shoulder in camera 1, divided by the projected upper-arm plus forearm length. Each rendering has its own wrist estimates from full-resolution images. Both use the same joint positions, cameras, person boxes and model weights.</p></main>
+<script type="module" src="delay.js"></script></html>

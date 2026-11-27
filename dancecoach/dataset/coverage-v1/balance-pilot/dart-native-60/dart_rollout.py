@@ -1,0 +1,180 @@
+"""Generate full DART BABEL proposals using predicted joints and an explicit standing prefix."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import pickle
+
+import clip
+import numpy as np
+import torch
+import torch.nn.functional as F
+
+from dart_weight_check import models
+
+STAND = Path('data/stand.pkl')
+STATS = Path('data/seq_data_zero_male/mean_std_h2_f8.pkl')
+REST = Path('data/kimodo-smplx22-joints.p')
+PARENTS = [-1,0,0,0,1,2,3,4,5,6,7,8,9,9,9,12,13,14,16,17,18,19]
+SLOTS = slice(144, 210)
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def matrix_from_six(x):
+    first = F.normalize(x[..., :3], dim=-1)
+    second = F.normalize(x[..., 3:] - (first*x[..., 3:]).sum(-1, keepdim=True)*first, dim=-1)
+    return torch.stack([first, second, torch.cross(first, second, dim=-1)], dim=-2)
+
+
+def six(rotation):
+    return rotation[..., :2, :].flatten(-2)
+
+
+def frame(history, pelvis_offset):
+    """Re-express two predicted history frames in the first pelvis/hip coordinate frame."""
+    local = history.clone()
+    batch = len(local)
+    xyz = local[..., SLOTS].reshape(batch, 2, 22, 3)
+    origin = xyz[:, 0, 0].clone()
+    side = xyz[:, 0, 2] - xyz[:, 0, 1]
+    side[:, 2] = 0
+    side = F.normalize(side, dim=-1)
+    up = torch.zeros_like(side)
+    up[:, 2] = 1
+    axes = torch.stack([side, torch.cross(up, side, dim=-1), up], dim=-1)
+    turn = axes.transpose(-1,-2)[:,None]
+    local[..., :3] = (history[..., :3] + pelvis_offset - origin[:,None]) @ axes - pelvis_offset
+    local[..., 3:9] = six(turn @ matrix_from_six(history[..., 3:9]))
+    local[..., 135:138] = history[..., 135:138] @ axes
+    local[..., 138:144] = six(turn @ matrix_from_six(history[..., 138:144]) @ axes[:,None])
+    xyz[:] = torch.einsum('btji,bik->btjk', xyz-origin[:,None,None], axes)
+    local[..., 210:] = torch.einsum('btji,bik->btjk',history[...,210:].reshape(batch,2,22,3),axes).flatten(2)
+    torch.testing.assert_close(xyz @ axes[:,None].transpose(-2,-1) + origin[:,None,None],
+                               history[..., SLOTS].reshape(batch,2,22,3), atol=2e-6,rtol=1e-5)
+    return local, axes, origin
+
+
+def standing_prefix(offset):
+    with STAND.open('rb') as stream:
+        pose = pickle.load(stream)
+    rest = torch.load(REST,weights_only=True).cuda()
+    aa = np.column_stack((pose['global_orient'],pose['body_pose']))[:3].reshape(-1,3)
+    x,y,z = torch.from_numpy(aa).double().T
+    zero = torch.zeros_like(x)
+    skew = torch.stack([zero,-z,y,z,zero,-x,-y,x,zero],dim=1).reshape(-1,3,3)
+    rot = torch.linalg.matrix_exp(skew).float().cuda().reshape(3,22,3,3)
+    trans = torch.as_tensor(pose['transl'][:3],device='cuda',dtype=rot.dtype)
+    xyz = [trans+offset]
+    world = [rot[:,0]]
+    for j, parent in enumerate(PARENTS[1:],1):
+        xyz.append(xyz[parent] + world[parent] @ (rest[j]-rest[parent]))
+        world.append(world[parent] @ rot[:,j])
+    xyz = torch.stack(xyz,dim=1)
+    features = torch.cat([trans[:2],six(rot[:2]).flatten(1),trans.diff(dim=0),
+                          six(rot[1:,0] @ rot[:-1,0].transpose(-2,-1)),xyz[:2].flatten(1),
+                          xyz.diff(dim=0).flatten(1)],dim=-1)
+    return frame(features[None],offset)
+
+
+def sample(denoiser, history, text, noises):
+    # DART's ten-step cosine DDPM, x0 prediction and fixed-small posterior variance.
+    c = np.cos((np.arange(11)/10 + .008)/1.008*np.pi/2)**2
+    beta = np.minimum(1-c[1:]/c[:-1], .999)
+    alpha = np.cumprod(1-beta)
+    x = noises[0]
+    for i in reversed(range(10)):
+        t = torch.full((len(x),),i,device=x.device,dtype=torch.long)
+        y = dict(history_motion_normalized=history,text_embedding=text)
+        pred = denoiser(x,t,y=y)
+        null = denoiser(x,t,y=dict(**y,uncond=True))
+        x0 = null + 5*(pred-null)
+        if i == 0:
+            return x0
+        prev = alpha[i-1]
+        x = (np.sqrt(prev)*beta[i]*x0 + np.sqrt(1-beta[i])*(1-prev)*x)/(1-alpha[i])
+        x += np.sqrt(beta[i]*(1-prev)/(1-alpha[i]))*noises[10-i]
+
+
+def phrases(key):
+    if key.endswith('-stance'):
+        side = key.split('-')[0]
+        other = 'right' if side=='left' else 'left'
+        return ([f'Stand still on both feet.']*5 +
+                [f'Shift your weight onto your {side} foot and lift your {other} foot.']*8 +
+                [f'Balance still on your {side} leg with your {other} foot off the floor.']*17 +
+                [f'Lower your {other} foot and stand still on both feet.']*8)
+    text = {'stand':'Stand still with your arms down.', 'right-wave':'Stand in place and wave your right hand twice.',
+            'raise-left':'Stand still and raise your left arm above your shoulder.',
+            'raise-right':'Stand still and raise your right arm above your shoulder.',
+            'open-arms':'Stand still and open both arms out to the sides.'}
+    return [text[key]]*38
+
+
+@torch.inference_mode()
+def generate(out, seed, count):
+    out.mkdir(parents=True,exist_ok=False)
+    actions = ['left-stance','right-stance','stand','raise-left','raise-right','open-arms','right-wave']
+    schedules = [phrases(action) for action in actions]
+    with STATS.open('rb') as stream:
+        mean, std = [a.cuda() for a in pickle.load(stream)]
+    pelvis_offset = (mean[...,144:147]-mean[...,:3]).reshape(3)
+    initial, axes, origin = standing_prefix(pelvis_offset)
+    b = len(actions)*count
+    axes,origin = axes.repeat(b,1,1), origin.repeat(b,1)
+    history = ((initial-mean)/std).repeat(b,1,1)
+    denoiser,vae = models()
+    encoder,_ = clip.load('ViT-B/32', device='cuda')
+    vocab = sorted({t for schedule in schedules for t in schedule})
+    encoded = dict(zip(vocab,encoder.encode_text(clip.tokenize(vocab).cuda()).float()))
+    generator = torch.Generator(device='cuda').manual_seed(seed)
+    features, rotations, origins, xyz = [], [], [], []
+    seed_joints = initial[...,SLOTS].reshape(1,2,22,3) @ axes[:,None].transpose(-2,-1) + origin[:,None,None]
+    for block in range(38):
+        text = torch.stack([encoded[s[block]] for s in schedules]).repeat_interleave(count,dim=0)
+        noise = torch.randn(10,count,1,256,device='cuda',generator=generator).repeat(1,len(actions),1,1)
+        latent = sample(denoiser,history,text,noise)
+        future = vae.decode(latent.transpose(0,1),history,8,scale_latent=True)*std+mean
+        pos = future[...,SLOTS].reshape(b,8,22,3) @ axes[:,None].transpose(-2,-1) + origin[:,None,None]
+        if not torch.isfinite(future).all():
+            raise ValueError('Nonfinite generated motion')
+        xyz.append(pos.cpu()); features.append(future.cpu()); rotations.append(axes.cpu()); origins.append(origin.cpu())
+        local, new_axes, new_origin = frame(future[:,-2:],pelvis_offset)
+        history = (local-mean)/std
+        origin = origin + (axes @ new_origin.unsqueeze(-1)).squeeze(-1)
+        axes = axes @ new_axes
+    features = torch.stack(features,dim=1).numpy()
+    origins = torch.stack(origins,dim=1).numpy()
+    rotations = torch.stack(rotations,dim=1).numpy()
+    world = torch.cat([seed_joints.cpu(),*xyz],dim=1).numpy()
+    for i in range(b):
+        action=schedules[i//count]
+        folder=out/actions[i//count]/f'{seed}-{i%count:02d}'
+        folder.mkdir(parents=True)
+        yup=world[i][...,[0,2,1]].copy()
+        yup[...,2]*=-1
+        np.savez_compressed(folder/'motion.npz',positions_y_up=yup,native_features=features[i],
+                            world_axes=rotations[i],world_origins=origins[i],initial_features=initial.cpu().numpy()[0])
+        meta=dict(prompt=' '.join(dict.fromkeys(action)),block_prompts=action,seed=seed,batch_index=i%count,
+                  fps=30,frames=306,history_frames=2,blocks=38,action=actions[i//count],sha256=digest(folder/'motion.npz'))
+        (folder/'generation.json').write_text(json.dumps(meta,indent=2)+'\n')
+    manifest=dict(seed=seed,samples_per_prompt=count,actions=actions,ddpm_steps=10,guidance=5,
+                  initial_pose=str(STAND),initial_pose_sha256=digest(STAND),normalization_sha256=digest(STATS),
+                  rest_joint_asset='https://github.com/nv-tlabs/kimodo/blob/e1c219c99b4b94ba48be1fb6a1cbc64ecee4c954/kimodo/assets/skeletons/smplx22/joints.p',
+                  rest_joint_sha256=digest(REST),calibration_pelvis_offset_m=pelvis_offset.tolist(),
+                  method='DART predicted joints. FK prefix from published stand angles and the Kimodo SMPL-X 22 rest joint offsets, with the BABEL mean pelvis-minus-translation. No mesh regression, no floor correction.',
+                  generator_sha256=digest(Path(__file__)),model_loader_sha256=digest(Path('dart_weight_check.py')),
+                  denoiser_sha256=digest(Path('mld_denoiser/mld_fps_clip_repeat_euler/checkpoint_300000.pt')),
+                  vae_sha256=digest(Path('mvae/mvae_fps_clip/checkpoint_200000.pt')),device=torch.cuda.get_device_name())
+    (out/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('output',type=Path)
+    parser.add_argument('--seed',type=int,default=261140060)
+    parser.add_argument('--samples',type=int,default=8)
+    args=parser.parse_args()
+    generate(args.output,args.seed,args.samples)

@@ -14,3 +14,10 @@ venv/
 .idea/
 .vscode/
 .DS_Store
+
+# Developer machine state
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3

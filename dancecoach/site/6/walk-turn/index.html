@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Walk and turn · DanceCoach</title><link rel="stylesheet" href="../../lab.css"><link rel="stylesheet" href="../camera-views/style.css">
+<main><a href="../">← Motion laboratory</a><h1>Walk and turn</h1>
+<p>One dancer seen by four fixed cameras and one moving camera. Kimodo’s packaged example starts with a forward walk. Its second prompt asks for a right turn at 3.53 s. MuJoCo replays the supplied joint motion kinematically.</p>
+<video id="replay" controls playsinline preload="metadata" src="replay.mp4" aria-label="Continuous MuJoCo kinematic replay"></video>
+<label>Blender capture time <select id="time"></select></label><label><input type="checkbox" id="overlay"> Show projected skeleton</label>
+<p id="status" role="status"></p><div class="camera-grid" id="views"></div><h2>Can the actuated rig reproduce the walk?</h2>
+<p>The comparison shows the target beside a free-root rig driven by joint motors under gravity. The feet carried load early in the walk. At 0.80 s, the left palm and lower leg also carried floor load. The rig fell before the second prompt began at 3.53 s.</p>
+<video id="actuated" controls playsinline preload="metadata" src="actuated.mp4" aria-label="Walk target beside actuated stance-drive trial"></video>
+<button id="impact">Inspect first sampled nonsole contact · 0.80 s</button>
+<section id="first-step"><h2>Why does the first step miss?</h2>
+<p>At 0.20 s the requested right ankle is 30 cm ahead of the hip. On the standard rig the original controller places it 13 cm behind. Adding forward and upward feedback to the swinging leg moves it to 12 cm behind. The foot touches down earlier with feedback, and all three tested body sizes still fall.</p>
+<video controls playsinline preload="metadata" src="first-step.mp4" aria-label="Original and swing-foot controllers during the first second"></video>
+<img src="first-step.png" width="1050" height="750" style="max-width:100%;height:auto" alt="First 0.4 seconds on the standard rig. Both simulated ankle paths trail the requested step. Right sole load first exceeds one newton at 0.12 seconds with swing-foot feedback and 0.18 seconds in the original trial."></section></main><script type="module" src="viewer.js"></script></html>

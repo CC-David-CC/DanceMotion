@@ -1,0 +1,33 @@
+{
+  "sources": [
+    {
+      "shard": "mri-large",
+      "capture_directory": "../../dip-prompt-1c98da591c65f54267c9/development-captures/261140081-0/mri-large",
+      "split": "development",
+      "group": "9c729371d562b659a7e90eb80ad21f0d32ae9248f5553a48b548ecb06ebb982b",
+      "split_group": "4b9a14e017db1abc6f2a6d1a64c2d47ba491f5a67800579217684a4a14757eba",
+      "source": "dip-prompt-1c98da591c65f54267c9/right-stance/261140081-0",
+      "controller_trial": "dip-prompt-1c98da591c65f54267c9/physics/mri-large/261140081-0/family-repeat0.15-tilt13.5-shared-shoes-installed",
+      "build": "mri-large",
+      "skill": "right-stance balance",
+      "source_sha256": "730a30ef66bf401f6d9dac1c01fb01777b58f484d04ae1d39db92774e1487362",
+      "native_sha256": "142642f72fc6a958605bbc60390c9bc1ba98d4fa7044bf60cc81be20a3c7ef51",
+      "camera_intervals_sha256": "b43b266a014c3662bf32ea0489dfc66d221487915298f96617c9ff9b6ff94c89"
+    },
+    {
+      "shard": "mri-small",
+      "capture_directory": "../../dip-prompt-5a0bacb06e4816259c10/development-captures/261140052-1/mri-small",
+      "split": "development",
+      "group": "9551dc0d65be847527a4c32ccc388016f87e1a079841f2a10c9b583154184075",
+      "split_group": "d61b2bc9ecb66cc878e4f277210e42196b2fdad8642dbde192e9032c63ae75d6",
+      "source": "dip-prompt-5a0bacb06e4816259c10/left-stance/261140052-1",
+      "controller_trial": "dip-prompt-5a0bacb06e4816259c10/physics/mri-small/261140052-1/family-repeat0.45-tilt13.5-shared-shoes-500us",
+      "build": "mri-small",
+      "skill": "left-stance balance",
+      "source_sha256": "b309f3d46bb274fa6e7277db48e7ce881fc850a83c88f98eed9afb9ba957c069",
+      "native_sha256": "31442f03b10bff9e34bf0ee3f3fee6bfb6bbaefe44b675a8fb3359074dc1aca7",
+      "camera_intervals_sha256": "3001606c215b6ccb096ba17042142c05aa2439f439a5a37940038a1edd76f45e"
+    }
+  ],
+  "layout_seed": 811
+}

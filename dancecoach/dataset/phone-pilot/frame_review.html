@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DanceCoach · Camera frames</title>
+<link rel="stylesheet" href="frame_review.css">
+<main><p id="session" class="note"></p><h1 id="heading"></h1><p id="instruction"></p><p id="pair-summary" hidden></p><a id="other-page" hidden></a>
+<fieldset id="timeline" hidden><legend>Session timeline</legend><label>Show <select id="mode"><option value="paired">Qualified pairs</option><option value="all">All primary exposures</option></select></label> <label>Primary exposure <input id="position" type="range" min="0" step="1"></label><div class="row"><button id="prev">Previous</button><button id="next">Next</button><button id="play">Play</button><label><input type="checkbox" id="loop"> Loop</label><output id="clock"></output></div></fieldset>
+<div id="views" class="views"></div>
+<div id="export" hidden><label>Reviewer alias <input id="reviewer" autocomplete="off"></label> <button id="download" disabled>Save cue marks</button> <button id="align" hidden disabled>Open aligned replay</button></div>
+<p role="status" id="status"></p><p><a id="annotation-link" hidden></a></p><!--ACTION_REVIEW-->
+<template id="camera"><section><h2></h2><figure><img alt=""><p hidden></p></figure><output class="frame-info"></output><div class="seek"><label>Presentation frame <input type="range" min="0" step="1"></label><div class="row"><button class="back">Previous frame</button><button class="forward">Next frame</button></div><div class="cues"></div></div></section></template>
+</main><script id="record" type="application/json"><!--SESSION_DATA--></script>
+<script src="frame_review.js"></script></html>

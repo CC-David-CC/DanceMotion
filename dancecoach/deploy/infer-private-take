@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+umask 077
+cd "$HOME/dm72-iteration/inference"
+clip=$(mktemp)
+trap 'rm -f "$clip"' EXIT
+cat > "$clip"
+../env/bin/python infer.py "$clip" --model broad --device cuda

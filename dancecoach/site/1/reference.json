@@ -1,0 +1,42 @@
+{
+  "session": "phrase-v2",
+  "producer": "build.py",
+  "source": "authored reference kinematics",
+  "view": "front",
+  "fps": 24,
+  "duration_s": 8,
+  "events": [
+    {
+      "id": "e1",
+      "label": "both arms open and return with planted feet",
+      "start_s": 0.0,
+      "end_s": 2.0,
+      "track": "dancer_001"
+    },
+    {
+      "id": "e2",
+      "label": "first rise and lower",
+      "start_s": 2.0,
+      "end_s": 4.375,
+      "track": "dancer_001",
+      "peak_left_hindfoot_rise_cm": 7.310091504735217
+    },
+    {
+      "id": "rest",
+      "label": "flat-footed pause",
+      "start_s": 4.375,
+      "end_s": 5.0,
+      "track": "dancer_001"
+    },
+    {
+      "id": "e3",
+      "label": "second rise and lower",
+      "start_s": 5.0,
+      "end_s": 7.375,
+      "track": "dancer_001",
+      "peak_left_hindfoot_rise_cm": 11.019408837743406
+    }
+  ],
+  "media_sha256": "b1aaffe5b9dd75223e861070a52387e911ed033f6e4b123577a51398906efeef",
+  "frames_sha256": "75d2b0101cbad48d07a3628b2d812d9e31e36abec1271482debfb7b1e3609bf3"
+}

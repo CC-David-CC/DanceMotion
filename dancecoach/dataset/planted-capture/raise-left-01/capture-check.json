@@ -1,0 +1,30 @@
+{
+  "studio": {
+    "camera_names": [
+      "Fixed",
+      "Moving",
+      "Side",
+      "RearDiagonal"
+    ],
+    "images": 1404,
+    "physics_ticks": 351,
+    "joints_per_image": 22,
+    "max_mesh_coordinate_error_m": 4.76837158203125e-07,
+    "max_stereo_error_m_from_exact_projections": 1.065656715576048e-14,
+    "max_joint_reprojection_px": 4.9839956544056835e-05
+  },
+  "rehearsal": {
+    "camera_names": [
+      "Fixed",
+      "Moving",
+      "Side",
+      "RearDiagonal"
+    ],
+    "images": 1404,
+    "physics_ticks": 351,
+    "joints_per_image": 22,
+    "max_mesh_coordinate_error_m": 4.76837158203125e-07,
+    "max_stereo_error_m_from_exact_projections": 2.9076134869466886e-14,
+    "max_joint_reprojection_px": 6.496465845287891e-05
+  }
+}

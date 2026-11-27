@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {
+      "stance": "left",
+      "seed": 2611251201,
+      "prompt": "Generate motion: a person stands in place on their left foot, lifts their right foot off the floor, balances for two seconds, then sets the right foot back down."
+    },
+    {
+      "stance": "right",
+      "seed": 2611251202,
+      "prompt": "Generate motion: a person stands in place on their right foot, lifts their left foot off the floor, balances for two seconds, then sets the left foot back down."
+    }
+  ],
+  "source_screen": "Ankle and toe on free side must both rise 3 cm from their initial heights for 2 s while stance ankle and toe stay within 2 cm horizontally of their initial positions. End with both free markers within 2 cm of initial height. Kinematic screen only.",
+  "physics": "Use existing curriculum criteria on realized 50 Hz samples. Save every target regardless of result."
+}

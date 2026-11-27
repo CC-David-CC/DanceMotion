@@ -1,0 +1,6 @@
+{
+  "model": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task",
+  "test_photo": "https://storage.googleapis.com/mediapipe-assets/pose.jpg",
+  "mode": "IMAGE, one person per incoming snapshot",
+  "display_rule": "presence and visibility each at least 0.5 and both coordinates within the image"
+}

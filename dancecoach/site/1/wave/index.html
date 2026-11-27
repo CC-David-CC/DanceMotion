@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask about the simulated wave · Dance Coach</title>
+<link rel="stylesheet" href="../../lab.css">
+<main>
+  <a href="../">← Page 1 · Past performances</a>
+  <h1>Ask about the simulated wave</h1>
+  <p>Two synchronized views of one dancer · 4.6 seconds at 50 Hz</p>
+  <video controls playsinline preload="auto" src="../../10/wave-420-two-views-50hz.mp4"></video>
+  <p>MotionGPT supplied the target motion and a MuJoCo controller moved the dancer. The coach reads wrist sweeps measured from the two camera views. Each cited interval runs between two measured crossings.</p>
+  <details id="crossings"><summary>Compare tracker timing with the simulation</summary>
+    <p>Pause on each crossing in both camera views. The simulation supplies the reference time for each alternating 8 cm wrist sweep.</p>
+    <table><thead><tr><th>Sweep</th><th>Tracker</th><th>Simulation</th><th>Tracker timing</th></tr></thead>
+    <tbody><tr><th scope="row">1</th><td><button type="button" data-frame="25">0.50 s</button></td><td><button type="button" data-frame="22">0.44 s</button></td><td>60 ms late</td></tr><tr><th scope="row">2</th><td><button type="button" data-frame="50">1.00 s</button></td><td><button type="button" data-frame="49">0.98 s</button></td><td>20 ms late</td></tr><tr><th scope="row">3</th><td><button type="button" data-frame="74">1.48 s</button></td><td><button type="button" data-frame="72">1.44 s</button></td><td>40 ms late</td></tr><tr><th scope="row">4</th><td><button type="button" data-frame="99">1.98 s</button></td><td><button type="button" data-frame="101">2.02 s</button></td><td>40 ms early</td></tr></tbody></table>
+    <p>The coach answers from the tracker record. These reference times are for checking its measurements.</p>
+  </details>
+  <section aria-live="polite" id="history"></section>
+  <form action="../../wave-chat" data-clip="wave" data-memory="dancecoach.page1.wave420.v1">
+    <label for="question">Ask about this performance</label>
+    <textarea required maxlength="500" id="question" placeholder="How many waves did the tracker find?"></textarea>
+    <button>Ask coach</button>
+  </form>
+  <p role="status" id="status"></p>
+  <details><summary>Performance evidence</summary><a href="../../10/wave-check/supported-wave-events.json">Tracker criteria and crossing frames</a></details>
+</main>
+<script src="../coach.js"></script>
+<script src="crossings.js"></script>
+</html>

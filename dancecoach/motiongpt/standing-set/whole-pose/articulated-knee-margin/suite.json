@@ -1,0 +1,152 @@
+[
+  {
+    "skill": "stand",
+    "build": "baseline",
+    "peak_cm": 0.11180584907146707,
+    "final_cm": 0.03084202802828022,
+    "source_peak_cm": 71.00344412104859,
+    "supported": 9800,
+    "steps": 9800,
+    "passed": true
+  },
+  {
+    "skill": "stand",
+    "build": "small",
+    "peak_cm": 0.11704615029734854,
+    "final_cm": 0.032766792071632946,
+    "source_peak_cm": 65.91884169506784,
+    "supported": 9800,
+    "steps": 9800,
+    "passed": true
+  },
+  {
+    "skill": "stand",
+    "build": "large",
+    "peak_cm": 0.10815841607108127,
+    "final_cm": 0.02933888726847894,
+    "source_peak_cm": 75.43927403654614,
+    "supported": 9800,
+    "steps": 9800,
+    "passed": true
+  },
+  {
+    "skill": "raise-left",
+    "build": "baseline",
+    "peak_cm": 0.28271609179758844,
+    "final_cm": 0.10988067750043093,
+    "source_peak_cm": 13.932161991774707,
+    "supported": 7000,
+    "steps": 7000,
+    "passed": true
+  },
+  {
+    "skill": "raise-left",
+    "build": "small",
+    "peak_cm": 0.2956594210115163,
+    "final_cm": 0.10739551542449557,
+    "source_peak_cm": 12.414468934690765,
+    "supported": 7000,
+    "steps": 7000,
+    "passed": true
+  },
+  {
+    "skill": "raise-left",
+    "build": "large",
+    "peak_cm": 0.2693163920413528,
+    "final_cm": 0.11467242389252902,
+    "source_peak_cm": 15.97994597018154,
+    "supported": 7000,
+    "steps": 7000,
+    "passed": true
+  },
+  {
+    "skill": "raise-right",
+    "build": "baseline",
+    "peak_cm": 0.29065697916284516,
+    "final_cm": 0.07809837396708896,
+    "source_peak_cm": 19.371145275463192,
+    "supported": 7000,
+    "steps": 7000,
+    "passed": true
+  },
+  {
+    "skill": "raise-right",
+    "build": "small",
+    "peak_cm": 0.2923913870631306,
+    "final_cm": 0.08228410757171815,
+    "source_peak_cm": 17.261913244966543,
+    "supported": 7000,
+    "steps": 7000,
+    "passed": true
+  },
+  {
+    "skill": "raise-right",
+    "build": "large",
+    "peak_cm": 0.2865216584794886,
+    "final_cm": 0.07384841008435307,
+    "source_peak_cm": 22.26184435980842,
+    "supported": 7000,
+    "steps": 7000,
+    "passed": true
+  },
+  {
+    "skill": "open-arms",
+    "build": "baseline",
+    "peak_cm": 0.649093720753633,
+    "final_cm": 0.09482546530085864,
+    "source_peak_cm": 38.365452012155046,
+    "supported": 11500,
+    "steps": 11500,
+    "passed": true
+  },
+  {
+    "skill": "open-arms",
+    "build": "small",
+    "peak_cm": 0.7412083685557249,
+    "final_cm": 0.08912666826408665,
+    "source_peak_cm": 33.7591087790176,
+    "supported": 11500,
+    "steps": 11500,
+    "passed": true
+  },
+  {
+    "skill": "open-arms",
+    "build": "large",
+    "peak_cm": 0.6027002979211213,
+    "final_cm": 0.132614749753736,
+    "source_peak_cm": 42.73969018184766,
+    "supported": 11500,
+    "steps": 11500,
+    "passed": true
+  },
+  {
+    "skill": "right-wave",
+    "build": "baseline",
+    "peak_cm": 0.8819907121689295,
+    "final_cm": 0.050409306881763136,
+    "source_peak_cm": 29.613053144276748,
+    "supported": 11500,
+    "steps": 11500,
+    "passed": true
+  },
+  {
+    "skill": "right-wave",
+    "build": "small",
+    "peak_cm": 0.8843882528120597,
+    "final_cm": 0.04633600741755795,
+    "source_peak_cm": 26.055475013074524,
+    "supported": 11500,
+    "steps": 11500,
+    "passed": true
+  },
+  {
+    "skill": "right-wave",
+    "build": "large",
+    "peak_cm": 0.8677424258079791,
+    "final_cm": 0.06001411017404351,
+    "source_peak_cm": 33.862223794436844,
+    "supported": 11500,
+    "steps": 11500,
+    "passed": true
+  }
+]

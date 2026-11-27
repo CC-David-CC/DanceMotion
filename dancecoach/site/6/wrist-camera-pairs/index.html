@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wrist tracking by camera pair · DanceCoach</title><link rel="stylesheet" href="../../lab.css">
+<link rel="stylesheet" href="viewer.css"></head><body><main>
+<a href="../">Motion laboratory</a>
+<h1>Wrist tracking by camera pair</h1>
+<p>Inspect 12 sampled moments from one simulated right-hand wave. A cyan ring marks the simulated wrist. An orange cross marks the wrist the selected model saw in each image.</p>
+<div class="controls">
+<label>Camera pair<select id="pair"></select></label>
+<label>Wrist model<select id="model"><option value="raw">ViTPose</option><option value="refined">ViTPose with patch refinement</option></select></label>
+<label>Sample <input id="sample" type="range" min="1" max="12" value="1"></label>
+</div>
+<p id="time"></p><div class="views"><figure><canvas width="480" height="360"></canvas><figcaption></figcaption></figure><figure><canvas width="480" height="360"></canvas><figcaption></figcaption></figure></div>
+<p id="decision" role="status">Loading camera images…</p><p id="summary"></p>
+<p>The observer reports a 3D position when it projects within 3 pixels of both wrist marks. The evaluator counts a reported wrist as accurate when it lies within 5 cm of the simulated wrist. Both cameras have known calibration.</p>
+<script src="viewer.js" defer></script></main></body></html>

@@ -1,0 +1,15 @@
+{
+  "unit": "One camera pair, capture instant, dancer and wrist side. Five cameras give ten pairs, scored separately.",
+  "eligible": "A torso association from the frozen pixel-only matcher, a same-side wrist in both views and a positive-depth reconstruction.",
+  "pixel_noise_sd": 2.0,
+  "rules": [
+    {"name": "All estimates"},
+    {"name": "Reprojection", "max_reprojection_px": 3.0},
+    {"name": "Reprojection and sensitivity", "max_reprojection_px": 3.0, "max_position_sd_m": 0.1},
+    {"name": "Strict geometry", "max_reprojection_px": 1.0, "max_position_sd_m": 0.05}
+  ],
+  "success": "Both estimated torsos assigned to the same reference dancer and wrist error <= 0.25 times that dancer's realized upper arm plus forearm length.",
+  "max_error_arm_lengths": 0.25,
+  "benchmark_gate": {"min_precision": 0.90, "min_fraction_of_all_reference_wrists_correct": 0.10, "required_on_each_layout": true},
+  "scope": "Exploratory thresholds fixed before pair-level scoring on previously inspected synthetic rigs. Pixel noise is an assumed sensitivity probe. This gate is not a professional coaching tolerance."
+}

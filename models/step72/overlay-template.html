@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pose prediction review</title><style>
+body{max-width:800px;margin:2rem auto;padding:0 16px;background:#182634;color:#f5efde;font:18px/1.5 system-ui}.stage{position:relative}video,canvas{width:100%;display:block}canvas{position:absolute;inset:0;pointer-events:none}button{font:inherit}output{margin-left:1rem}
+</style><h1>Pose prediction review</h1><p>MODEL_NAME checkpoint · 32 predicted joint centers</p><div class="stage"><video playsinline controls src="VIDEO_URL"></video><canvas></canvas></div><label><input type="checkbox" checked> Show prediction</label><output></output>
+<script>
+const data=FRAME_DATA;
+const video=document.querySelector('video'),canvas=document.querySelector('canvas');
+const ctx=canvas.getContext('2d'),toggle=document.querySelector('input');
+[canvas.width,canvas.height]=data.size;
+function draw(t){
+  let lo=0,hi=data.times.length;
+  while(lo+1<hi){const mid=Math.floor((lo+hi)/2);if(data.times[mid]<=t+0.000001)lo=mid;else hi=mid;}
+  document.querySelector('output').textContent='Frame '+(lo+1)+' / '+data.frames.length;
+  canvas.dataset.frame=lo;ctx.clearRect(0,0,canvas.width,canvas.height);
+  if(!toggle.checked)return;
+  const points=data.frames[lo];ctx.strokeStyle='#ffeb58';ctx.lineWidth=2;
+  ctx.beginPath();
+  for(const [a,b] of data.edges){ctx.moveTo(...points[a]);ctx.lineTo(...points[b]);}ctx.stroke();
+  ctx.fillStyle='#fff';
+  for(const [x,y] of points){ctx.beginPath();ctx.arc(x,y,2,0,Math.PI*2);ctx.fill();}
+}
+if(video.requestVideoFrameCallback){
+  function display(_,meta){draw(meta.mediaTime);video.requestVideoFrameCallback(display);}
+  video.requestVideoFrameCallback(display);
+}else video.addEventListener('timeupdate',()=>draw(video.currentTime));
+video.addEventListener('seeked',()=>draw(video.currentTime));
+toggle.onchange=()=>draw(video.currentTime);draw(0);
+</script></html>

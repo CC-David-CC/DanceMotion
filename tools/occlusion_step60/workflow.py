@@ -1,0 +1,90 @@
+"""Three-image occlusion smoke test using the installed capture engine unchanged."""
+from __future__ import annotations
+import argparse, os, shutil, subprocess, sys, tempfile, traceback
+from zipfile import ZipFile,ZIP_DEFLATED
+from dm60_common import *
+
+
+def call(root,argv):
+    print('STEP60_EXECUTE '+' '.join(map(str,argv)),flush=True)
+    subprocess.run(list(map(str,argv)),cwd=root,check=True)
+
+
+def failure(root,error,owned):
+    """Publish early diagnostics without reserving the measurement destination."""
+    doc={'status':'STEP60_EXECUTION_FAILED' if owned else 'STEP60_PREFLIGHT_FAILED',
+         'error_type':type(error).__name__,'error':str(error),'traceback':traceback.format_exc(),
+         'partial_outputs_preserved':True}
+    try:
+        if owned:
+            p=safe(root,WORK+'/failure.json',False);publish(p,doc)
+        else:
+            directory=safe(root,'data',False)
+            fd,name=tempfile.mkstemp(prefix='occlusion_step60_preflight_failure.',suffix='.json',dir=directory)
+            p=Path(name)
+            with os.fdopen(fd,'wb') as f:f.write(encoded(doc))
+        print('STEP60_FAILURE_REPORT '+str(p),flush=True)
+    except Exception as report_error:
+        print('STEP60_DIAGNOSTIC_WRITE_FAILED '+str(report_error)+'; original error retained in log',file=sys.stderr,flush=True)
+
+
+def return_packet(root):
+    report=read(root,WORK+'/report.json')
+    require(report.get('status')=='CROSS_PERSON_OCCLUSION_SMOKE_VERIFIED','Completion report required')
+    checkpoint(root)
+    files={}
+    for folder in (WORK,VIEW,'data/'+CAPTURE,'renders/'+CAPTURE):
+        for p in safe(root,folder,False).rglob('*'):
+            if p.is_file():
+                rel=p.relative_to(root).as_posix();require('failure' not in p.name,'Failed output cannot be bundled as success')
+                files[rel]=sha(safe(root,rel))
+    for rel,h in report['output_sha256'].items():require(files.get(rel)==h,'Verified output changed before packaging')
+    with ZipFile(safe(root,RETURN,False),'x',compression=ZIP_DEFLATED) as z:
+        for rel,h in sorted(files.items()):
+            raw=safe(root,rel).read_bytes();require(digest(raw)==h,'Changed while bundling');z.writestr(rel,raw)
+        z.writestr('return_manifest.json',encoded({'schema':'dancemotion.return_manifest.v1','files':files,
+            'prior_files_referenced_not_duplicated':read(HERE,'checkpoint.json')['files']}))
+    with ZipFile(safe(root,RETURN)) as z:
+        require(z.testzip() is None and set(z.namelist())==set(files)|{'return_manifest.json'},'Return ZIP integrity failure')
+        require(all(digest(z.read(rel))==h for rel,h in files.items()),'Return ZIP differs from outputs')
+    checkpoint(root)
+
+
+def run(root):
+    guard(root)  # Never write failure artifacts into someone else's completed run.
+    owned=False
+    try:
+        package_check();checkpoint(root);modules=bind(root);data=accepted(root,modules)
+        blender=shutil.which('blender');require(blender is not None,'Use the existing Blender executable')
+        require('Blender 5.0.1' in subprocess.check_output([blender,'--version'],text=True),'Use accepted Blender 5.0.1')
+        print('STEP60_ACCEPTED_INPUTS_VERIFIED source_replacements=0',flush=True)
+        call(root,[sys.executable,'-B',HERE/'test_step60.py','--project',root])
+        from dm60_plan import qualification
+        q=qualification(root,data,modules,True)
+        print('STEP60_COPIED_MESH_PATH_QUALIFIED locked_witnesses=4 sampled_poses=25',flush=True)
+        guard(root)
+        safe(root,WORK,False).mkdir(parents=True,exist_ok=False);owned=True
+        safe(root,VIEW,False).mkdir(parents=True,exist_ok=False)
+        publish(safe(root,REQUEST,False),camera_request());publish(safe(root,WORK+'/preflight.json',False),q)
+        call(root,[blender,'--factory-startup','--disable-autoexec','-b','-t','2','--python-exit-code','1',
+                   '--python','tools/capture_step40/capture.py','--','--project',root,'--inspection-report',INSPECTION,
+                   '--output-name',CAPTURE,'--frames',','.join(map(str,FRAMES)),'--camera-request',REQUEST])
+        call(root,[sys.executable,'-B','tools/capture_step40/verify.py','--project',root,'--output-name',CAPTURE])
+        from dm60_verify import verify_capture,measure
+        ann,_=verify_capture(root,modules,data)
+        measure(root,data,modules,ann)
+        call(root,[sys.executable,'-B',HERE/'dm60_verify.py','--project',root])
+        return_packet(root)
+        print('STEP60_RETURN_PACKAGE_CREATED '+str(root/RETURN),flush=True)
+        print('Open '+str(root/VIEW/'index.html')+'; three still timestamps, not continuous video or learned fusion.',flush=True)
+    except BaseException as e:
+        failure(root,e,owned)
+        raise
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('--project',default='.');a=p.parse_args()
+    try:run(Path(a.project).expanduser().resolve())
+    except BaseException as e:
+        print('STEP60_STOP: '+str(e),file=sys.stderr,flush=True)
+        raise

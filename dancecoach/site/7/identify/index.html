@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Identify a dancer in two views</title><link rel="stylesheet" href="../../lab.css"><link rel="stylesheet" href="review.css"><main>
+<a href="../crossing/#placement">Camera placement experiment</a><h1>Can the coach find your dancer again?</h1>
+<p>Choose one dancer in this synthetic rehearsal. Tap halfway between that dancer’s hips in both views. At the later instant, mark the same dancer again. The model’s proposed location stays hidden until you finish.</p>
+<p id="step"></p><section id="views"><figure><figcaption>Front camera</figcaption><canvas width="640" height="480" aria-label="Front camera pelvis selection"></canvas></figure><figure><figcaption>Diagonal camera</figcaption><canvas width="640" height="480" aria-label="Diagonal camera pelvis selection"></canvas></figure></section>
+<p hidden id="arm-note">Estimated arm joints · pink for the dancer’s left arm, green for the right.</p>
+<button id="save" disabled>Confirm identification</button> <button hidden id="uncertain">I can’t identify the dancer in both later views</button> <button hidden id="restart">Identify a dancer again</button>
+<p id="status" role="status"></p><section id="discussion" hidden><form><label>Ask about your dancer <input required maxlength="500" name="question" placeholder="Was their left wrist higher in the diagonal view?"></label><button>Ask coach</button></form><div id="answers"></div></section>
+</main><script type="module" src="review.js"></script></html>

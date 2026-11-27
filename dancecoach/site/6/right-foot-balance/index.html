@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DanceCoach · Balance on the right foot</title>
+<link rel="stylesheet" href="balance.css">
+<main><h1>Balance on the right foot</h1>
+<nav aria-label="Performance and view"><label>Take<select id="clip"></select></label><label>Body size<select id="rig"></select></label>
+<label>Room<select id="room"></select></label><label>Camera<select id="camera"></select></label></nav>
+<div id="frame"><video id="video" muted loop playsinline aria-label="Synchronized Blender views"></video></div>
+<footer><button id="play">Pause</button><input id="seek" aria-label="Recording time" type="range" min="0" max="10" step=".02" value="0">
+<output id="time">0.00 s</output><button id="hold">Go to balance</button></footer><p id="metric"></p><p id="error" role="alert"></p></main>
+<script src="balance.js"></script></html>

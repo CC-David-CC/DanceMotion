@@ -1,0 +1,38 @@
+[
+  {
+    "shard": "raise-left-261127020-extra",
+    "split": "train",
+    "group": "7d48c148d729dbc740edfbb08a3390885ad86de23d34eed917bcccf63e615723",
+    "skill": "raise-left",
+    "seed": 261127020,
+    "prompt": "Generate motion: Standing in place, slowly lift the left hand high above the left shoulder and lower it to the hip.",
+    "build": "baseline",
+    "trial": "dancecoach/motiongpt/standing-set/phrase-bank-261126/raise-left/physics/261127020/raise-left/baseline",
+    "frames": 271,
+    "path_seed": 67001
+  },
+  {
+    "shard": "raise-right-261127039-extra",
+    "split": "train",
+    "group": "334d1cc82fd7a8d38ad20bc45af0be7aefac22268b170124afec8829c54e6087",
+    "skill": "raise-right",
+    "seed": 261127039,
+    "prompt": "Generate motion: Standing in place, slowly lift the right hand high above the right shoulder and lower it to the hip.",
+    "build": "baseline",
+    "trial": "dancecoach/motiongpt/standing-set/phrase-bank-261126/raise-right/physics/261127039/raise-right/baseline",
+    "frames": 141,
+    "path_seed": 67001
+  },
+  {
+    "shard": "stand-261128088-extra",
+    "split": "train",
+    "group": "0b6385c1f6a93b944cdd3dcfd0b15544743a25b2afdad89934ccdb0597d0fd00",
+    "skill": "stand",
+    "seed": 261128088,
+    "prompt": "Generate motion: The person is standing in a T pose with arms outstretched and holds still.",
+    "build": "baseline",
+    "trial": "dancecoach/motiongpt/standing-set/phrase-bank-261126/stand/physics/261128088/stand/baseline",
+    "frames": 101,
+    "path_seed": 67001
+  }
+]

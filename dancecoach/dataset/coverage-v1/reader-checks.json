@@ -1,0 +1,191 @@
+[
+  {
+    "split": "train",
+    "people": 1,
+    "views": 1,
+    "shard": "right-wave-261128061-large",
+    "room": "rehearsal",
+    "worst_projection_px": 1.9066646856913394e-06,
+    "delayed_exposures": 26
+  },
+  {
+    "split": "train",
+    "people": 1,
+    "views": 2,
+    "shard": "right-wave-01",
+    "room": "studio",
+    "worst_projection_px": 1.8966629653505152e-06,
+    "delayed_exposures": 48
+  },
+  {
+    "split": "train",
+    "people": 1,
+    "views": 4,
+    "shard": "stand-261128088-extra",
+    "room": "rehearsal",
+    "worst_projection_px": 1.9069928569592776e-06,
+    "delayed_exposures": 94
+  },
+  {
+    "split": "train",
+    "people": 1,
+    "views": 8,
+    "shard": "raise-right-261127032-baseline-eight",
+    "room": "rehearsal",
+    "worst_projection_px": 1.9070576087187874e-06,
+    "delayed_exposures": 212
+  },
+  {
+    "split": "train",
+    "people": 2,
+    "views": 1,
+    "shard": "train-raises",
+    "room": "studio",
+    "worst_projection_px": 3.759593475649581e-06,
+    "delayed_exposures": 28
+  },
+  {
+    "split": "train",
+    "people": 2,
+    "views": 2,
+    "shard": "train-raises",
+    "room": "rehearsal",
+    "worst_projection_px": 3.812044063522535e-06,
+    "delayed_exposures": 53
+  },
+  {
+    "split": "train",
+    "people": 2,
+    "views": 4,
+    "shard": "train-raises",
+    "room": "studio",
+    "worst_projection_px": 3.8062350427026104e-06,
+    "delayed_exposures": 113
+  },
+  {
+    "split": "development",
+    "people": 1,
+    "views": 1,
+    "shard": "right-wave-261128184",
+    "room": "rehearsal",
+    "worst_projection_px": 1.8964358545758842e-06,
+    "delayed_exposures": 0
+  },
+  {
+    "split": "development",
+    "people": 1,
+    "views": 2,
+    "shard": "right-wave-261128184-large",
+    "room": "studio",
+    "worst_projection_px": 1.9069479577638049e-06,
+    "delayed_exposures": 0
+  },
+  {
+    "split": "development",
+    "people": 1,
+    "views": 4,
+    "shard": "stand-261128066-baseline",
+    "room": "rehearsal",
+    "worst_projection_px": 1.9052669131269795e-06,
+    "delayed_exposures": 0
+  },
+  {
+    "split": "development",
+    "people": 1,
+    "views": 8,
+    "shard": "raise-right-261127033-baseline-eight",
+    "room": "rehearsal",
+    "worst_projection_px": 1.9069359922241347e-06,
+    "delayed_exposures": 0
+  },
+  {
+    "split": "development",
+    "people": 2,
+    "views": 1,
+    "shard": "development-wave-raise",
+    "room": "rehearsal",
+    "worst_projection_px": 3.8096981995749957e-06,
+    "delayed_exposures": 0
+  },
+  {
+    "split": "development",
+    "people": 2,
+    "views": 2,
+    "shard": "development-wave-raise",
+    "room": "rehearsal",
+    "worst_projection_px": 3.801278914750128e-06,
+    "delayed_exposures": 0
+  },
+  {
+    "split": "development",
+    "people": 2,
+    "views": 4,
+    "shard": "development-wave-raise",
+    "room": "rehearsal",
+    "worst_projection_px": 3.811601906988926e-06,
+    "delayed_exposures": 0
+  },
+  {
+    "split": "test",
+    "people": 1,
+    "views": 1,
+    "shard": "right-wave-261128237-baseline",
+    "room": "rehearsal",
+    "worst_projection_px": 1.8994855111031939e-06,
+    "delayed_exposures": 0
+  },
+  {
+    "split": "test",
+    "people": 1,
+    "views": 2,
+    "shard": "right-wave-261128237-large",
+    "room": "studio",
+    "worst_projection_px": 1.9059287978961947e-06,
+    "delayed_exposures": 0
+  },
+  {
+    "split": "test",
+    "people": 1,
+    "views": 4,
+    "shard": "stand-261128077-baseline",
+    "room": "rehearsal",
+    "worst_projection_px": 1.9070616090743897e-06,
+    "delayed_exposures": 0
+  },
+  {
+    "split": "test",
+    "people": 1,
+    "views": 8,
+    "shard": "raise-right-261127034-baseline-eight",
+    "room": "rehearsal",
+    "worst_projection_px": 1.9069602146259967e-06,
+    "delayed_exposures": 0
+  },
+  {
+    "split": "test",
+    "people": 2,
+    "views": 1,
+    "shard": "test-wave-raise",
+    "room": "rehearsal",
+    "worst_projection_px": 3.801902686006997e-06,
+    "delayed_exposures": 0
+  },
+  {
+    "split": "test",
+    "people": 2,
+    "views": 2,
+    "shard": "test-wave-raise",
+    "room": "rehearsal",
+    "worst_projection_px": 3.7857405530417054e-06,
+    "delayed_exposures": 0
+  },
+  {
+    "split": "test",
+    "people": 2,
+    "views": 4,
+    "shard": "test-wave-raise",
+    "room": "rehearsal",
+    "worst_projection_px": 3.8108349826870835e-06,
+    "delayed_exposures": 0
+  }
+]

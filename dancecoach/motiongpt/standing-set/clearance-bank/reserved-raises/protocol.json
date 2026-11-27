@@ -1,0 +1,22 @@
+[
+  {
+    "seed": 2611253101,
+    "side": "left",
+    "prompt": "Generate motion: a person standing still lifts their left arm overhead as if answering a question and lowers it."
+  },
+  {
+    "seed": 2611253102,
+    "side": "right",
+    "prompt": "Generate motion: a person standing still lifts their right arm overhead as if answering a question and lowers it."
+  },
+  {
+    "seed": 2611253103,
+    "side": "left",
+    "prompt": "Generate motion: the person slowly reaches up high with their left hand, holding the other arm at their side."
+  },
+  {
+    "seed": 2611253104,
+    "side": "right",
+    "prompt": "Generate motion: the person slowly reaches up high with their right hand, holding the other arm at their side."
+  }
+]

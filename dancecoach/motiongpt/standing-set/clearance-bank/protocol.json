@@ -1,0 +1,50 @@
+[
+  {
+    "seed": 2611252101,
+    "side": "left",
+    "split": "train",
+    "prompt": "Generate motion: a standing person raises the left hand above the shoulder, pauses, then lowers it to their side."
+  },
+  {
+    "seed": 2611252102,
+    "side": "right",
+    "split": "train",
+    "prompt": "Generate motion: a standing person raises the right hand above the shoulder, pauses, then lowers it to their side."
+  },
+  {
+    "seed": 2611252103,
+    "side": "left",
+    "split": "train",
+    "prompt": "Generate motion: a standing person raises the left hand above the shoulder, pauses, then lowers it to their side."
+  },
+  {
+    "seed": 2611252104,
+    "side": "right",
+    "split": "train",
+    "prompt": "Generate motion: a standing person raises the right hand above the shoulder, pauses, then lowers it to their side."
+  },
+  {
+    "seed": 2611252105,
+    "side": "left",
+    "split": "validation",
+    "prompt": "Generate motion: a standing person raises the left hand above the shoulder, pauses, then lowers it to their side."
+  },
+  {
+    "seed": 2611252106,
+    "side": "right",
+    "split": "validation",
+    "prompt": "Generate motion: a standing person raises the right hand above the shoulder, pauses, then lowers it to their side."
+  },
+  {
+    "seed": 2611252107,
+    "side": "left",
+    "split": "test",
+    "prompt": "Generate motion: a standing person raises the left hand above the shoulder, pauses, then lowers it to their side."
+  },
+  {
+    "seed": 2611252108,
+    "side": "right",
+    "split": "test",
+    "prompt": "Generate motion: a standing person raises the right hand above the shoulder, pauses, then lowers it to their side."
+  }
+]

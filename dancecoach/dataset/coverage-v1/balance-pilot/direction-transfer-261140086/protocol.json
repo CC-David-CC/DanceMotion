@@ -1,0 +1,16 @@
+{
+  "seed": 261140086,
+  "samples_per_prompt": 8,
+  "support": "right",
+  "prompts": {
+    "forward": "Stand on your right foot, lift your left foot straight forward, hold it there, then lower it and stand on both feet.",
+    "outward": "Stand on your right foot, lift your left foot sideways to the left, hold it there, then lower it and stand on both feet."
+  },
+  "conditioning": "Frozen text-conditioned DiP, 21 initial standing poses only, zero future target poses and zero latent fitting updates. Use the same random seed and sample slots for both prompts.",
+  "direction_min_leg_lengths": 0.12,
+  "direction_dominance_ratio": 2.0,
+  "min_direction_hold_seconds": 1.0,
+  "measurement": "Horizontal swing-ankle displacement relative to the stance ankle from the first generated frame. Initial hip line sets the outward axis. Initial mean ankle-to-toe heading projected orthogonal to that axis sets forward. Use the generated swing-leg length.",
+  "source_admission": "Require both established source screens and a continuous requested direction interval within their common reported hold. Save all proposals and null outcomes.",
+  "physical_admission": "For any source candidate, use independent bounded-motor trials, verify direction on actual joints and retain the existing action, contact, limits and strict native 1 cm gates."
+}

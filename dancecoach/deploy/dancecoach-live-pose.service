@@ -1,0 +1,16 @@
+[Unit]
+Description=DanceCoach single-frame CPU pose estimator
+[Service]
+User=site-arpa-net-ai
+RuntimeDirectory=dancecoach-live-pose
+RuntimeDirectoryMode=0700
+Environment=OPENBLAS_NUM_THREADS=1
+ExecStart=/opt/dancecoach-live-pose/env/bin/python /opt/dancecoach-live-pose/serve.py
+Restart=on-failure
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+[Install]
+WantedBy=multi-user.target

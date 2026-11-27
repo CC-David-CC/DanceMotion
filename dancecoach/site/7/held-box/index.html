@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>When a person box switches dancers</title><link rel="stylesheet" href="../../lab.css"><link rel="stylesheet" href="viewer.css"><main>
+<a href="../">← Follow a dancer across two views</a>
+<h1>When a person box switches dancers</h1>
+<p>The front camera detected a person in frame 56. On the next five frames, the observer looked inside the same yellow box and estimated the shoulders and hips again. Cyan crosses show its estimates.</p>
+<canvas width="640" height="480" aria-label="Front camera image with the original detection box and current torso estimates"></canvas>
+<label>Camera frame <input id="tick" type="range" min="56" max="61" value="56" step="1" disabled> <output id="number">56</output></label>
+<button id="previous" disabled>Previous frame</button> <button id="next" disabled>Next frame</button>
+<label><input type="checkbox" id="truth"> Show reference joints for dancer 1 (white rings) and dancer 2 (pink rings)</label>
+<p id="finding" role="status">Loading camera frames…</p><p id="check"></p>
+<section id="discussion"><h2>Ask about the crossing</h2><div id="history" aria-live="polite"></div>
+<label for="dancer">Discuss</label> <select id="dancer"><option value="">Both dancers</option><option value="1">Dancer 1</option><option value="2">Dancer 2</option></select>
+<form><label for="question">Your question</label><textarea id="question" required maxlength="500" placeholder="When did the torso first become ambiguous?"></textarea><button disabled>Ask coach</button></form><p id="status" role="status"></p></section>
+</main><script type="module" src="viewer.js"></script></html>

@@ -1,0 +1,5349 @@
+{
+  "proposals": 356,
+  "distinct": 175,
+  "candidates": [
+    "knee-dip-sources/knee-bend/261133034/motion.npz"
+  ],
+  "rows": [
+    {
+      "path": "lower-body-sources/knee-bend/261130000/motion.npz",
+      "sha256": "97eb0b2b507a8b0dabf69be2931bdc9b2574098385b234446ec12ee7278c9a6d",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 1.7591443061828613,
+      "range_m": [
+        1.085436463356018,
+        1.7823150157928467
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 62.32372283935547,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130001/motion.npz",
+      "sha256": "70df38d38f444f844ac89e0a551a7610900233adcf21df46af64c2fc36cdd9b0",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.4057006537914276,
+      "range_m": [
+        0.4364030361175537,
+        0.2590956687927246
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 18.652023315429688,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130002/motion.npz",
+      "sha256": "60b6a47ce2b349056f4bcc6e772b7e50a5bdb5dafe12c439e37f54f041f12cf6",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.20379765331745148,
+      "range_m": [
+        0.06081511825323105,
+        0.28444617986679077
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 23.20819091796875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130003/motion.npz",
+      "sha256": "d3cc31ddba92b0fe5ba26a42ca56bd434a41b1369ec7cbba7d90735e4ef26407",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.10012353956699371,
+      "range_m": [
+        0.02716596983373165,
+        0.09920896589756012
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 14.853446960449219,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130004/motion.npz",
+      "sha256": "7a03a10f59a951a4671b3555e3934884654ed5a88f34e3187ceeffb83e46da55",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 1.0804301500320435,
+      "range_m": [
+        1.0658512115478516,
+        0.21150971949100494
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 25.17973518371582,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130005/motion.npz",
+      "sha256": "59ffb8b801a809c664225a38502b38dd89bf0903894a8ebd9f9a41fd3bde8c4c",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.4475569725036621,
+      "range_m": [
+        0.015881406143307686,
+        0.44753730297088623
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1669464111328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130006/motion.npz",
+      "sha256": "86753043cc9fc3ae2ac8a7bc405948d8b13775a8ba0ae582a0c90ac95ca00fcd",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.0953972339630127,
+      "range_m": [
+        0.039484791457653046,
+        0.1409137099981308
+      ],
+      "bend_cycles": 4,
+      "peak_bilateral_excursion_deg": 74.21949768066406,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130007/motion.npz",
+      "sha256": "01335b9bb9117a969588e08967d061a4c62799162d59f04fb25cde92b2f87d1b",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.2005375474691391,
+      "range_m": [
+        0.05598015338182449,
+        0.29311224818229675
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 100.70867919921875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130008/motion.npz",
+      "sha256": "5d57f6b465550da51b01f977e04705d734995ea4b383c5cbe290c343b3d5c1fc",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.3993541896343231,
+      "range_m": [
+        0.030674081295728683,
+        0.3992760181427002
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.719879150390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130009/motion.npz",
+      "sha256": "79a72fe3f08178eac578c57e8007d3b623759280d0e483da7fde5acd924950a6",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.25245216488838196,
+      "range_m": [
+        0.1514298915863037,
+        0.30307823419570923
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 48.348060607910156,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130010/motion.npz",
+      "sha256": "e80d97db191085204e1a1b596ec813af0314287b4ad82ecbab2f5baf4f87e13e",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.20823818445205688,
+      "range_m": [
+        0.05990931764245033,
+        0.284964919090271
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 22.334854125976562,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130011/motion.npz",
+      "sha256": "aed03c67cccb33835335d59923b90c689b2efc7aa99f0dadeb15331a1b64adbf",
+      "released": true,
+      "duplicate": false,
+      "displacement_m": 0.04641524329781532,
+      "range_m": [
+        0.013233741745352745,
+        0.07715016603469849
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 20.49290657043457,
+      "action_pass": true,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130036/motion.npz",
+      "sha256": "3e1e7992a25e877a9b138391012157478fd02a75167e3d2f56baf20980fc30d0",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.6275179386138916,
+      "range_m": [
+        0.20797820389270782,
+        0.5989472270011902
+      ],
+      "bend_cycles": 9,
+      "peak_bilateral_excursion_deg": 52.20598602294922,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130037/motion.npz",
+      "sha256": "4e9c2f31a5dcc9578d24b3ad5efb81886e02c3f882005f20f30fc2231d15b3a4",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.07780973613262177,
+      "range_m": [
+        0.027359597384929657,
+        0.08163805305957794
+      ],
+      "bend_cycles": 3,
+      "peak_bilateral_excursion_deg": 89.76359558105469,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130038/motion.npz",
+      "sha256": "01e9169aec12188e9fd4079709623b42769a40b0205cf55fa60b70b6001b69ec",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 1.1078155040740967,
+      "range_m": [
+        1.223620057106018,
+        0.6156653165817261
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 57.93325424194336,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130039/motion.npz",
+      "sha256": "15f9baf2ce450c1d1b03ae5a7de4163a394161ee4837cad2eb6540a1c497e598",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1580449640750885,
+      "range_m": [
+        0.1986672580242157,
+        0.12680989503860474
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 7.4272613525390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130040/motion.npz",
+      "sha256": "db4de7e4dd34c71bf51e09af8b849ceb4ec1c920d3e31d6e463efa749842119c",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 2.1707334518432617,
+      "range_m": [
+        0.6603645086288452,
+        4.116460800170898
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 1.8221664428710938,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130041/motion.npz",
+      "sha256": "33a2622b643da04e1d56cd98b32169423d55c4f4d588fbc1b715c1d166bfcf6d",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.6715267300605774,
+      "range_m": [
+        0.2299211025238037,
+        1.051890254020691
+      ],
+      "bend_cycles": 5,
+      "peak_bilateral_excursion_deg": 86.87478637695312,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130042/motion.npz",
+      "sha256": "58c6102c4c3b28b8c309b266faf29c32a94fe1b68a4759ebfc2194db0f2491a5",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.6288765668869019,
+      "range_m": [
+        0.5677613615989685,
+        0.3418378233909607
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 22.82171630859375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130043/motion.npz",
+      "sha256": "eb335f1cba4f0d789e8c7e476655378e233f933113a92a5c0454bd81badbc1f3",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.02571679651737213,
+      "range_m": [
+        0.0033665120135992765,
+        0.025715168565511703
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.13201904296875,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130044/motion.npz",
+      "sha256": "665acd3f5772da5afc5e1b36e5851655ab4705e74e409adafbc8b524232f295c",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.14364111423492432,
+      "range_m": [
+        0.04277253523468971,
+        0.182535320520401
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 92.78386688232422,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130045/motion.npz",
+      "sha256": "7652a07276487d9c342a9c32c7875494b40f6e541f3fc01f9d30632d8de78bc4",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1165604442358017,
+      "range_m": [
+        0.10855965316295624,
+        0.11099335551261902
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 119.225830078125,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130046/motion.npz",
+      "sha256": "fdfb9291e28b832432295203b426c8a524333266813dc52bb3bbf22a52720ce6",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.2137477993965149,
+      "range_m": [
+        0.09480393677949905,
+        0.19658364355564117
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 10.189908027648926,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130047/motion.npz",
+      "sha256": "0341e9db2b3ec49deaf6946f724bbc9a1d615981a2dd5182bd969c1a12be8295",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1573178917169571,
+      "range_m": [
+        0.03975507989525795,
+        0.19600188732147217
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 52.06986999511719,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130072/motion.npz",
+      "sha256": "ca966ba47ac8988762bde2bc5598002e073ca95e3482bd047dcbf1dec4ef4736",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.11032823473215103,
+      "range_m": [
+        0.02271553874015808,
+        0.11091522127389908
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8101654052734375,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130073/motion.npz",
+      "sha256": "4ae4f51b189d7788bb6e5b22e3916f6f662066dc201148c0152a4a779f5db6d6",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 1.6212027072906494,
+      "range_m": [
+        1.3879673480987549,
+        1.1111531257629395
+      ],
+      "bend_cycles": 5,
+      "peak_bilateral_excursion_deg": 27.07284164428711,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130074/motion.npz",
+      "sha256": "da1902402a54df441e6909687bcb82b176643c3cc4426b1ae8a32fbb842ff2cb",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.11288676410913467,
+      "range_m": [
+        0.020630380138754845,
+        0.11388633400201797
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.1282806396484375,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130075/motion.npz",
+      "sha256": "c4a1864d62c73b80eb357fd3c6e6b43c13838d676a6d5fdf731bed3b8220db54",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.03127051517367363,
+      "range_m": [
+        0.009241733700037003,
+        0.032368287444114685
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 17.847457885742188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130076/motion.npz",
+      "sha256": "5ebfd18b68e9b4efc8dbf93af475f09fe46cbb2d6063af3f5527b97fa666059b",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.4683515429496765,
+      "range_m": [
+        0.26989731192588806,
+        0.4643923342227936
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 12.46185302734375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130077/motion.npz",
+      "sha256": "dec0bbf8ea640ddba3b1aaec39c6f1c3281db3c87b88a1648a2163158f5f1a44",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.10444291681051254,
+      "range_m": [
+        0.004685509018599987,
+        0.1074673980474472
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 0.0,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130078/motion.npz",
+      "sha256": "da5c227357deaf4714d6ce32809baf1423184e49c7ebb13cd532e6c7b282068c",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 3.117798328399658,
+      "range_m": [
+        0.11532317101955414,
+        3.119580030441284
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 43.00025177001953,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130079/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130080/motion.npz",
+      "sha256": "92de5db7c845264f700680477546ae63ec8ac6b2ec147275a8cf009a1b2ce7fe",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.10235336422920227,
+      "range_m": [
+        0.019283214583992958,
+        0.10429388284683228
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 7.7706756591796875,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130081/motion.npz",
+      "sha256": "a8b9941a0ac1dc8362b520efdc8d20b9bdf6c9d22d298a87fd28a1936d0cb51f",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.11344525218009949,
+      "range_m": [
+        0.0042163655161857605,
+        0.11428002268075943
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 15.240821838378906,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130082/motion.npz",
+      "sha256": "757644b129f2c53e6b94791d2834e8f4aa73ea070101ed1a0ac6d39bd704aa24",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.037052515894174576,
+      "range_m": [
+        0.018350858241319656,
+        0.06876298785209656
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.926342010498047,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261130083/motion.npz",
+      "sha256": "da1902402a54df441e6909687bcb82b176643c3cc4426b1ae8a32fbb842ff2cb",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.11288676410913467,
+      "range_m": [
+        0.020630380138754845,
+        0.11388633400201797
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.1282806396484375,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131000/motion.npz",
+      "sha256": "c0f0e0cdf87ba64b73c4f1fc80d4c304a94bbbee87aaa479c7fbc8bd77aba5e0",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.03709400072693825,
+      "range_m": [
+        0.004771033301949501,
+        0.03700026497244835
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.055221557617188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131001/motion.npz",
+      "sha256": "eb7400112578f4aa0e80d154f7917272862a0c0848fba349aa34a37c68e944c0",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 1.7814334630966187,
+      "range_m": [
+        0.6038028597831726,
+        1.6920592784881592
+      ],
+      "bend_cycles": 4,
+      "peak_bilateral_excursion_deg": 53.08544158935547,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131002/motion.npz",
+      "sha256": "9e5c4f5b168be6adcb3d73761aa8d8b7e2f3a5cfcb421cf75a983f87c3b1e0b9",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.4181011915206909,
+      "range_m": [
+        0.062381576746702194,
+        0.4143177568912506
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1545867919921875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131003/motion.npz",
+      "sha256": "52d4aa1160db972743a916dfb9edb23b972fe1f81acb8c39bb657256772cf38b",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.3832949697971344,
+      "range_m": [
+        0.023577071726322174,
+        0.3834728002548218
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.154930114746094,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131004/motion.npz",
+      "sha256": "3f3871171f55b2b189cef816343c0791b20f251ab6a26f521fab1c6dbd5d7ea8",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.39586755633354187,
+      "range_m": [
+        0.07111719995737076,
+        0.39230895042419434
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.4398956298828125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131005/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131006/motion.npz",
+      "sha256": "01335b9bb9117a969588e08967d061a4c62799162d59f04fb25cde92b2f87d1b",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.2005375474691391,
+      "range_m": [
+        0.05598015338182449,
+        0.29311224818229675
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 100.70867919921875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131007/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131008/motion.npz",
+      "sha256": "051aa019bde161a9513149db2bf709d6799267da20cbcaf07a014a5e9a410900",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.13176646828651428,
+      "range_m": [
+        0.05585534870624542,
+        0.1592017412185669
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 8.709228515625,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131009/motion.npz",
+      "sha256": "0e605b26f77795a85afd15eaf6b83123ee20a16505e8ddfba451ff432a8f884a",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1850346326828003,
+      "range_m": [
+        0.22139006853103638,
+        0.2248251885175705
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 132.85508728027344,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131010/motion.npz",
+      "sha256": "5d57f6b465550da51b01f977e04705d734995ea4b383c5cbe290c343b3d5c1fc",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3993541896343231,
+      "range_m": [
+        0.030674081295728683,
+        0.3992760181427002
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.719879150390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131011/motion.npz",
+      "sha256": "a1553d94c98a4f78bfcd6f35f35bc56e7d643c7790ead1c18aa12adc80335c5d",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.12340003252029419,
+      "range_m": [
+        0.013343092054128647,
+        0.12304534763097763
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 15.479179382324219,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131012/motion.npz",
+      "sha256": "97eb0b2b507a8b0dabf69be2931bdc9b2574098385b234446ec12ee7278c9a6d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 1.7591443061828613,
+      "range_m": [
+        1.085436463356018,
+        1.7823150157928467
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 62.32372283935547,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131013/motion.npz",
+      "sha256": "c4a1864d62c73b80eb357fd3c6e6b43c13838d676a6d5fdf731bed3b8220db54",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.03127051517367363,
+      "range_m": [
+        0.009241733700037003,
+        0.032368287444114685
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 17.847457885742188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131014/motion.npz",
+      "sha256": "eea6d809ba89e2d07c24d3ad70cbf06e183993938ed8f217fdccc1df95ecb596",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.28483766317367554,
+      "range_m": [
+        0.04163207858800888,
+        0.2881408929824829
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 7.921073913574219,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131015/motion.npz",
+      "sha256": "9620bfd5c40d77061c00f9ff2d8b12aad813c909fa1d2bf7cdc989802d8c177d",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.41109076142311096,
+      "range_m": [
+        0.04875236004590988,
+        0.4083445370197296
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.1551513671875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131016/motion.npz",
+      "sha256": "59ffb8b801a809c664225a38502b38dd89bf0903894a8ebd9f9a41fd3bde8c4c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4475569725036621,
+      "range_m": [
+        0.015881406143307686,
+        0.44753730297088623
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1669464111328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131017/motion.npz",
+      "sha256": "c4d840e45dbac95fa42297929307eb24cceae93287d2b9ebb903ed298cccfb89",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.14120358228683472,
+      "range_m": [
+        0.0071176802739501,
+        0.179632768034935
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.304313659667969,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131018/motion.npz",
+      "sha256": "ee4d17b93ea060e2915088db029e10f9fa1cef9c085892afcd1d592455df6caa",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.3158811926841736,
+      "range_m": [
+        0.03328871726989746,
+        0.31751516461372375
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.575874328613281,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131019/motion.npz",
+      "sha256": "5f69fdb5c4736e6a17fd159b3c2fb19ec8540d5946c4514eed46a50738d42c85",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.4149000644683838,
+      "range_m": [
+        0.1788196712732315,
+        0.4007112681865692
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 18.341636657714844,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131020/motion.npz",
+      "sha256": "5d57f6b465550da51b01f977e04705d734995ea4b383c5cbe290c343b3d5c1fc",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3993541896343231,
+      "range_m": [
+        0.030674081295728683,
+        0.3992760181427002
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.719879150390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131021/motion.npz",
+      "sha256": "7b68e2c6102bb93e45e0540768063ff8ba2493c7884a4af9e68fef08cb45c032",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.3334766626358032,
+      "range_m": [
+        0.03740036115050316,
+        0.3326018750667572
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.582046508789062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131022/motion.npz",
+      "sha256": "0d17cc6afa744911c26cd7dfaffe90cef7e48fd0885c6f89c860eaaaca4c37a1",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.13097096979618073,
+      "range_m": [
+        0.005442672874778509,
+        0.13094240427017212
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 14.318405151367188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131023/motion.npz",
+      "sha256": "6870d974b49c5c467df5cc2ed85d8cf91e6aa6e52452ae71261741f5cd08f17a",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.048682816326618195,
+      "range_m": [
+        0.007357123773545027,
+        0.048131342977285385
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 28.453414916992188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131024/motion.npz",
+      "sha256": "33fca9be41bf1410ee6a0a6126a159127ebd07321b7a1c4f875300e5ec6246ca",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.42165449261665344,
+      "range_m": [
+        0.014291813597083092,
+        0.42194265127182007
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.68017578125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131025/motion.npz",
+      "sha256": "875991f6b9432c6e6de4b8b068385870bf3c0df4d23588b971eee08f99ec44eb",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.10483837872743607,
+      "range_m": [
+        0.04329165071249008,
+        0.15049725770950317
+      ],
+      "bend_cycles": 4,
+      "peak_bilateral_excursion_deg": 63.47968292236328,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131026/motion.npz",
+      "sha256": "a574b3e0705563c9b258e460379ecea104db9d5ee45936ae9fe1dcf1f99e8985",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.2907090485095978,
+      "range_m": [
+        0.09111504256725311,
+        0.41276586055755615
+      ],
+      "bend_cycles": 5,
+      "peak_bilateral_excursion_deg": 97.93263244628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131027/motion.npz",
+      "sha256": "97eb0b2b507a8b0dabf69be2931bdc9b2574098385b234446ec12ee7278c9a6d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 1.7591443061828613,
+      "range_m": [
+        1.085436463356018,
+        1.7823150157928467
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 62.32372283935547,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131028/motion.npz",
+      "sha256": "c4a1864d62c73b80eb357fd3c6e6b43c13838d676a6d5fdf731bed3b8220db54",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.03127051517367363,
+      "range_m": [
+        0.009241733700037003,
+        0.032368287444114685
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 17.847457885742188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131029/motion.npz",
+      "sha256": "4013da6801bdc9676ec0fff2d89d6d26611a15bc33b01df4f4e9fbd958042233",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.13489791750907898,
+      "range_m": [
+        0.10673407465219498,
+        0.11701077222824097
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 43.232398986816406,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131030/motion.npz",
+      "sha256": "70df38d38f444f844ac89e0a551a7610900233adcf21df46af64c2fc36cdd9b0",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4057006537914276,
+      "range_m": [
+        0.4364030361175537,
+        0.2590956687927246
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 18.652023315429688,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131031/motion.npz",
+      "sha256": "7b68e2c6102bb93e45e0540768063ff8ba2493c7884a4af9e68fef08cb45c032",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3334766626358032,
+      "range_m": [
+        0.03740036115050316,
+        0.3326018750667572
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.582046508789062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131032/motion.npz",
+      "sha256": "efa31b29ec09e875ea467d108b79b5bc6271e872f0d57130ec4491b409cdc706",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.2619565427303314,
+      "range_m": [
+        0.10449685156345367,
+        0.24288371205329895
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 104.01806640625,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131033/motion.npz",
+      "sha256": "22f06d35f4a730280d1967e3b24c8ed3a8e3d7ee60a1fcc2781bacaba2a69950",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.15589211881160736,
+      "range_m": [
+        0.07474935054779053,
+        0.16160067915916443
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 104.9033432006836,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131034/motion.npz",
+      "sha256": "513c51eab7ff24e2f0cc21e6991781203f089b32149fec2a5f8089ab1e05e98e",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 3.655606746673584,
+      "range_m": [
+        0.3549986779689789,
+        3.6496083736419678
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.53658390045166,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131035/motion.npz",
+      "sha256": "6577ff760ed302f4f97f2e71334fdeba3e1f5de31166939375a7c88f2d4d950a",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1636347621679306,
+      "range_m": [
+        0.036824729293584824,
+        0.1635926365852356
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 149.1453094482422,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131036/motion.npz",
+      "sha256": "a49429d9bab041389c5a2ea927a64338492a19e3c6c9b18459d4e62b084ffd1e",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.11281609535217285,
+      "range_m": [
+        0.04079020768404007,
+        0.1118285283446312
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 1.5440196990966797,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131037/motion.npz",
+      "sha256": "513c51eab7ff24e2f0cc21e6991781203f089b32149fec2a5f8089ab1e05e98e",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 3.655606746673584,
+      "range_m": [
+        0.3549986779689789,
+        3.6496083736419678
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.53658390045166,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131038/motion.npz",
+      "sha256": "4bd17d4164bcfab827b1167c1af3e2029f2f3e0b831fc08248a95c68edbc517e",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.11233791708946228,
+      "range_m": [
+        0.040668606758117676,
+        0.11126463860273361
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 1.544398307800293,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131039/motion.npz",
+      "sha256": "4bd17d4164bcfab827b1167c1af3e2029f2f3e0b831fc08248a95c68edbc517e",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.11233791708946228,
+      "range_m": [
+        0.040668606758117676,
+        0.11126463860273361
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 1.544398307800293,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131040/motion.npz",
+      "sha256": "4ef9e3e523b86d5b4e4066c0f0c920fc30c73ef98a81b9ef7f68c8e593cacbe3",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1501993089914322,
+      "range_m": [
+        0.009833386167883873,
+        0.15492968261241913
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 120.81012725830078,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131041/motion.npz",
+      "sha256": "e9e35ddce4e8c8fba82cb998c2a48f93f65c668e1ae035c7ffe0061af9bd7440",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.27765658497810364,
+      "range_m": [
+        0.08598951995372772,
+        0.3650933802127838
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 106.9462890625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131042/motion.npz",
+      "sha256": "a49429d9bab041389c5a2ea927a64338492a19e3c6c9b18459d4e62b084ffd1e",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.11281609535217285,
+      "range_m": [
+        0.04079020768404007,
+        0.1118285283446312
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 1.5440196990966797,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131043/motion.npz",
+      "sha256": "c0c95c3f470ff8b1effe9cbc8a2f43c3a084eef36a7d0b692d5e6dde2da4a1ea",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.4382440447807312,
+      "range_m": [
+        0.06425730884075165,
+        0.4407346248626709
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 14.456357955932617,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131044/motion.npz",
+      "sha256": "a49429d9bab041389c5a2ea927a64338492a19e3c6c9b18459d4e62b084ffd1e",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.11281609535217285,
+      "range_m": [
+        0.04079020768404007,
+        0.1118285283446312
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 1.5440196990966797,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131045/motion.npz",
+      "sha256": "5a7bf0d8218d6c32aa7ac607cf1fe4731fdf634c2eb8ff6b95d6528cfd0b41cd",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.2414320558309555,
+      "range_m": [
+        0.13473603129386902,
+        0.22196123003959656
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 104.62401580810547,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131046/motion.npz",
+      "sha256": "8bafee28fdea2a3643a1f2a39172c715f5b40ac3ed89c7260de4147a98b36605",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.13049368560314178,
+      "range_m": [
+        0.01497732661664486,
+        0.2532936930656433
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 42.34918975830078,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131047/motion.npz",
+      "sha256": "4e9c2f31a5dcc9578d24b3ad5efb81886e02c3f882005f20f30fc2231d15b3a4",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.07780973613262177,
+      "range_m": [
+        0.027359597384929657,
+        0.08163805305957794
+      ],
+      "bend_cycles": 3,
+      "peak_bilateral_excursion_deg": 89.76359558105469,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131048/motion.npz",
+      "sha256": "4bd17d4164bcfab827b1167c1af3e2029f2f3e0b831fc08248a95c68edbc517e",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.11233791708946228,
+      "range_m": [
+        0.040668606758117676,
+        0.11126463860273361
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 1.544398307800293,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131049/motion.npz",
+      "sha256": "4bd17d4164bcfab827b1167c1af3e2029f2f3e0b831fc08248a95c68edbc517e",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.11233791708946228,
+      "range_m": [
+        0.040668606758117676,
+        0.11126463860273361
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 1.544398307800293,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131050/motion.npz",
+      "sha256": "ef421a02b6ec8e91f52b37fd6017f108b8aa65caf594d336a6935abcf84a4eb5",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 1.0355358123779297,
+      "range_m": [
+        1.0336461067199707,
+        0.21207141876220703
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 30.896249771118164,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131051/motion.npz",
+      "sha256": "dc8eeebc842a9d577d19f450f8327c9d5d1c1371ea2f2339194a243b9ba48259",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.12218817323446274,
+      "range_m": [
+        0.04148612543940544,
+        0.12127673625946045
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 1.4611358642578125,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131052/motion.npz",
+      "sha256": "1b81ddef5ae06908f0b26fefd17671315820cd9c60d155a14653bbc20bc34544",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.6906675696372986,
+      "range_m": [
+        0.137007936835289,
+        0.7077681422233582
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 41.48249435424805,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131053/motion.npz",
+      "sha256": "513c51eab7ff24e2f0cc21e6991781203f089b32149fec2a5f8089ab1e05e98e",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 3.655606746673584,
+      "range_m": [
+        0.3549986779689789,
+        3.6496083736419678
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.53658390045166,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131054/motion.npz",
+      "sha256": "4bd17d4164bcfab827b1167c1af3e2029f2f3e0b831fc08248a95c68edbc517e",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.11233791708946228,
+      "range_m": [
+        0.040668606758117676,
+        0.11126463860273361
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 1.544398307800293,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131055/motion.npz",
+      "sha256": "513c51eab7ff24e2f0cc21e6991781203f089b32149fec2a5f8089ab1e05e98e",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 3.655606746673584,
+      "range_m": [
+        0.3549986779689789,
+        3.6496083736419678
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.53658390045166,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131056/motion.npz",
+      "sha256": "e9e35ddce4e8c8fba82cb998c2a48f93f65c668e1ae035c7ffe0061af9bd7440",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.27765658497810364,
+      "range_m": [
+        0.08598951995372772,
+        0.3650933802127838
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 106.9462890625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131057/motion.npz",
+      "sha256": "4bd17d4164bcfab827b1167c1af3e2029f2f3e0b831fc08248a95c68edbc517e",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.11233791708946228,
+      "range_m": [
+        0.040668606758117676,
+        0.11126463860273361
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 1.544398307800293,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131058/motion.npz",
+      "sha256": "513c51eab7ff24e2f0cc21e6991781203f089b32149fec2a5f8089ab1e05e98e",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 3.655606746673584,
+      "range_m": [
+        0.3549986779689789,
+        3.6496083736419678
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.53658390045166,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131059/motion.npz",
+      "sha256": "efa31b29ec09e875ea467d108b79b5bc6271e872f0d57130ec4491b409cdc706",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.2619565427303314,
+      "range_m": [
+        0.10449685156345367,
+        0.24288371205329895
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 104.01806640625,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131060/motion.npz",
+      "sha256": "513c51eab7ff24e2f0cc21e6991781203f089b32149fec2a5f8089ab1e05e98e",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 3.655606746673584,
+      "range_m": [
+        0.3549986779689789,
+        3.6496083736419678
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.53658390045166,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131061/motion.npz",
+      "sha256": "6577ff760ed302f4f97f2e71334fdeba3e1f5de31166939375a7c88f2d4d950a",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.1636347621679306,
+      "range_m": [
+        0.036824729293584824,
+        0.1635926365852356
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 149.1453094482422,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131062/motion.npz",
+      "sha256": "7804e5bef992064aa6d4761fbbc0baa59bf3aee9ec23969b2a0b87979cc1741c",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.25371548533439636,
+      "range_m": [
+        0.13935048878192902,
+        0.23584744334220886
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 105.36907958984375,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131063/motion.npz",
+      "sha256": "513c51eab7ff24e2f0cc21e6991781203f089b32149fec2a5f8089ab1e05e98e",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 3.655606746673584,
+      "range_m": [
+        0.3549986779689789,
+        3.6496083736419678
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.53658390045166,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131064/motion.npz",
+      "sha256": "fc5ca0835700fb2f11da940036cdf9fa4b85d6a8b7ee6bb154c0b1271336a46c",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.12000908702611923,
+      "range_m": [
+        0.013881991617381573,
+        0.12169603258371353
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 24.9727783203125,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131065/motion.npz",
+      "sha256": "52d4aa1160db972743a916dfb9edb23b972fe1f81acb8c39bb657256772cf38b",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3832949697971344,
+      "range_m": [
+        0.023577071726322174,
+        0.3834728002548218
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.154930114746094,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131066/motion.npz",
+      "sha256": "81bedbef37c74c75b418576196b29e82c905bba0fdd8f2f86691fe6006cf921b",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.4002976417541504,
+      "range_m": [
+        0.07261873036623001,
+        0.3959723711013794
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 14.820533752441406,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131067/motion.npz",
+      "sha256": "ce9276010178d528d882d50f0615b99275da0506cee6ce61a8246a7453d076a6",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.39559826254844666,
+      "range_m": [
+        0.06334228813648224,
+        0.39092400670051575
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 14.038703918457031,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131068/motion.npz",
+      "sha256": "554ee973716084a75ea467a871266f11f582fc5c342ae6389714e341382a4c1d",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.09713700413703918,
+      "range_m": [
+        0.04995298385620117,
+        0.0866825059056282
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.988677978515625,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131069/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131070/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131071/motion.npz",
+      "sha256": "cc2e72421963b363224c186803d70f30b20c9e49ef1591125a8d21dea36b3333",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.11411943286657333,
+      "range_m": [
+        0.005448624491691589,
+        0.11509116739034653
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.433860778808594,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131072/motion.npz",
+      "sha256": "c3a9dfa057e044c35947a7a609c0b875b3fc32179f3d9647f9b678ae5a26085c",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.12860096991062164,
+      "range_m": [
+        0.012233521789312363,
+        0.12845949828624725
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 10.217521667480469,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131073/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131074/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131075/motion.npz",
+      "sha256": "ba168c942838b01ee453cd0ebc15ae10c60535ae4c0428c7f623fe45f38f2f09",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.16126511991024017,
+      "range_m": [
+        0.03006608970463276,
+        0.1624874323606491
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 22.390159606933594,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131076/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131077/motion.npz",
+      "sha256": "74d2bfa56416b5f730ed2c9f5cfc29f7b59d6245f1cd2a5cce734575257e3bc7",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.11294514685869217,
+      "range_m": [
+        0.020607952028512955,
+        0.11149601638317108
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 7.912055969238281,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131078/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131079/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131080/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131081/motion.npz",
+      "sha256": "5d57f6b465550da51b01f977e04705d734995ea4b383c5cbe290c343b3d5c1fc",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3993541896343231,
+      "range_m": [
+        0.030674081295728683,
+        0.3992760181427002
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.719879150390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131082/motion.npz",
+      "sha256": "208461c1476d5402320c931cd5f405672dde2bef36336d4ee1940e70b6a773a4",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.10205498337745667,
+      "range_m": [
+        0.04756341129541397,
+        0.09315800666809082
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.986907958984375,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131083/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131084/motion.npz",
+      "sha256": "52d4aa1160db972743a916dfb9edb23b972fe1f81acb8c39bb657256772cf38b",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3832949697971344,
+      "range_m": [
+        0.023577071726322174,
+        0.3834728002548218
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.154930114746094,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131085/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131086/motion.npz",
+      "sha256": "c0f0e0cdf87ba64b73c4f1fc80d4c304a94bbbee87aaa479c7fbc8bd77aba5e0",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.03709400072693825,
+      "range_m": [
+        0.004771033301949501,
+        0.03700026497244835
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.055221557617188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131087/motion.npz",
+      "sha256": "dc04e17498fc9d58221520e8a5611b609d48bf51de613d8971350c18b4e9d03f",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.10493145138025284,
+      "range_m": [
+        0.06167767569422722,
+        0.08746536076068878
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 0.5398941040039062,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131088/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131089/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131090/motion.npz",
+      "sha256": "3729c0018709213db27aea3e8d769295322eff4ef135114b6cbca1800169bfeb",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.33807867765426636,
+      "range_m": [
+        0.03107982687652111,
+        0.3378559350967407
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.79644775390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131091/motion.npz",
+      "sha256": "4f4a7eee3785e31aaa663a465738de72e909d2f9e97317a91c1579d89d6bc95c",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1337282806634903,
+      "range_m": [
+        0.0077909682877361774,
+        0.1336909979581833
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 15.126632690429688,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131092/motion.npz",
+      "sha256": "7b68e2c6102bb93e45e0540768063ff8ba2493c7884a4af9e68fef08cb45c032",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3334766626358032,
+      "range_m": [
+        0.03740036115050316,
+        0.3326018750667572
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.582046508789062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131093/motion.npz",
+      "sha256": "9829f7796b9e0c054d8ebfeb4e7989779e4cd53614a38fcdefb5e439e23631bc",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.2036278396844864,
+      "range_m": [
+        0.011827273294329643,
+        0.295828640460968
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.685791015625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131094/motion.npz",
+      "sha256": "9fc6a01f6ca9ea5e0b2aab31f459db49544c214ac8f8c9be11ebdcc7f8625c3a",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.4004009962081909,
+      "range_m": [
+        0.2703538239002228,
+        0.3640597462654114
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.7433929443359375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "lower-body-sources/knee-bend/261131095/motion.npz",
+      "sha256": "bb65a2e405ed691b5d1505c93b6cfce3ad5fe5378409ecc698aab7939d0b59dc",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1097884476184845,
+      "range_m": [
+        0.0049035693518817425,
+        0.10983182489871979
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 16.401702880859375,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132000/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132001/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132002/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132003/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132004/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132005/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132006/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132007/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132008/motion.npz",
+      "sha256": "5b86a815b2479bba32f16913500b9dfcabb15c4b21faf278d1d85f404e66f5a9",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.37638118863105774,
+      "range_m": [
+        0.06751493364572525,
+        0.37734612822532654
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 9.834716796875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132009/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132010/motion.npz",
+      "sha256": "75345d0792a8174b71e07b26d788ce44c301867fd6266b67d902502b34b1532d",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.38082313537597656,
+      "range_m": [
+        0.0472826324403286,
+        0.3900792896747589
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.216361999511719,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132011/motion.npz",
+      "sha256": "52d4aa1160db972743a916dfb9edb23b972fe1f81acb8c39bb657256772cf38b",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3832949697971344,
+      "range_m": [
+        0.023577071726322174,
+        0.3834728002548218
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.154930114746094,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132012/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132013/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132014/motion.npz",
+      "sha256": "9620bfd5c40d77061c00f9ff2d8b12aad813c909fa1d2bf7cdc989802d8c177d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.41109076142311096,
+      "range_m": [
+        0.04875236004590988,
+        0.4083445370197296
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.1551513671875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132015/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132016/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132017/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132018/motion.npz",
+      "sha256": "7566f8cdddc289468fd6dd16028ea490065f242484df9f1f7fec95deb13e41f3",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.385617733001709,
+      "range_m": [
+        0.016718892380595207,
+        0.3853299617767334
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.801811218261719,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132019/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132020/motion.npz",
+      "sha256": "5b86a815b2479bba32f16913500b9dfcabb15c4b21faf278d1d85f404e66f5a9",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.37638118863105774,
+      "range_m": [
+        0.06751493364572525,
+        0.37734612822532654
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 9.834716796875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132021/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132022/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132023/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132024/motion.npz",
+      "sha256": "066a547b528eb07a972bb4f127c648a5f6089ae0ecd6e1964e25fd26afa858b8",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.039027515798807144,
+      "range_m": [
+        0.006474335212260485,
+        0.038852449506521225
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 23.58391571044922,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132025/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132026/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132027/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132028/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132029/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132030/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132031/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132032/motion.npz",
+      "sha256": "efa31b29ec09e875ea467d108b79b5bc6271e872f0d57130ec4491b409cdc706",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.2619565427303314,
+      "range_m": [
+        0.10449685156345367,
+        0.24288371205329895
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 104.01806640625,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132033/motion.npz",
+      "sha256": "a3c27afa2144e9bb3eb00b7d3183a402eaeb8c23db30db092d3e503fa8af22d0",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.15897542238235474,
+      "range_m": [
+        0.07453424483537674,
+        0.2039143592119217
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 83.21808624267578,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132034/motion.npz",
+      "sha256": "db845ffdbfbc9ba6b88113f1c1d698fee5d2f76c7d0f1eb8e32fa1a06617f6e4",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.12177420407533646,
+      "range_m": [
+        0.11720593273639679,
+        0.20532819628715515
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 8.759957313537598,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132035/motion.npz",
+      "sha256": "b451012f5da60b7291da10cee174a3d7f2664c5b1ae57fac659fb5146b074e2e",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.10206857323646545,
+      "range_m": [
+        0.18164750933647156,
+        0.17439517378807068
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 5.65034294128418,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132036/motion.npz",
+      "sha256": "22f06d35f4a730280d1967e3b24c8ed3a8e3d7ee60a1fcc2781bacaba2a69950",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.15589211881160736,
+      "range_m": [
+        0.07474935054779053,
+        0.16160067915916443
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 104.9033432006836,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132037/motion.npz",
+      "sha256": "8e18a497256ebbb0daaef3faa496aad0b94897cc587ab282934bf1075fb648c0",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.22197723388671875,
+      "range_m": [
+        0.17211516201496124,
+        0.35324978828430176
+      ],
+      "bend_cycles": 3,
+      "peak_bilateral_excursion_deg": 96.84896850585938,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132038/motion.npz",
+      "sha256": "625628cae6f6aaeb089d1e347ed8d53aa7eab2bf5b4b08591ff080d1eac70672",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.8479629158973694,
+      "range_m": [
+        0.396294504404068,
+        0.7681387066841125
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 14.961021423339844,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132039/motion.npz",
+      "sha256": "cbbd7a347f28081f84756c09ca350173cffc25ebeaf205c62da90474ca3f33ba",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.15212322771549225,
+      "range_m": [
+        0.07733963429927826,
+        0.15927748382091522
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 104.77476501464844,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132040/motion.npz",
+      "sha256": "7804e5bef992064aa6d4761fbbc0baa59bf3aee9ec23969b2a0b87979cc1741c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.25371548533439636,
+      "range_m": [
+        0.13935048878192902,
+        0.23584744334220886
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 105.36907958984375,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132041/motion.npz",
+      "sha256": "ed45b80c9fb80baf29bacdd5e79d667085dd5bea50c4e6ac4f4593e754c59935",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.24986378848552704,
+      "range_m": [
+        0.1480695605278015,
+        0.33923178911209106
+      ],
+      "bend_cycles": 4,
+      "peak_bilateral_excursion_deg": 95.07978820800781,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132042/motion.npz",
+      "sha256": "7804e5bef992064aa6d4761fbbc0baa59bf3aee9ec23969b2a0b87979cc1741c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.25371548533439636,
+      "range_m": [
+        0.13935048878192902,
+        0.23584744334220886
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 105.36907958984375,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132043/motion.npz",
+      "sha256": "efa31b29ec09e875ea467d108b79b5bc6271e872f0d57130ec4491b409cdc706",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.2619565427303314,
+      "range_m": [
+        0.10449685156345367,
+        0.24288371205329895
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 104.01806640625,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132044/motion.npz",
+      "sha256": "2d0b1774644ca1e7fb852a554eaada22a3cac56a3d78988c31197c6ffbce964d",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.4395114481449127,
+      "range_m": [
+        0.0469357892870903,
+        0.45707353949546814
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 124.8453140258789,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132045/motion.npz",
+      "sha256": "269e55b46eec0b2333244b6c8c45dd3f4b22f3b6ade8ab5024b19b861060f229",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.5011741518974304,
+      "range_m": [
+        0.48817765712738037,
+        0.18845972418785095
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 16.744159698486328,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132046/motion.npz",
+      "sha256": "a09b385ba196c366a1ba9532fc2e186c824e12229221fe0e24bcb4a8289e6c4e",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.15900398790836334,
+      "range_m": [
+        0.0751519724726677,
+        0.16247984766960144
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 105.28856658935547,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132047/motion.npz",
+      "sha256": "cbbd7a347f28081f84756c09ca350173cffc25ebeaf205c62da90474ca3f33ba",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.15212322771549225,
+      "range_m": [
+        0.07733963429927826,
+        0.15927748382091522
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 104.77476501464844,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132048/motion.npz",
+      "sha256": "cdb978a571af01a10e6e5d757f247a42ab5bbc38553113412efaa9b3410c0af1",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1783490777015686,
+      "range_m": [
+        0.16847842931747437,
+        0.2491663694381714
+      ],
+      "bend_cycles": 3,
+      "peak_bilateral_excursion_deg": 91.33065032958984,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132049/motion.npz",
+      "sha256": "fcaead40a1fa9e9f651d68b1d1f0c41d9760dd02f05167bc4c4df558432a6d64",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.15699754655361176,
+      "range_m": [
+        0.031297676265239716,
+        0.15606743097305298
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 81.78011322021484,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132050/motion.npz",
+      "sha256": "6fbb07bef0e4e7473c3aadcc12e2e1be8dff24573d945bf9b2b123a6525078f8",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.09013808518648148,
+      "range_m": [
+        0.010258806869387627,
+        0.08967919647693634
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 0.26682281494140625,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132051/motion.npz",
+      "sha256": "32b6be2598577585bcdabc7a7fc7d3d7fafbf06681d64a0299c0ddce0a81b96e",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 1.9215326309204102,
+      "range_m": [
+        2.630871295928955,
+        0.8384604454040527
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.301736831665039,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132052/motion.npz",
+      "sha256": "151b5a5b4d5cc9e778a487411a7230490ed669f9f03131151fc06ee4b29c14fb",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.25660809874534607,
+      "range_m": [
+        0.10503620654344559,
+        0.2364027500152588
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 106.05899047851562,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132053/motion.npz",
+      "sha256": "e9e35ddce4e8c8fba82cb998c2a48f93f65c668e1ae035c7ffe0061af9bd7440",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.27765658497810364,
+      "range_m": [
+        0.08598951995372772,
+        0.3650933802127838
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 106.9462890625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132054/motion.npz",
+      "sha256": "e8e555962c915fca3197d9b4ca7151848e8d409406ede2c424c106538a905e74",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.2992076575756073,
+      "range_m": [
+        0.0930231362581253,
+        0.29709261655807495
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 40.599761962890625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132055/motion.npz",
+      "sha256": "5b202a3dac319f0cc41533fb04e32cbfe6ba62297beaed2bb8787291d018bb93",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 3.48258376121521,
+      "range_m": [
+        0.5360889434814453,
+        3.5017359256744385
+      ],
+      "bend_cycles": 3,
+      "peak_bilateral_excursion_deg": 45.68737030029297,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132056/motion.npz",
+      "sha256": "f304d15fa587297fccdb16962ce5bd382687af19d188ddd5a56a76bf96918982",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1470911055803299,
+      "range_m": [
+        0.022019393742084503,
+        0.14798082411289215
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 2.941216468811035,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132057/motion.npz",
+      "sha256": "22f06d35f4a730280d1967e3b24c8ed3a8e3d7ee60a1fcc2781bacaba2a69950",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.15589211881160736,
+      "range_m": [
+        0.07474935054779053,
+        0.16160067915916443
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 104.9033432006836,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132058/motion.npz",
+      "sha256": "7804e5bef992064aa6d4761fbbc0baa59bf3aee9ec23969b2a0b87979cc1741c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.25371548533439636,
+      "range_m": [
+        0.13935048878192902,
+        0.23584744334220886
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 105.36907958984375,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132059/motion.npz",
+      "sha256": "4e21f46e8e799047953b11ad4906f2786e8e95e569b2e4cc5629e8ba9657f0b9",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.23928135633468628,
+      "range_m": [
+        0.14781679213047028,
+        0.38043928146362305
+      ],
+      "bend_cycles": 4,
+      "peak_bilateral_excursion_deg": 92.0472412109375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132060/motion.npz",
+      "sha256": "52d35de02155f219f39d81b3f28515715b72ae597620f763e13ecb0ea2cbb3a2",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.23631295561790466,
+      "range_m": [
+        0.08901993185281754,
+        0.22068428993225098
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 101.92640686035156,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132061/motion.npz",
+      "sha256": "1093dac72596e0d427ee5e8b46db507e886be32b323c182c941a512e6cf61da2",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.16075967252254486,
+      "range_m": [
+        0.07150382548570633,
+        0.16505968570709229
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 105.35521697998047,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132062/motion.npz",
+      "sha256": "efa31b29ec09e875ea467d108b79b5bc6271e872f0d57130ec4491b409cdc706",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.2619565427303314,
+      "range_m": [
+        0.10449685156345367,
+        0.24288371205329895
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 104.01806640625,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132063/motion.npz",
+      "sha256": "17e5697b13075a8175428dfc4f1e639fe0edcfef44aaf2513b69300ba30de9a5",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1991197168827057,
+      "range_m": [
+        0.16885322332382202,
+        0.250996857881546
+      ],
+      "bend_cycles": 3,
+      "peak_bilateral_excursion_deg": 73.2323226928711,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132064/motion.npz",
+      "sha256": "c468e8eb09b1df0ff8314975253783af5fe8ad5d9cb2384109c4a9a7ae5a435d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3876201808452606,
+      "range_m": [
+        0.05204130336642265,
+        0.39650583267211914
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.8427276611328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132065/motion.npz",
+      "sha256": "f19c2a994e6203034186838c6f183d9e7fffec0ad42eb67c4de74653536eea77",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.40418022871017456,
+      "range_m": [
+        0.029919112101197243,
+        0.40417760610580444
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 5.8185577392578125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132066/motion.npz",
+      "sha256": "71a511d1e6d2f0ace6356a35320e569a2683809c328666969b971b56614fe292",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.42435988783836365,
+      "range_m": [
+        0.030314067378640175,
+        0.423940509557724
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 7.4287567138671875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132067/motion.npz",
+      "sha256": "675632732cf8ba51eb8c1b3437b5b43ddef6dad246830d13154e4ad09af0bc5e",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.13969676196575165,
+      "range_m": [
+        0.050344068557024,
+        0.13324208557605743
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 8.691246032714844,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132068/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132069/motion.npz",
+      "sha256": "7566f8cdddc289468fd6dd16028ea490065f242484df9f1f7fec95deb13e41f3",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.385617733001709,
+      "range_m": [
+        0.016718892380595207,
+        0.3853299617767334
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.801811218261719,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132070/motion.npz",
+      "sha256": "c69f4b3181267d1e3deea0b4c78ac7cfcdfb75fafa8418402a657fe7684b58ee",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.14237990975379944,
+      "range_m": [
+        0.0517493337392807,
+        0.13568280637264252
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 8.691246032714844,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132071/motion.npz",
+      "sha256": "ea62c4a935a21c01d7561c8685966dec35ca636d454eda0c0f569d66281ce0f6",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.10387097299098969,
+      "range_m": [
+        0.054528772830963135,
+        0.09132752567529678
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 14.160926818847656,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132072/motion.npz",
+      "sha256": "deeb2f74b6898e21e0a56002425c7b0c76f51d7e7084dc01bdaec73d572d9b0a",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1872314214706421,
+      "range_m": [
+        0.06730923056602478,
+        0.29844701290130615
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 82.48924255371094,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132073/motion.npz",
+      "sha256": "59ffb8b801a809c664225a38502b38dd89bf0903894a8ebd9f9a41fd3bde8c4c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4475569725036621,
+      "range_m": [
+        0.015881406143307686,
+        0.44753730297088623
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1669464111328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132074/motion.npz",
+      "sha256": "00bdc30112f3cda12e2cc26a011a3790bb50be811a8ef45bdae7f1c7fe33389c",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.14389434456825256,
+      "range_m": [
+        0.22940948605537415,
+        0.12718796730041504
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 17.64093017578125,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132075/motion.npz",
+      "sha256": "554ee973716084a75ea467a871266f11f582fc5c342ae6389714e341382a4c1d",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.09713700413703918,
+      "range_m": [
+        0.04995298385620117,
+        0.0866825059056282
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.988677978515625,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132076/motion.npz",
+      "sha256": "7b68e2c6102bb93e45e0540768063ff8ba2493c7884a4af9e68fef08cb45c032",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3334766626358032,
+      "range_m": [
+        0.03740036115050316,
+        0.3326018750667572
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.582046508789062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132077/motion.npz",
+      "sha256": "8f9815f56c1fafe7a4e3e1c07ddb1a36cb0a53ea8dcfda00e4cc31940306980d",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.09528790414333344,
+      "range_m": [
+        0.045883677899837494,
+        0.0867919996380806
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 14.001106262207031,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132078/motion.npz",
+      "sha256": "7566f8cdddc289468fd6dd16028ea490065f242484df9f1f7fec95deb13e41f3",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.385617733001709,
+      "range_m": [
+        0.016718892380595207,
+        0.3853299617767334
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.801811218261719,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132079/motion.npz",
+      "sha256": "a8c2f7971b03e725a0f1cd1196eb8d27a2acf5fad8c6e097adf8cf9c3fe5edbf",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.22118225693702698,
+      "range_m": [
+        0.14451543986797333,
+        0.21012480556964874
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 136.8861083984375,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132080/motion.npz",
+      "sha256": "6cf2aa96536f78687789e026c637b34a164eeaf4893d1b16020754f83e1c7b07",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.4108658730983734,
+      "range_m": [
+        0.06359651684761047,
+        0.406291663646698
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 8.700386047363281,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132081/motion.npz",
+      "sha256": "a081e1eaf60bcc283b7ac4a610cffc280c9a15de26dd1b0cadb4af3fe77991fa",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.3976995348930359,
+      "range_m": [
+        0.05261282995343208,
+        0.3943557143211365
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 10.7833251953125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132082/motion.npz",
+      "sha256": "c90190fd5bebdf1513a22ca01147852944afd6078f6a187a3e55b3f9b5e04cc3",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.039200395345687866,
+      "range_m": [
+        0.004998460412025452,
+        0.03912384808063507
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 8.125244140625,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132083/motion.npz",
+      "sha256": "c0f0e0cdf87ba64b73c4f1fc80d4c304a94bbbee87aaa479c7fbc8bd77aba5e0",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.03709400072693825,
+      "range_m": [
+        0.004771033301949501,
+        0.03700026497244835
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.055221557617188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132084/motion.npz",
+      "sha256": "7b68e2c6102bb93e45e0540768063ff8ba2493c7884a4af9e68fef08cb45c032",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3334766626358032,
+      "range_m": [
+        0.03740036115050316,
+        0.3326018750667572
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.582046508789062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132085/motion.npz",
+      "sha256": "3180738e8454ec58c2904f9fa7949b96f17eb427157eb7cd61c9ee79f0992bc4",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.12443199008703232,
+      "range_m": [
+        0.00837343093007803,
+        0.1242285892367363
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 8.577178955078125,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132086/motion.npz",
+      "sha256": "4bbdcffbc0d7d762d58820193919d219cd4e8f7555e4f991e66b88b96764f209",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.15282116830348969,
+      "range_m": [
+        0.059071410447359085,
+        0.14399248361587524
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 8.727203369140625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132087/motion.npz",
+      "sha256": "6cf2aa96536f78687789e026c637b34a164eeaf4893d1b16020754f83e1c7b07",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4108658730983734,
+      "range_m": [
+        0.06359651684761047,
+        0.406291663646698
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 8.700386047363281,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132088/motion.npz",
+      "sha256": "208461c1476d5402320c931cd5f405672dde2bef36336d4ee1940e70b6a773a4",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.10205498337745667,
+      "range_m": [
+        0.04756341129541397,
+        0.09315800666809082
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.986907958984375,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132089/motion.npz",
+      "sha256": "5a44cf35ee86c109533b67a20fbf87cf8c5a1f6f60944c72829d153590465001",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.40548259019851685,
+      "range_m": [
+        0.05964500457048416,
+        0.40128710865974426
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.465324401855469,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132090/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132091/motion.npz",
+      "sha256": "52d4aa1160db972743a916dfb9edb23b972fe1f81acb8c39bb657256772cf38b",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3832949697971344,
+      "range_m": [
+        0.023577071726322174,
+        0.3834728002548218
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.154930114746094,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132092/motion.npz",
+      "sha256": "f667c65753a7e99bb9c3bef9fee04ecf9bf15e45a34c211a0898e7c779e42698",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.41834062337875366,
+      "range_m": [
+        0.051517266780138016,
+        0.41676536202430725
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 7.309669494628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132093/motion.npz",
+      "sha256": "208461c1476d5402320c931cd5f405672dde2bef36336d4ee1940e70b6a773a4",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.10205498337745667,
+      "range_m": [
+        0.04756341129541397,
+        0.09315800666809082
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.986907958984375,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132094/motion.npz",
+      "sha256": "59ffb8b801a809c664225a38502b38dd89bf0903894a8ebd9f9a41fd3bde8c4c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4475569725036621,
+      "range_m": [
+        0.015881406143307686,
+        0.44753730297088623
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1669464111328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261132095/motion.npz",
+      "sha256": "52d4aa1160db972743a916dfb9edb23b972fe1f81acb8c39bb657256772cf38b",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3832949697971344,
+      "range_m": [
+        0.023577071726322174,
+        0.3834728002548218
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.154930114746094,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133000/motion.npz",
+      "sha256": "7b68e2c6102bb93e45e0540768063ff8ba2493c7884a4af9e68fef08cb45c032",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3334766626358032,
+      "range_m": [
+        0.03740036115050316,
+        0.3326018750667572
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.582046508789062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133001/motion.npz",
+      "sha256": "ef4cfda0830966750bb15bfb93fea0d00978a5b839ef339470c3df0de820dc66",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1589163988828659,
+      "range_m": [
+        0.03809206560254097,
+        0.15461158752441406
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 18.609054565429688,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133002/motion.npz",
+      "sha256": "01335b9bb9117a969588e08967d061a4c62799162d59f04fb25cde92b2f87d1b",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.2005375474691391,
+      "range_m": [
+        0.05598015338182449,
+        0.29311224818229675
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 100.70867919921875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133003/motion.npz",
+      "sha256": "5d57f6b465550da51b01f977e04705d734995ea4b383c5cbe290c343b3d5c1fc",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3993541896343231,
+      "range_m": [
+        0.030674081295728683,
+        0.3992760181427002
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.719879150390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133004/motion.npz",
+      "sha256": "59ffb8b801a809c664225a38502b38dd89bf0903894a8ebd9f9a41fd3bde8c4c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4475569725036621,
+      "range_m": [
+        0.015881406143307686,
+        0.44753730297088623
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1669464111328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133005/motion.npz",
+      "sha256": "3f3871171f55b2b189cef816343c0791b20f251ab6a26f521fab1c6dbd5d7ea8",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.39586755633354187,
+      "range_m": [
+        0.07111719995737076,
+        0.39230895042419434
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.4398956298828125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133006/motion.npz",
+      "sha256": "52d4aa1160db972743a916dfb9edb23b972fe1f81acb8c39bb657256772cf38b",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3832949697971344,
+      "range_m": [
+        0.023577071726322174,
+        0.3834728002548218
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.154930114746094,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133007/motion.npz",
+      "sha256": "52d4aa1160db972743a916dfb9edb23b972fe1f81acb8c39bb657256772cf38b",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3832949697971344,
+      "range_m": [
+        0.023577071726322174,
+        0.3834728002548218
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.154930114746094,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133008/motion.npz",
+      "sha256": "26c781fa623694a19d810d4e48dab54b95f57c0327aa9dc02a851e2eafc199d7",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.2983194589614868,
+      "range_m": [
+        0.026508178561925888,
+        0.2981647849082947
+      ],
+      "bend_cycles": 4,
+      "peak_bilateral_excursion_deg": 96.05044555664062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133009/motion.npz",
+      "sha256": "6cf2aa96536f78687789e026c637b34a164eeaf4893d1b16020754f83e1c7b07",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4108658730983734,
+      "range_m": [
+        0.06359651684761047,
+        0.406291663646698
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 8.700386047363281,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133010/motion.npz",
+      "sha256": "5d57f6b465550da51b01f977e04705d734995ea4b383c5cbe290c343b3d5c1fc",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3993541896343231,
+      "range_m": [
+        0.030674081295728683,
+        0.3992760181427002
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.719879150390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133011/motion.npz",
+      "sha256": "f19c2a994e6203034186838c6f183d9e7fffec0ad42eb67c4de74653536eea77",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.40418022871017456,
+      "range_m": [
+        0.029919112101197243,
+        0.40417760610580444
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 5.8185577392578125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133012/motion.npz",
+      "sha256": "5d57f6b465550da51b01f977e04705d734995ea4b383c5cbe290c343b3d5c1fc",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3993541896343231,
+      "range_m": [
+        0.030674081295728683,
+        0.3992760181427002
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.719879150390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133013/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133014/motion.npz",
+      "sha256": "59ffb8b801a809c664225a38502b38dd89bf0903894a8ebd9f9a41fd3bde8c4c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4475569725036621,
+      "range_m": [
+        0.015881406143307686,
+        0.44753730297088623
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1669464111328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133015/motion.npz",
+      "sha256": "9e5c4f5b168be6adcb3d73761aa8d8b7e2f3a5cfcb421cf75a983f87c3b1e0b9",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4181011915206909,
+      "range_m": [
+        0.062381576746702194,
+        0.4143177568912506
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1545867919921875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133016/motion.npz",
+      "sha256": "f6eb2e74e9d273d26adfd09b4972b0e2708b0c46677a1674e73e701b627d62c3",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.24887028336524963,
+      "range_m": [
+        0.08492663502693176,
+        0.26280057430267334
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 30.941740036010742,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133017/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133018/motion.npz",
+      "sha256": "ee4d17b93ea060e2915088db029e10f9fa1cef9c085892afcd1d592455df6caa",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3158811926841736,
+      "range_m": [
+        0.03328871726989746,
+        0.31751516461372375
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.575874328613281,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133019/motion.npz",
+      "sha256": "882f41747f0f41c3af9dd03af8e2c4c9abd2b4a98e9e1302a6363bdba3664fa9",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.34144121408462524,
+      "range_m": [
+        0.3767291009426117,
+        0.4175505042076111
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 143.3347625732422,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133020/motion.npz",
+      "sha256": "c63356ab03fcd827b1dee38185a66aeef0a5d761be80db1a933f53dac19daa36",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 2.772367477416992,
+      "range_m": [
+        0.3091241121292114,
+        2.7594497203826904
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 21.703004837036133,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133021/motion.npz",
+      "sha256": "875991f6b9432c6e6de4b8b068385870bf3c0df4d23588b971eee08f99ec44eb",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.10483837872743607,
+      "range_m": [
+        0.04329165071249008,
+        0.15049725770950317
+      ],
+      "bend_cycles": 4,
+      "peak_bilateral_excursion_deg": 63.47968292236328,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133022/motion.npz",
+      "sha256": "ee4d17b93ea060e2915088db029e10f9fa1cef9c085892afcd1d592455df6caa",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3158811926841736,
+      "range_m": [
+        0.03328871726989746,
+        0.31751516461372375
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.575874328613281,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133023/motion.npz",
+      "sha256": "dde60e42c2e7468b03d8079d9a49f4e2927df511444dc13803841922720f0df8",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1334439367055893,
+      "range_m": [
+        0.018921557813882828,
+        0.17880603671073914
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 15.968635559082031,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133024/motion.npz",
+      "sha256": "7566f8cdddc289468fd6dd16028ea490065f242484df9f1f7fec95deb13e41f3",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.385617733001709,
+      "range_m": [
+        0.016718892380595207,
+        0.3853299617767334
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.801811218261719,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133025/motion.npz",
+      "sha256": "33fca9be41bf1410ee6a0a6126a159127ebd07321b7a1c4f875300e5ec6246ca",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.42165449261665344,
+      "range_m": [
+        0.014291813597083092,
+        0.42194265127182007
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.68017578125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133026/motion.npz",
+      "sha256": "0e605b26f77795a85afd15eaf6b83123ee20a16505e8ddfba451ff432a8f884a",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.1850346326828003,
+      "range_m": [
+        0.22139006853103638,
+        0.2248251885175705
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 132.85508728027344,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133027/motion.npz",
+      "sha256": "c0430f2fceb249185923a9cc565358d794693f4a540b3bb244994fa8f48f2902",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.20061075687408447,
+      "range_m": [
+        0.014541665092110634,
+        0.29573360085487366
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 9.772102355957031,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133028/motion.npz",
+      "sha256": "9889583ab09cd28b40444a529d189dfccc66463fc8d60a60081eeb9e36dc6fd2",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 2.659451484680176,
+      "range_m": [
+        0.23534736037254333,
+        2.658001184463501
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.875325202941895,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133029/motion.npz",
+      "sha256": "59ffb8b801a809c664225a38502b38dd89bf0903894a8ebd9f9a41fd3bde8c4c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4475569725036621,
+      "range_m": [
+        0.015881406143307686,
+        0.44753730297088623
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1669464111328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133030/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133031/motion.npz",
+      "sha256": "59ffb8b801a809c664225a38502b38dd89bf0903894a8ebd9f9a41fd3bde8c4c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4475569725036621,
+      "range_m": [
+        0.015881406143307686,
+        0.44753730297088623
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1669464111328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133032/motion.npz",
+      "sha256": "59ffb8b801a809c664225a38502b38dd89bf0903894a8ebd9f9a41fd3bde8c4c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4475569725036621,
+      "range_m": [
+        0.015881406143307686,
+        0.44753730297088623
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1669464111328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133033/motion.npz",
+      "sha256": "7b68e2c6102bb93e45e0540768063ff8ba2493c7884a4af9e68fef08cb45c032",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3334766626358032,
+      "range_m": [
+        0.03740036115050316,
+        0.3326018750667572
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.582046508789062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133034/motion.npz",
+      "sha256": "4efff29fc9e74aaa988c6023770c01ea0cbbdc0277056a850af979c82db98fce",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.04920574650168419,
+      "range_m": [
+        0.016402946785092354,
+        0.09291279315948486
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 17.356151580810547,
+      "action_pass": true,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133035/motion.npz",
+      "sha256": "1deccb970bbe06af401268de9bedba9b689a340f4b941818f83cb07c3ceff765",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.8027740716934204,
+      "range_m": [
+        0.06379657983779907,
+        0.8270278573036194
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 16.0780029296875,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133036/motion.npz",
+      "sha256": "9ef07600403c641fc5a4869b40687c1b967a21fa9e31fd46096f98fb80d5ea29",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.12233459949493408,
+      "range_m": [
+        0.017632780596613884,
+        0.12145347148180008
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 14.840202331542969,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133037/motion.npz",
+      "sha256": "35f8c829d1d5b13e86cbcca59b3b8a150bc758fd856ee3088342c4462d2adf9b",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.2981320917606354,
+      "range_m": [
+        0.03655043989419937,
+        0.30238139629364014
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.203201293945312,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133038/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133039/motion.npz",
+      "sha256": "066a547b528eb07a972bb4f127c648a5f6089ae0ecd6e1964e25fd26afa858b8",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.039027515798807144,
+      "range_m": [
+        0.006474335212260485,
+        0.038852449506521225
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 23.58391571044922,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133040/motion.npz",
+      "sha256": "9889583ab09cd28b40444a529d189dfccc66463fc8d60a60081eeb9e36dc6fd2",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 2.659451484680176,
+      "range_m": [
+        0.23534736037254333,
+        2.658001184463501
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.875325202941895,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133041/motion.npz",
+      "sha256": "e9b9608bad805ea1cec518ac72f1ca4e80b554d03eac2b0c125e36ff39598b37",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.9794579744338989,
+      "range_m": [
+        0.1182604730129242,
+        1.0726420879364014
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 54.830299377441406,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133042/motion.npz",
+      "sha256": "cfe12a8ff0cac759ce6dec984df73ca450c6d4d1101c1d796ca25dc3e177efc7",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.02720499224960804,
+      "range_m": [
+        0.0022684475407004356,
+        0.027185138314962387
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.299018859863281,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133043/motion.npz",
+      "sha256": "bab853ffa3f7765e279571d7ef7b5ee044fe6ae77b781434111cee4bb9b33767",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.12926548719406128,
+      "range_m": [
+        0.018519561737775803,
+        0.17888003587722778
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 16.81006622314453,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133044/motion.npz",
+      "sha256": "61647be445f00e8f2c4b13ee13641ae2294a2bed816f9f4c2a9188a63767e9f0",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1265048086643219,
+      "range_m": [
+        0.018758956342935562,
+        0.12546446919441223
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 15.380172729492188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133045/motion.npz",
+      "sha256": "e9e270b494d063d34a9546c3ade3ac95c7bfa5e05eada3f051864f6f077fb515",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.025668419897556305,
+      "range_m": [
+        0.005814982112497091,
+        0.025370536372065544
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.561592102050781,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133046/motion.npz",
+      "sha256": "aed03c67cccb33835335d59923b90c689b2efc7aa99f0dadeb15331a1b64adbf",
+      "released": true,
+      "duplicate": true,
+      "displacement_m": 0.04641524329781532,
+      "range_m": [
+        0.013233741745352745,
+        0.07715016603469849
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 20.49290657043457,
+      "action_pass": true,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133047/motion.npz",
+      "sha256": "de4ab2a1b3edc4473bb6314d6e5208dae575f51c7122326f1fa1fe157449096c",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.3902721405029297,
+      "range_m": [
+        0.024314934387803078,
+        0.39045748114585876
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 7.341064453125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133048/motion.npz",
+      "sha256": "bab853ffa3f7765e279571d7ef7b5ee044fe6ae77b781434111cee4bb9b33767",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.12926548719406128,
+      "range_m": [
+        0.018519561737775803,
+        0.17888003587722778
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 16.81006622314453,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133049/motion.npz",
+      "sha256": "f4a28f9ae309dedefa0ec36690feb2ef065d86a754f190cb6f283c28283efab5",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 5.4850029945373535,
+      "range_m": [
+        0.31793132424354553,
+        5.475827217102051
+      ],
+      "bend_cycles": 4,
+      "peak_bilateral_excursion_deg": 32.78818893432617,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133050/motion.npz",
+      "sha256": "7cb323c082c1870fbe59c8619578d9deac835e21eaa06313e6d0800bf455ef06",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.09424027055501938,
+      "range_m": [
+        0.025938665494322777,
+        0.09072165191173553
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.405853271484375,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133051/motion.npz",
+      "sha256": "9fc768cc8f47d298f6a6e4c2cfc65fe947ee027650d3f7fefaef9924a5975e5e",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.08322442322969437,
+      "range_m": [
+        0.025070006027817726,
+        0.09378364682197571
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 12.246337890625,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133052/motion.npz",
+      "sha256": "a2666a2e8007e43bb9091fedc3542158c398ddd7fc13b08ee9ec7bac9c5215ec",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 1.1053671836853027,
+      "range_m": [
+        1.0926728248596191,
+        0.2021431177854538
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 25.88760757446289,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133053/motion.npz",
+      "sha256": "7b68e2c6102bb93e45e0540768063ff8ba2493c7884a4af9e68fef08cb45c032",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3334766626358032,
+      "range_m": [
+        0.03740036115050316,
+        0.3326018750667572
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.582046508789062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133054/motion.npz",
+      "sha256": "59ffb8b801a809c664225a38502b38dd89bf0903894a8ebd9f9a41fd3bde8c4c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4475569725036621,
+      "range_m": [
+        0.015881406143307686,
+        0.44753730297088623
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1669464111328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133055/motion.npz",
+      "sha256": "59ffb8b801a809c664225a38502b38dd89bf0903894a8ebd9f9a41fd3bde8c4c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4475569725036621,
+      "range_m": [
+        0.015881406143307686,
+        0.44753730297088623
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1669464111328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133056/motion.npz",
+      "sha256": "61647be445f00e8f2c4b13ee13641ae2294a2bed816f9f4c2a9188a63767e9f0",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.1265048086643219,
+      "range_m": [
+        0.018758956342935562,
+        0.12546446919441223
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 15.380172729492188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133057/motion.npz",
+      "sha256": "0d17cc6afa744911c26cd7dfaffe90cef7e48fd0885c6f89c860eaaaca4c37a1",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.13097096979618073,
+      "range_m": [
+        0.005442672874778509,
+        0.13094240427017212
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 14.318405151367188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133058/motion.npz",
+      "sha256": "605003c02ac1c97bfb02071fc1af47f3c1ab1603eb274c8bc32c539311a053a6",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.12297176569700241,
+      "range_m": [
+        0.004460379481315613,
+        0.12732766568660736
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 19.331558227539062,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133059/motion.npz",
+      "sha256": "61647be445f00e8f2c4b13ee13641ae2294a2bed816f9f4c2a9188a63767e9f0",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.1265048086643219,
+      "range_m": [
+        0.018758956342935562,
+        0.12546446919441223
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 15.380172729492188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133060/motion.npz",
+      "sha256": "3baa0414939c18ed155c9afe93fec7c12ed72fe707796be55862a82ce06a7209",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.13269394636154175,
+      "range_m": [
+        0.020223092287778854,
+        0.17866197228431702
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 16.794631958007812,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133061/motion.npz",
+      "sha256": "5d57f6b465550da51b01f977e04705d734995ea4b383c5cbe290c343b3d5c1fc",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3993541896343231,
+      "range_m": [
+        0.030674081295728683,
+        0.3992760181427002
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.719879150390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133062/motion.npz",
+      "sha256": "3baa0414939c18ed155c9afe93fec7c12ed72fe707796be55862a82ce06a7209",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.13269394636154175,
+      "range_m": [
+        0.020223092287778854,
+        0.17866197228431702
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 16.794631958007812,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133063/motion.npz",
+      "sha256": "6cf2aa96536f78687789e026c637b34a164eeaf4893d1b16020754f83e1c7b07",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4108658730983734,
+      "range_m": [
+        0.06359651684761047,
+        0.406291663646698
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 8.700386047363281,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133064/motion.npz",
+      "sha256": "05619a256b0907ecdb9251ee15db64b6239a8f174fac0461bbfaad11e88dc4fc",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.03708513826131821,
+      "range_m": [
+        0.005180436186492443,
+        0.03677906095981598
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.206451416015625,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133065/motion.npz",
+      "sha256": "7b68e2c6102bb93e45e0540768063ff8ba2493c7884a4af9e68fef08cb45c032",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3334766626358032,
+      "range_m": [
+        0.03740036115050316,
+        0.3326018750667572
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.582046508789062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133066/motion.npz",
+      "sha256": "dde60e42c2e7468b03d8079d9a49f4e2927df511444dc13803841922720f0df8",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.1334439367055893,
+      "range_m": [
+        0.018921557813882828,
+        0.17880603671073914
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 15.968635559082031,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133067/motion.npz",
+      "sha256": "59ffb8b801a809c664225a38502b38dd89bf0903894a8ebd9f9a41fd3bde8c4c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4475569725036621,
+      "range_m": [
+        0.015881406143307686,
+        0.44753730297088623
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1669464111328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133068/motion.npz",
+      "sha256": "7b68e2c6102bb93e45e0540768063ff8ba2493c7884a4af9e68fef08cb45c032",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3334766626358032,
+      "range_m": [
+        0.03740036115050316,
+        0.3326018750667572
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.582046508789062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133069/motion.npz",
+      "sha256": "5d57f6b465550da51b01f977e04705d734995ea4b383c5cbe290c343b3d5c1fc",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3993541896343231,
+      "range_m": [
+        0.030674081295728683,
+        0.3992760181427002
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.719879150390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133070/motion.npz",
+      "sha256": "5a44cf35ee86c109533b67a20fbf87cf8c5a1f6f60944c72829d153590465001",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.40548259019851685,
+      "range_m": [
+        0.05964500457048416,
+        0.40128710865974426
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.465324401855469,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133071/motion.npz",
+      "sha256": "7b68e2c6102bb93e45e0540768063ff8ba2493c7884a4af9e68fef08cb45c032",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3334766626358032,
+      "range_m": [
+        0.03740036115050316,
+        0.3326018750667572
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.582046508789062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133072/motion.npz",
+      "sha256": "c4d375c6e9bb46e3fcfcaa9a7afb50b9829521a55bb482608f624a364e302a21",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.406061053276062,
+      "range_m": [
+        0.06898564100265503,
+        0.4004891514778137
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.65234375,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133073/motion.npz",
+      "sha256": "092e4113c76226d7b758c41bc182c86d1867d4f21e28dd483b1c094106d873ee",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.033638644963502884,
+      "range_m": [
+        0.0047476282343268394,
+        0.036043860018253326
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 16.79486846923828,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133074/motion.npz",
+      "sha256": "b621cdb5c6e200e561a17f29e1603383320b12f5039e23a89e176e64aac7782b",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.12425896525382996,
+      "range_m": [
+        0.008997008204460144,
+        0.124015212059021
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 15.29852294921875,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133075/motion.npz",
+      "sha256": "3f3871171f55b2b189cef816343c0791b20f251ab6a26f521fab1c6dbd5d7ea8",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.39586755633354187,
+      "range_m": [
+        0.07111719995737076,
+        0.39230895042419434
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.4398956298828125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133076/motion.npz",
+      "sha256": "5d57f6b465550da51b01f977e04705d734995ea4b383c5cbe290c343b3d5c1fc",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3993541896343231,
+      "range_m": [
+        0.030674081295728683,
+        0.3992760181427002
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.719879150390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133077/motion.npz",
+      "sha256": "c0f0e0cdf87ba64b73c4f1fc80d4c304a94bbbee87aaa479c7fbc8bd77aba5e0",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.03709400072693825,
+      "range_m": [
+        0.004771033301949501,
+        0.03700026497244835
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.055221557617188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133078/motion.npz",
+      "sha256": "baf1497988555eab75dde0adb91bb28358275db4da28260178478c407a966200",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.03870917856693268,
+      "range_m": [
+        0.004435050301253796,
+        0.03869079053401947
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 7.3430328369140625,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133079/motion.npz",
+      "sha256": "c90190fd5bebdf1513a22ca01147852944afd6078f6a187a3e55b3f9b5e04cc3",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.039200395345687866,
+      "range_m": [
+        0.004998460412025452,
+        0.03912384808063507
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 8.125244140625,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133080/motion.npz",
+      "sha256": "6cf2aa96536f78687789e026c637b34a164eeaf4893d1b16020754f83e1c7b07",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4108658730983734,
+      "range_m": [
+        0.06359651684761047,
+        0.406291663646698
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 8.700386047363281,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133081/motion.npz",
+      "sha256": "3729c0018709213db27aea3e8d769295322eff4ef135114b6cbca1800169bfeb",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.33807867765426636,
+      "range_m": [
+        0.03107982687652111,
+        0.3378559350967407
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.79644775390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133082/motion.npz",
+      "sha256": "bb65a2e405ed691b5d1505c93b6cfce3ad5fe5378409ecc698aab7939d0b59dc",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.1097884476184845,
+      "range_m": [
+        0.0049035693518817425,
+        0.10983182489871979
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 16.401702880859375,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133083/motion.npz",
+      "sha256": "743872f428374f655736a9178107b7447cbe41a2d6610467e0e8a4a60369e33f",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.12496331334114075,
+      "range_m": [
+        0.013387206010520458,
+        0.12459315359592438
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 15.8355712890625,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133084/motion.npz",
+      "sha256": "03c7d08ffe1b05e396486848554ffd92858a9d46036a07fa76b0c4bfb0c7b9e8",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.08505464345216751,
+      "range_m": [
+        0.004126084037125111,
+        0.0861843079328537
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.701835632324219,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133085/motion.npz",
+      "sha256": "e804129cd2c1f40e833c79d58c1ff4c09eb3bcc0ca4e48b023c9d2e4352fdab1",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.12183681130409241,
+      "range_m": [
+        0.01958581991493702,
+        0.12031275033950806
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 10.620590209960938,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133086/motion.npz",
+      "sha256": "2ff0d682b6bb076dbbad8cbc7657e8e7a1c5317eec0fe4558a6b024d06c184ca",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.6012856960296631,
+      "range_m": [
+        0.18331243097782135,
+        0.6011629700660706
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 9.811233520507812,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133087/motion.npz",
+      "sha256": "7b68e2c6102bb93e45e0540768063ff8ba2493c7884a4af9e68fef08cb45c032",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3334766626358032,
+      "range_m": [
+        0.03740036115050316,
+        0.3326018750667572
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.582046508789062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133088/motion.npz",
+      "sha256": "7b68e2c6102bb93e45e0540768063ff8ba2493c7884a4af9e68fef08cb45c032",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3334766626358032,
+      "range_m": [
+        0.03740036115050316,
+        0.3326018750667572
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.582046508789062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133089/motion.npz",
+      "sha256": "faf68de4b51387d78fe54616f5784b111800566f29d224ffbd8a519234dfc892",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.12673720717430115,
+      "range_m": [
+        0.011451714672148228,
+        0.12656690180301666
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 16.06145477294922,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133090/motion.npz",
+      "sha256": "3729c0018709213db27aea3e8d769295322eff4ef135114b6cbca1800169bfeb",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.33807867765426636,
+      "range_m": [
+        0.03107982687652111,
+        0.3378559350967407
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.79644775390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133091/motion.npz",
+      "sha256": "01335b9bb9117a969588e08967d061a4c62799162d59f04fb25cde92b2f87d1b",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.2005375474691391,
+      "range_m": [
+        0.05598015338182449,
+        0.29311224818229675
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 100.70867919921875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133092/motion.npz",
+      "sha256": "5d57f6b465550da51b01f977e04705d734995ea4b383c5cbe290c343b3d5c1fc",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3993541896343231,
+      "range_m": [
+        0.030674081295728683,
+        0.3992760181427002
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.719879150390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133093/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133094/motion.npz",
+      "sha256": "c4a1864d62c73b80eb357fd3c6e6b43c13838d676a6d5fdf731bed3b8220db54",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.03127051517367363,
+      "range_m": [
+        0.009241733700037003,
+        0.032368287444114685
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 17.847457885742188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133095/motion.npz",
+      "sha256": "f667c65753a7e99bb9c3bef9fee04ecf9bf15e45a34c211a0898e7c779e42698",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.41834062337875366,
+      "range_m": [
+        0.051517266780138016,
+        0.41676536202430725
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 7.309669494628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133096/motion.npz",
+      "sha256": "7b68e2c6102bb93e45e0540768063ff8ba2493c7884a4af9e68fef08cb45c032",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3334766626358032,
+      "range_m": [
+        0.03740036115050316,
+        0.3326018750667572
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.582046508789062,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133097/motion.npz",
+      "sha256": "571168200887e1568f728bc2c293a5f35f3ff42ae91baf27b1e9e53d6252a6ab",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.13359104096889496,
+      "range_m": [
+        0.004747309722006321,
+        0.13364098966121674
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 13.457878112792969,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133098/motion.npz",
+      "sha256": "2fd60aa2c5d003d3e68fc692b04880a3c316b76af07bcfe0e07778ea998cfae5",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 1.5308635234832764,
+      "range_m": [
+        0.3833933174610138,
+        1.5362207889556885
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 15.37260913848877,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133099/motion.npz",
+      "sha256": "59ffb8b801a809c664225a38502b38dd89bf0903894a8ebd9f9a41fd3bde8c4c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4475569725036621,
+      "range_m": [
+        0.015881406143307686,
+        0.44753730297088623
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.1669464111328125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133100/motion.npz",
+      "sha256": "9ef07600403c641fc5a4869b40687c1b967a21fa9e31fd46096f98fb80d5ea29",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.12233459949493408,
+      "range_m": [
+        0.017632780596613884,
+        0.12145347148180008
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 14.840202331542969,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133101/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133102/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133103/motion.npz",
+      "sha256": "ebd9fd1ebe6031173861273df5451891efe8af2cd58b05785de9dc94abbe46d2",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.22870375216007233,
+      "range_m": [
+        0.18283890187740326,
+        0.2352820187807083
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 132.12893676757812,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133104/motion.npz",
+      "sha256": "ee4d17b93ea060e2915088db029e10f9fa1cef9c085892afcd1d592455df6caa",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3158811926841736,
+      "range_m": [
+        0.03328871726989746,
+        0.31751516461372375
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.575874328613281,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133105/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133106/motion.npz",
+      "sha256": "f19c2a994e6203034186838c6f183d9e7fffec0ad42eb67c4de74653536eea77",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.40418022871017456,
+      "range_m": [
+        0.029919112101197243,
+        0.40417760610580444
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 5.8185577392578125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133107/motion.npz",
+      "sha256": "a6c9e43f758f2f8bc54d16f7149e81afcfb016eaa6b54fc4ca0e11e28bee7b9c",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.3088876008987427,
+      "range_m": [
+        0.027546264231204987,
+        0.3113100528717041
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.9873046875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133108/motion.npz",
+      "sha256": "5d57f6b465550da51b01f977e04705d734995ea4b383c5cbe290c343b3d5c1fc",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3993541896343231,
+      "range_m": [
+        0.030674081295728683,
+        0.3992760181427002
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 4.719879150390625,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133109/motion.npz",
+      "sha256": "70df38d38f444f844ac89e0a551a7610900233adcf21df46af64c2fc36cdd9b0",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4057006537914276,
+      "range_m": [
+        0.4364030361175537,
+        0.2590956687927246
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 18.652023315429688,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133110/motion.npz",
+      "sha256": "41b35b78db21bd40a85fd945f2e8b522f942b544f5d4dbbbfbe14515a6fc8592",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1347828060388565,
+      "range_m": [
+        0.014539061114192009,
+        0.17921875417232513
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 24.472328186035156,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133111/motion.npz",
+      "sha256": "60b6a47ce2b349056f4bcc6e772b7e50a5bdb5dafe12c439e37f54f041f12cf6",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.20379765331745148,
+      "range_m": [
+        0.06081511825323105,
+        0.28444617986679077
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 23.20819091796875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133112/motion.npz",
+      "sha256": "4ecfe3382e7115c41fb39132bfd418cbfe00586b747354a20a1d792ebc209931",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 2.9176673889160156,
+      "range_m": [
+        0.32083189487457275,
+        2.9036388397216797
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 18.02992057800293,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133113/motion.npz",
+      "sha256": "c4a1864d62c73b80eb357fd3c6e6b43c13838d676a6d5fdf731bed3b8220db54",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.03127051517367363,
+      "range_m": [
+        0.009241733700037003,
+        0.032368287444114685
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 17.847457885742188,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133114/motion.npz",
+      "sha256": "3f3871171f55b2b189cef816343c0791b20f251ab6a26f521fab1c6dbd5d7ea8",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.39586755633354187,
+      "range_m": [
+        0.07111719995737076,
+        0.39230895042419434
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.4398956298828125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133115/motion.npz",
+      "sha256": "da1902402a54df441e6909687bcb82b176643c3cc4426b1ae8a32fbb842ff2cb",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.11288676410913467,
+      "range_m": [
+        0.020630380138754845,
+        0.11388633400201797
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.1282806396484375,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133116/motion.npz",
+      "sha256": "ebbc1f95a42ddf96efd10c4c7e7683a35b517c6ce5ea27002afa3d8010de0c22",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.39316123723983765,
+      "range_m": [
+        0.05104856565594673,
+        0.3992828130722046
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 1.9810028076171875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133117/motion.npz",
+      "sha256": "4f6fa402fa8d92f3c70d3f2c1db80d0ab3502e79bc87aecb7da7d7a93d575e91",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.11564173549413681,
+      "range_m": [
+        0.03113928809762001,
+        0.11459822952747345
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 20.415985107421875,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133118/motion.npz",
+      "sha256": "418e4c22f0abdc09210c02ae2a4bcfa32899d9a7ae1206113e1a47c417c146b5",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.1212153285741806,
+      "range_m": [
+        0.013550628907978535,
+        0.12081337720155716
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 15.571800231933594,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133119/motion.npz",
+      "sha256": "3f3871171f55b2b189cef816343c0791b20f251ab6a26f521fab1c6dbd5d7ea8",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.39586755633354187,
+      "range_m": [
+        0.07111719995737076,
+        0.39230895042419434
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 6.4398956298828125,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133120/motion.npz",
+      "sha256": "e6a1b2dd58ec30883354a29122fbd8a3e5cdbffa66f3797f68d2158c848076f6",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 0.982817530632019,
+      "range_m": [
+        0.11975828558206558,
+        1.0706419944763184
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 54.3210334777832,
+      "action_pass": true,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133121/motion.npz",
+      "sha256": "dde60e42c2e7468b03d8079d9a49f4e2927df511444dc13803841922720f0df8",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.1334439367055893,
+      "range_m": [
+        0.018921557813882828,
+        0.17880603671073914
+      ],
+      "bend_cycles": 1,
+      "peak_bilateral_excursion_deg": 15.968635559082031,
+      "action_pass": false,
+      "in_place": true
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133122/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133123/motion.npz",
+      "sha256": "6e3d4f1e0fc44939d51b4b12492dca26d95ab70c621a44b32e5ef7e659ae8698",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 1.4135332107543945,
+      "range_m": [
+        1.0672050714492798,
+        1.0324687957763672
+      ],
+      "bend_cycles": 2,
+      "peak_bilateral_excursion_deg": 29.838836669921875,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133124/motion.npz",
+      "sha256": "cd05807618c95abff6f08e02dc511822e415c9e05a309af0656f1454d89054b3",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 3.3158152103424072,
+      "range_m": [
+        0.26522478461265564,
+        3.3087925910949707
+      ],
+      "bend_cycles": 4,
+      "peak_bilateral_excursion_deg": 27.343578338623047,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133125/motion.npz",
+      "sha256": "c21ee74a28c793b43f98301baa0e47bbec514094ba0b822c4a18cc3a81e3924c",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.3101006746292114,
+      "range_m": [
+        0.03786563500761986,
+        0.31149011850357056
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 11.405372619628906,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133126/motion.npz",
+      "sha256": "6cf2aa96536f78687789e026c637b34a164eeaf4893d1b16020754f83e1c7b07",
+      "released": false,
+      "duplicate": true,
+      "displacement_m": 0.4108658730983734,
+      "range_m": [
+        0.06359651684761047,
+        0.406291663646698
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 8.700386047363281,
+      "action_pass": false,
+      "in_place": false
+    },
+    {
+      "path": "knee-dip-sources/knee-bend/261133127/motion.npz",
+      "sha256": "ac135a16cd437c7beb5723c2de1e54f690329c5e2717ab0f1ab7b8e61d4bff4f",
+      "released": false,
+      "duplicate": false,
+      "displacement_m": 1.0392720699310303,
+      "range_m": [
+        0.6948058009147644,
+        0.773922324180603
+      ],
+      "bend_cycles": 0,
+      "peak_bilateral_excursion_deg": 7.802772521972656,
+      "action_pass": false,
+      "in_place": false
+    }
+  ]
+}

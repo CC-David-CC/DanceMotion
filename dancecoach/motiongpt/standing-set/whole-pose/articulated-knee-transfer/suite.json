@@ -1,0 +1,167 @@
+[
+  {
+    "skill": "stand",
+    "build": "baseline",
+    "peak_cm": 0.07070486482352871,
+    "final_cm": 0.03227116428512999,
+    "source_peak_cm": 70.49221048489656,
+    "supported": 9600,
+    "steps": 9600,
+    "pose_violations": {},
+    "passed": false
+  },
+  {
+    "skill": "stand",
+    "build": "small",
+    "peak_cm": 0.0740960093706941,
+    "final_cm": 0.03194777082346799,
+    "source_peak_cm": 64.46846664667147,
+    "supported": 9600,
+    "steps": 9600,
+    "pose_violations": {},
+    "passed": false
+  },
+  {
+    "skill": "stand",
+    "build": "large",
+    "peak_cm": 0.06851431269115066,
+    "final_cm": 0.028636695362072966,
+    "source_peak_cm": 80.50725626632106,
+    "supported": 9600,
+    "steps": 9600,
+    "pose_violations": {},
+    "passed": false
+  },
+  {
+    "skill": "raise-left",
+    "build": "baseline",
+    "peak_cm": 0.8040182792468968,
+    "final_cm": 0.09840907665285255,
+    "source_peak_cm": 12.982506349915212,
+    "supported": 3400,
+    "steps": 3400,
+    "pose_violations": {},
+    "passed": true
+  },
+  {
+    "skill": "raise-left",
+    "build": "small",
+    "peak_cm": 0.7919764686405898,
+    "final_cm": 0.07978225708910763,
+    "source_peak_cm": 11.453151779401535,
+    "supported": 3400,
+    "steps": 3400,
+    "pose_violations": {},
+    "passed": true
+  },
+  {
+    "skill": "raise-left",
+    "build": "large",
+    "peak_cm": 0.8812011049510362,
+    "final_cm": 0.12564451155203904,
+    "source_peak_cm": 14.856683657098976,
+    "supported": 3400,
+    "steps": 3400,
+    "pose_violations": {},
+    "passed": true
+  },
+  {
+    "skill": "raise-right",
+    "build": "baseline",
+    "peak_cm": 0.27955657812917956,
+    "final_cm": 0.048382984901750935,
+    "source_peak_cm": 16.950610975353637,
+    "supported": 5400,
+    "steps": 5400,
+    "pose_violations": {},
+    "passed": true
+  },
+  {
+    "skill": "raise-right",
+    "build": "small",
+    "peak_cm": 0.2650454217149532,
+    "final_cm": 0.04948820378472146,
+    "source_peak_cm": 15.082414878930726,
+    "supported": 5400,
+    "steps": 5400,
+    "pose_violations": {},
+    "passed": true
+  },
+  {
+    "skill": "raise-right",
+    "build": "large",
+    "peak_cm": 0.3428579042901262,
+    "final_cm": 0.04967095129756715,
+    "source_peak_cm": 19.58506180671942,
+    "supported": 5400,
+    "steps": 5400,
+    "pose_violations": {},
+    "passed": true
+  },
+  {
+    "skill": "right-wave",
+    "build": "baseline",
+    "peak_cm": 0.7432812491292623,
+    "final_cm": 0.058501306165160985,
+    "source_peak_cm": 28.222814425334285,
+    "supported": 10500,
+    "steps": 10500,
+    "pose_violations": {},
+    "passed": true
+  },
+  {
+    "skill": "right-wave",
+    "build": "small",
+    "peak_cm": 0.643291418379724,
+    "final_cm": 0.054338540016138054,
+    "source_peak_cm": 24.645344822369225,
+    "supported": 10500,
+    "steps": 10500,
+    "pose_violations": {},
+    "passed": true
+  },
+  {
+    "skill": "right-wave",
+    "build": "large",
+    "peak_cm": 0.8504417741915963,
+    "final_cm": 0.07054304587400964,
+    "source_peak_cm": 31.875666718763352,
+    "supported": 10500,
+    "steps": 10500,
+    "pose_violations": {},
+    "passed": true
+  },
+  {
+    "skill": "open-arms",
+    "build": "baseline",
+    "peak_cm": 0.3982793426806175,
+    "final_cm": 0.059057553844641106,
+    "source_peak_cm": 39.958246044163324,
+    "supported": 11500,
+    "steps": 11500,
+    "pose_violations": {},
+    "passed": true
+  },
+  {
+    "skill": "open-arms",
+    "build": "small",
+    "peak_cm": 0.4515755918472612,
+    "final_cm": 0.056008216793563624,
+    "source_peak_cm": 33.491825388313906,
+    "supported": 11500,
+    "steps": 11500,
+    "pose_violations": {},
+    "passed": true
+  },
+  {
+    "skill": "open-arms",
+    "build": "large",
+    "peak_cm": 0.41100977331009325,
+    "final_cm": 0.0651984014177171,
+    "source_peak_cm": 44.95440495525152,
+    "supported": 11500,
+    "steps": 11500,
+    "pose_violations": {},
+    "passed": true
+  }
+]

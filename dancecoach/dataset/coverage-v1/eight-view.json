@@ -1,0 +1,41 @@
+[
+  {
+    "shard": "raise-right-261127032-baseline-eight",
+    "split": "train",
+    "skill": "raise-right",
+    "seed": 261127032,
+    "prompt": "Generate motion: Standing in place, slowly lift the right hand high above the right shoulder and lower it to the hip.",
+    "build": "baseline",
+    "group": "f242139d98ca23fa955ffe1b967d3deb7ab271faa624b4db5c7f21e06b0894ab",
+    "path_seed": 0,
+    "trial": "dancecoach/motiongpt/standing-set/phrase-bank-261126/raise-right/physics/261127032/raise-right/baseline",
+    "frames": 221,
+    "views": 8
+  },
+  {
+    "shard": "raise-right-261127033-baseline-eight",
+    "split": "development",
+    "skill": "raise-right",
+    "seed": 261127033,
+    "prompt": "Generate motion: Standing in place, slowly lift the right hand high above the right shoulder and lower it to the hip.",
+    "build": "baseline",
+    "group": "e06166257d8c119046d782ca552c6044026373d189c17b5409d43663f455903b",
+    "path_seed": 0,
+    "trial": "dancecoach/motiongpt/standing-set/phrase-bank-261126/raise-right/physics/261127033/raise-right/baseline",
+    "frames": 211,
+    "views": 8
+  },
+  {
+    "shard": "raise-right-261127034-baseline-eight",
+    "split": "test",
+    "skill": "raise-right",
+    "seed": 261127034,
+    "prompt": "Generate motion: Standing in place, slowly lift the right hand high above the right shoulder and lower it to the hip.",
+    "build": "baseline",
+    "group": "8d07ed2e419aeec8217d8fdcb4f196563186e1829741d79b65f693e3d65ea9ae",
+    "path_seed": 0,
+    "trial": "dancecoach/motiongpt/standing-set/phrase-bank-261126/raise-right/physics/261127034/raise-right/baseline",
+    "frames": 231,
+    "views": 8
+  }
+]

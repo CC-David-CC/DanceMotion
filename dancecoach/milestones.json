@@ -1,0 +1,325 @@
+{
+  "parent_state": "active",
+  "route_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "available": [
+    0,
+    1,
+    2
+  ],
+  "children": [
+    {
+      "page": 0,
+      "state": "available",
+      "requires": [
+        "deployed index",
+        "browser navigation check"
+      ],
+      "evidence": [
+        "evidence/test_reference.py",
+        "evidence/reference-browser.json"
+      ]
+    },
+    {
+      "page": 1,
+      "state": "available",
+      "evidence": [
+        "fixtures/phrase-v2/performance.mp4",
+        "fixtures/phrase-v2/reference.json",
+        "fixtures/phrase-v2/frames.json",
+        "fixtures/phrase-v2/build.py",
+        "evidence/test_reference.py",
+        "evidence/reference-browser.json"
+      ],
+      "requires": [
+        "reference retrieval",
+        "model-backed follow-ups",
+        "persistent session context",
+        "deployed browser seek and abstention checks"
+      ],
+      "performance_upgrade": {
+        "state": "pending",
+        "current": "phrase-v2 authored kinematics",
+        "required": "Kimodo target tracked by actuated MuJoCo, render measured actual states",
+        "dependency": "Authorized Meta-Llama-3-8B-Instruct model access for llm-60; unauthenticated weight repository returned HTTP 401",
+        "motiongpt_trial": {
+          "status": "bilateral arm elevation tracked under gravity; whole-body step pending",
+          "evidence": "motiongpt/arm-trial/report.json"
+        }
+      }
+    },
+    {
+      "page": 2,
+      "state": "available",
+      "gate": "isolated RGB observer with predictions and answers frozen before scoring",
+      "evidence": [
+        "observer/run.sh",
+        "evidence/observations.json",
+        "evidence/camera-freeze.sha256",
+        "evidence/camera-answers.json",
+        "evidence/camera-comparison.json",
+        "evidence/test_camera.py",
+        "evidence/camera-browser.json"
+      ]
+    },
+    {
+      "page": 3,
+      "state": "in_progress",
+      "gate": "physical phone local draft and explicit private submission",
+      "evidence": [
+        "site/3/record.js",
+        "evidence/test_local_take.py",
+        "evidence/test_private_take.py",
+        "evidence/private-browser.json",
+        "evidence/test_submitted_replay.py",
+        "evidence/submitted-replay-browser.json",
+        "evidence/submit-retry-browser.json",
+        "takes_api.py",
+        "evidence/phone-page3.json",
+        "evidence/recorder-interruption-browser.json",
+        "evidence/imported-take-browser.json",
+        "dataset/phone-pilot/synthetic-wave-raise/verification.json",
+        "dataset/phone-pilot/visible-cue-rehearsal/verification.json",
+        "dataset/phone-pilot/browser-camera-rehearsal/verification.json",
+        "dataset/phone-pilot/browser-camera-rehearsal/action-review-check/verification.json",
+        "dataset/phone-pilot/browser-camera-rehearsal/laptop-intake-verification.json"
+      ],
+      "pending": [
+        "interruption and submitted-copy replay confirmation on a physical phone",
+        "existing Files storage integration"
+      ]
+    },
+    {
+      "page": 4,
+      "state": "live_browser_verified_recorded_exercise",
+      "gate": "owner retrieves and discusses actual recorded take",
+      "evidence": [
+        "evidence/test_personal_take.py",
+        "evidence/page4/live-browser.json",
+        "evidence/page4/requested-retry-browser.json",
+        "evidence/imported-take-browser.json",
+        "evidence/page4/private-raises-browser.json",
+        "evidence/page4/laptop-handoff-browser.json",
+        "evidence/page4/empty-take-browser.json",
+        "evidence/page4/two-pose-take-browser.json",
+        "evidence/page4/private-follow-browser.json",
+        "evidence/page4/private-crossing-follow.json",
+        "evidence/page4/private-crossing-correction.json"
+      ],
+      "pending": [
+        "real phone dancer evaluation"
+      ]
+    },
+    {
+      "page": 5,
+      "state": "live_browser_verified_synthetic_phrase",
+      "gate": "two repetitions compared with declared anchors and units",
+      "evidence": [
+        "site/5/comparison.json",
+        "observer/compare_rises.py",
+        "evidence/comparison-browser.json",
+        "evidence/test_comparison.py"
+      ]
+    },
+    {
+      "page": 6,
+      "state": "public_partial_preview",
+      "gate": "complete Kimodo outputs, representation switch, independent dynamic qualification",
+      "evidence": [
+        "evidence/test_lab_switch.py",
+        "evidence/page6/run-leap/verification.json",
+        "evidence/page6/reach-followup-browser.json",
+        "evidence/kimodo/walk-turn/capture-check.json",
+        "evidence/kimodo/walk-turn/actuated-results.json",
+        "evidence/kimodo/walk-turn/actuated-browser.json",
+        "evidence/kimodo/walk-turn/viewer-browser.json",
+        "site/6/report.json",
+        "dataset/coverage-v1/balance-pilot/dart-refined-matrix.json",
+        "dataset/coverage-v1/balance-pilot/dart-basic-65-sweep-left/double-support-whole-body-arm-detail-smooth1-arm-start0.65-native-pressure/raise-left/mri-large/three-ms-study/comparison.json",
+        "dataset/coverage-v1/balance-pilot/dip-full-body-comparison.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-65ec9eae8188a3542f56/model-replay.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-65ec9eae8188a3542f56/physics/donor-effort-all-sources.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-65ec9eae8188a3542f56/physics/selected-corrected-500us.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-65ec9eae8188a3542f56/physics/family-feedback/minimax/native-fit-check.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-65ec9eae8188a3542f56/physics/same-generated-balance.mp4",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-e638a1dadde843954a19/physics/starting-hold.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-e638a1dadde843954a19/physics/contact-guide-comparison-diagnosis.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-e638a1dadde843954a19/physics/contact-guide-support-fit-500us.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-e638a1dadde843954a19/physics/large-rig-balance.mp4",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-e638a1dadde843954a19/physics/contact-guide-comparison.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-e638a1dadde843954a19/physics/front-side.mp4",
+        "dataset/coverage-v1/balance-pilot/dart-refined-camera-loads.json",
+        "dataset/coverage-v1/balance-pilot/dart-rig-skin-preflight.json",
+        "dataset/coverage-v1/balance-pilot/dart-rig-skin-captures.json",
+        "dataset/coverage-v1/balance-pilot/dart-rig-skin-storage.json",
+        "dataset/coverage-v1/balance-pilot/dart-rig-skin-wrist-check.json",
+        "dataset/coverage-v1/balance-pilot/dart-rig-skin-surface-check.json",
+        "dataset/coverage-v1/balance-pilot/dart-rig-skin-native-reader.json",
+        "dataset/coverage-v1/balance-pilot/dart-rig-skin-replays/browser-check.json",
+        "dataset/coverage-v1/balance-pilot/dart-rig-skin-replays/index.html",
+        "dataset/coverage-v1/balance-pilot/dart-mass-study/261140077/500us/nominal-comparison.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-5a0bacb06e4816259c10/request.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-5a0bacb06e4816259c10/model-replay.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-5a0bacb06e4816259c10/physics/controller-matrix.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-5a0bacb06e4816259c10/physics/qualified-1ms-500us.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-5a0bacb06e4816259c10/physics/qualified-1ms-500us-budgets.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-5a0bacb06e4816259c10/physics/qualified-1ms-500us-261140052-2-mri-large-250us.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-5a0bacb06e4816259c10/physics/qualified-1ms-500us-3ms-study.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-5a0bacb06e4816259c10/development-captures/inventory.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-5a0bacb06e4816259c10/development-captures/index.html",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-5a0bacb06e4816259c10/development-captures/review.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-5a0bacb06e4816259c10/development-captures/browser-check.json",
+        "dataset/coverage-v1/balance-pilot/right-transfer-261140081/protocol.json",
+        "dataset/coverage-v1/balance-pilot/right-transfer-261140081/results.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-cd233e7b2122103aa835/physics/family-261140081-1-repeat0.15-tilt13.5-shared-shoes-installed.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-cd233e7b2122103aa835/physics/261140081-1-landing-0.012.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-cd233e7b2122103aa835/development-captures/index.html",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-cd233e7b2122103aa835/development-captures/full-reader-check.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-1c98da591c65f54267c9/physics/family-261140081-1-repeat0.15-tilt13.5-shared-shoes-installed.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-1c98da591c65f54267c9/physics/frozen-mass-comparison.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-1c98da591c65f54267c9/capture-reports/inventory.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-1c98da591c65f54267c9/capture-reports/full-reader-check.json",
+        "dataset/coverage-v1/balance-pilot/dip-groups/opposite-balances/group-check.json",
+        "dataset/coverage-v1/balance-pilot/dip-groups/opposite-balances/opposite-balances.mp4",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/direction-screens.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-1c98da591c65f54267c9/capture-reports/archive.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/foot-paths/all-rig-reach.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/foot-paths/joint-results.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/foot-paths/selected-tracking.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/foot-paths/target-and-execution.mp4",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/foot-paths/source-planner-results.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/foot-paths/source-pressure-audit.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/foot-paths/start-matrix-results.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/foot-paths/start-native-recheck.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/foot-paths/bounded-start-results.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/foot-paths/bounded-start-replay.mp4",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/comparison-inputs.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/comparison-results.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/swing-roll-results.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/public-browser-check.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/forward-refined/dip-prompt-2c78e1537f3366ba6be0/forward-feedback-check.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/forward-conservation.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/forward-half-step.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/forward-reinstalled/dip-prompt-9f533494f4bf7538a704/three-rig-physics.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/forward-reinstalled/dip-prompt-9f533494f4bf7538a704/physics/qualified-corrected-conservation.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/forward-reinstalled/dip-prompt-9f533494f4bf7538a704/physics/qualified-corrected-3ms-study.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/forward-reinstalled/dip-prompt-9f533494f4bf7538a704/physics/qualified-corrected-250us.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/forward-reinstalled/dip-prompt-9f533494f4bf7538a704/development-captures/inventory.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/forward-reinstalled/dip-prompt-9f533494f4bf7538a704/development-captures/llm-49-archive-check.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/forward-reinstalled/dip-prompt-9f533494f4bf7538a704/development-captures/public-browser-check.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/forward-refined/dip-prompt-2c78e1537f3366ba6be0/peak-start-results.json",
+        "dataset/coverage-v1/balance-pilot/direction-transfer-261140086/foot-paths/outward/dip-prompt-06445d548fe08bc0c28e/physics-checked-start/verification.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-e1e78c27aedb0ff36641/physics/261140081-1-forefoot-placement.json",
+        "dataset/coverage-v1/balance-pilot/right-transfer-261140081/guide-replay-audit.json",
+        "dataset/coverage-v1/balance-pilot/right-transfer-261140081/right-balance-review.mp4",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-e1e78c27aedb0ff36641/physics/261140081-1-forefoot.json",
+        "dataset/coverage-v1/balance-pilot/dip-prompt-5a0bacb06e4816259c10/development-captures/full-reader-check.json"
+      ],
+      "pending": [
+        "complete pilot",
+        "known room with turn and crossed limbs",
+        "successful actuated qualification"
+      ]
+    },
+    {
+      "page": 7,
+      "state": "public_reference_preview",
+      "gate": "multi-dancer tracking, clarification and correction",
+      "evidence": [
+        "evidence/page7/right-leg-views.json",
+        "evidence/page7/chat-browser.json",
+        "dataset/coverage-v1/balance-pilot/dart-groups/comparison.json"
+      ],
+      "pending": [
+        "RGB identity recovery",
+        "ambiguity and persistent correction evaluation"
+      ]
+    },
+    {
+      "page": 8,
+      "state": "public_marked_room_replay_preview",
+      "gate": "synchronized recovered room, camera and dancer trajectories",
+      "evidence": [
+        "evidence/page8/replay-browser.json",
+        "evidence/page8/room-evaluation.json",
+        "observer/recover_marked_room.py",
+        "observer/track_in_marked_room.py"
+      ],
+      "pending": [
+        "room appearance reconstruction",
+        "real-room evaluation"
+      ]
+    },
+    {
+      "page": 9,
+      "state": "public_incremental_replay_preview",
+      "evidence": [
+        "evidence/page10/window-raises-browser.json",
+        "evidence/page10/saved-marked-repetitions-browser.json",
+        "evidence/page10/single-mark-replay-browser.json",
+        "evidence/page9/public-jacks-browser.json",
+        "evidence/page9/recorded-jacks.json",
+        "evidence/page9/recorded-jacks-chat.json",
+        "evidence/page9/recorded-jacks-gap-chat.json",
+        "evidence/page9/live-pose-browser.json",
+        "evidence/page9/live-cameras-browser.json",
+        "evidence/page9/replay-chat-browser.json",
+        "evidence/page9/test_replay_chat.py",
+        "evidence/page9/stereo-wrist/depth-chat-browser.json",
+        "evidence/page9/stereo-wrist/aligned-depth-chat-browser.json",
+        "evidence/page9/stereo-wrist/reach-size-check.json",
+        "evidence/page9/reference-reload-browser.json",
+        "evidence/page9/screen-lock-browser.json"
+      ],
+      "pending": [
+        "physical phone capture validation",
+        "live conversation over a physically captured rehearsal",
+        "real-room freshness and conversational evaluation"
+      ],
+      "gate": "live and retrospective chat with separate freshness and response latency"
+    },
+    {
+      "page": 10,
+      "state": "public_rehearsal_setup_preview",
+      "setup_evidence": "evidence/page10/setup-browser.json",
+      "review_page": "site/10/review/index.html",
+      "component_evidence": [
+        "evidence/page10/peak-timing-browser.json",
+        "evidence/page10/review-coverage-browser.json",
+        "evidence/page10/independent-boundaries-browser.json",
+        "evidence/page9/two-camera-timing-browser.json",
+        "evidence/page9/interval-timing-browser.json",
+        "evidence/page9/retry-browser.json",
+        "evidence/page9/interval-browser.json",
+        "evidence/page10/simulated-corrected-two-camera-performance-browser.json",
+        "evidence/page10/simulated-corrected-saved-replay-browser.json",
+        "evidence/page10/companion-chat-browser.json",
+        "evidence/page10/setup-export-browser.json",
+        "evidence/page10/threshold-range-browser.json",
+        "evidence/page10/marked-repetitions-browser.json",
+        "evidence/page10/window-raises-browser.json",
+        "evidence/page10/saved-marked-repetitions-browser.json",
+        "evidence/page10/single-mark-replay-browser.json"
+      ],
+      "evaluation_protocol": "evidence/page10/rehearsal-v1.json",
+      "two_phone_evaluation_protocol": "evidence/page10/rehearsal-v2.json",
+      "pending": [
+        "reviewer-scored feedback",
+        "interval-level comparison and identity correction",
+        "integrated real-room rehearsal"
+      ],
+      "gate": "integrated real-room rehearsal assessed against frozen reviewer rubric"
+    }
+  ]
+}

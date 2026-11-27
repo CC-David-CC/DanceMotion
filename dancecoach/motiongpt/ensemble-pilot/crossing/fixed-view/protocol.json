@@ -1,0 +1,1 @@
+{"max_gap_s":0.4,"max_motion_torsos_per_s":2,"position_slack_torsos":0.30,"ambiguity_margin_torsos":0.10,"stereo_center_slack_m":0.2,"stereo_speed_m_s":1.5,"anchor":"Must first have a confirmed stereo observation. Track IDs are local to this observer. Fixed-view continuation emits only a 2D observation. Missing frames emit nothing."}

@@ -1,0 +1,17 @@
+{
+  "ordered_skills": [
+    {"id":"stand","requires":[],"measure":"Feet carry weight throughout; pelvis stays within 0.15 m of initial horizontal position."},
+    {"id":"raise-right","requires":["stand"],"measure":"Right wrist rises above shoulder then lowers; left wrist stays below shoulder."},
+    {"id":"raise-left","requires":["stand"],"measure":"Left wrist rises above shoulder then lowers; right wrist stays below shoulder."},
+    {"id":"open-arms","requires":["raise-left","raise-right"],"measure":"Both wrists move outward from their shoulders along the initial hip axis and return."},
+    {"id":"right-wave","requires":["raise-right"],"measure":"Use the existing two-wave count and standing-support screen.","role":"reserved regression clip already inspected during development"},
+    {"id":"weight-shift","requires":["stand"],"measure":"Transfer sole load to the requested side and return to stable double support."},
+    {"id":"one-step","requires":["weight-shift"],"measure":"Lift, advance, land and support weight on the requested foot."},
+    {"id":"walk","requires":["one-step"],"measure":"Alternate landed steps with sustained forward travel."},
+    {"id": "one-leg-balance", "requires": ["walk", "open-arms", "right-wave"], "measure": "Test each side. Lift the free foot at least 3 cm, hold for two continuous seconds with only the stance sole supporting the body and at most 2 cm stance-foot slip, then recover double support."},
+    {"id": "demi-plie", "requires": ["one-leg-balance"], "measure": "From parallel stance, bend both knees, lower the pelvis and extend to standing once. Verify knee angles, pelvis height and continuous heel contact."},
+    {"id": "step-touch", "requires": ["one-leg-balance"], "measure": "Step right, touch left, step left, touch right on four supplied cues. Verify side, contact order and load transfers."},
+    {"id": "basic-dance-phrase", "requires": ["demi-plie", "step-touch"], "measure": "Perform the four-count step-touch followed by one demi-plié and recovery. Freeze cue offsets and timing tolerances before testing. Score each event and verify two synchronized calibrated Blender views of the realized trajectory."}
+  ],
+  "promotion":"Run source semantics and free-root dynamics checks separately. Require both before rendering a positive action example. Retain attempts with failed checks and measured failure intervals. Keep all views and scene derivatives of a performance in one data split."
+}

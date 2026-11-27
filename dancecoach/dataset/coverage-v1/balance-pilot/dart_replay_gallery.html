@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DanceCoach · Basic motion replays</title>
+<style>
+:root{color-scheme:dark;font:16px/1.5 "Source Sans 3",system-ui,sans-serif;background:#10181c;color:#edf3f0}body{max-width:1152px;margin:auto;padding:clamp(.7rem,3vw,2rem)}main{min-width:0}h1{font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.15;margin:.2em 0 .55em}h2{font-size:1.18rem}p{margin:.45em 0}video{display:block;width:100%;aspect-ratio:1152/684;background:#162025;margin:1rem 0;border-radius:.3rem}label{margin-right:1rem}select,button{font:inherit;color:inherit;background:#263c41;border:1px solid #627d7c;border-radius:.25rem;padding:.25rem .55rem}button{cursor:pointer}a{color:#9adee0}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;border-bottom:1px solid #385056;padding:.45rem}th{color:#b6cccd}#metrics{overflow-x:auto}.small{color:#b5c7c8}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #ffbe64}footer{margin-top:1.5rem}@media(max-width:600px){th,td{padding:.25rem;font-size:.92rem}}
+</style>
+<main><h1>Basic motions across three adult rigs</h1>
+<label>Motion <select id="choice"><!--CHOICES--></select></label><label><input type="checkbox" id="loop" checked> Loop playback</label>
+<p id="prompt"></p>
+<video id="movie" controls loop playsinline preload="metadata" aria-label="Synchronized fixed and moving views across three rigs"></video>
+<p class="small">The orange rings mark the two registered DART wrist targets. The cyan dots mark the actuated MuJoCo wrist centers. Each column follows one dancer at 50 frames per second.</p>
+<h2>Measured performance</h2><p class="small">Errors use all 20 joint centers at every 0.5 ms physics step. <span id="peak-note">The peak buttons seek to the corresponding camera frames.</span></p>
+<div id="metrics"><table><thead><tr><th>Rig</th><th>Largest joint error</th><th>Final pose error</th><th id="metric-name" hidden></th></tr></thead><tbody id="rows"></tbody></table></div>
+<footer><a href="crown-comparison.png">Inspect the skin correction</a> · <a href="wrist-camera-pair.png">Inspect the first surface seen by two cameras</a> · <a id="download" download>Download this replay</a></footer>
+</main><script type="application/json" id="records"><!--DATA--></script>
+<script>
+const records=JSON.parse(document.querySelector("#records").textContent);
+const choice=document.querySelector("#choice"),movie=document.querySelector("#movie");
+function show(){
+  const row=records[choice.value];
+  const resume=!movie.paused;
+  movie.pause();movie.src=row.movie;movie.load();
+  if(resume)movie.play().catch(()=>{});
+  document.querySelector("#download").href=row.movie;
+  document.querySelector("#prompt").textContent="Written request · "+row.prompt;
+  const label=document.querySelector("#metric-name");
+  document.querySelector("#peak-note").hidden=!row.rigs[0].label;
+  label.hidden=!row.rigs[0].label;label.textContent=row.rigs[0].label||"";
+  const body=document.querySelector("#rows");body.replaceChildren();
+  for(const rig of row.rigs){
+    const tr=body.insertRow();
+    for(const text of [rig.rig,rig.peak_mm.toFixed(2)+" mm",rig.final_mm.toFixed(2)+" mm"]){tr.insertCell().textContent=text;}
+    if(rig.label){
+      const jump=document.createElement("button");
+      jump.textContent=rig.max_cm.toFixed(1)+" cm · "+rig.time_s.toFixed(2)+" s";
+      jump.setAttribute("aria-label","Seek to peak for "+rig.rig+" rig");
+      jump.onclick=()=>{movie.pause();movie.currentTime=rig.time_s;};
+      tr.insertCell().append(jump);
+    }
+  }
+}
+function fromHash(){
+  const id=location.hash.slice(1);
+  choice.value=Object.hasOwn(records,id)?id:"raise-left";show();
+}
+choice.onchange=()=>{location.hash=choice.value;};
+document.querySelector("#loop").onchange=e=>{movie.loop=e.target.checked;};
+window.addEventListener("hashchange",fromHash);fromHash();
+</script></html>

@@ -1,0 +1,17 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),api=require('./review.js');
+const samples={a:{},b:{}}, view=(camera,oid,a,b)=>({camera_id:camera,observation_id:oid,surface_samples:{a:{state:a},b:{state:b}}});
+const A=view('mobile','oa','occluded_other_dancer','exposed_sample'),B=view('fixed','ob','exposed_sample','occluded_same_part');
+const frame={views:[A,B]};
+test('one real view',()=>assert.deepEqual(api.select(frame,['mobile'],false),[A]));
+test('reverse display only',()=>assert.deepEqual(api.select(frame,['mobile','fixed'],true),[B,A]));
+test('duplicate rejected',()=>assert.throws(()=>api.select(frame,['mobile','mobile'])));
+test('unknown rejected',()=>assert.throws(()=>api.select(frame,['foreign'])));
+test('empty has no substitute',()=>assert.deepEqual(api.select(frame,[]),[]));
+test('empty has no exposure',()=>assert.deepEqual(api.coverage(samples,[]),{a:[],b:[]}));
+test('blocked mobile is not exposed',()=>assert.deepEqual(api.coverage(samples,[A]),{a:[],b:['mobile']}));
+test('complementary evidence kept per camera',()=>assert.deepEqual(api.coverage(samples,[A,B]),{a:['fixed'],b:['mobile']}));
+test('ordering invariant',()=>assert.deepEqual(api.coverage(samples,[A,B]),api.coverage(samples,[B,A])));
+test('unresolved not exposed',()=>assert.deepEqual(api.coverage(samples,[view('x','x','boundary_unresolved','outside_camera_domain')]),{a:[],b:[]}));
+test('missing sample rejected',()=>assert.throws(()=>api.coverage({z:{}},[A])));
+test('inputs not mutated',()=>{const before=JSON.stringify(frame);api.select(frame,['mobile','fixed'],true);api.coverage(samples,[A,B]);assert.equal(JSON.stringify(frame),before);});

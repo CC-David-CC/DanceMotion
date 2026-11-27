@@ -1,0 +1,32 @@
+[
+  {
+    "shard": "balance-pilot/direction-transfer-261140086/weight-shift/forward-reinstalled/dip-prompt-9f533494f4bf7538a704/double-forward-constrained-poses/camera-captures/small",
+    "packed": "coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/forward-reinstalled/dip-prompt-9f533494f4bf7538a704/double-forward-constrained-poses/camera-captures/small/training.npz",
+    "group": "e61a5e2bcbf6dba9f597c1cc028cde15451f41bbefe87bf0dc52c290294e1671",
+    "build": "small",
+    "skill": "two forward left-foot lifts",
+    "split": "development",
+    "views": 8,
+    "joint_view_labels": true,
+    "support_windows": true,
+    "pack_sha256": "5e61bc639cacfe29307dbc624cc42dc7752f5ff8911f64ca43d37abc39a15daa",
+    "joint_view_labels_sha256": "a7fd90072069b7bf9431a8de63544cb03bcd57efec32a2062338c2d6922afc44",
+    "shoe_surfaces": true,
+    "shoe_surfaces_sha256": "21f659b519239c57ca47cbf4c347a358f4b5ded3d532a1ea13e1138ab31eaf1a"
+  },
+  {
+    "shard": "balance-pilot/direction-transfer-261140086/weight-shift/forward-reinstalled/dip-prompt-9f533494f4bf7538a704/double-forward-constrained-poses/camera-captures/baseline",
+    "packed": "coverage-v1/balance-pilot/direction-transfer-261140086/weight-shift/forward-reinstalled/dip-prompt-9f533494f4bf7538a704/double-forward-constrained-poses/camera-captures/baseline/training.npz",
+    "group": "e61a5e2bcbf6dba9f597c1cc028cde15451f41bbefe87bf0dc52c290294e1671",
+    "build": "baseline",
+    "skill": "two forward left-foot lifts",
+    "split": "development",
+    "views": 8,
+    "joint_view_labels": true,
+    "support_windows": true,
+    "pack_sha256": "ef361829b4844b77b1bc7302b2b8ee8be90b14d0e650b53d794a3ea668696df2",
+    "joint_view_labels_sha256": "12a1fc05c38e93253a5d7d5c32f5632babc2c3d7f81650822a39a5067f1be815",
+    "shoe_surfaces": true,
+    "shoe_surfaces_sha256": "d92b0db15a855a6000e1476c6deb6751ec7b901e04a0a1df2e9b9201307784b6"
+  }
+]
